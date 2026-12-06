@@ -11,15 +11,10 @@
   --pyos-dm-color-primary: #c483e0;
 
   /* Fonts (overrides base theme) */
-  --pyos-font-fallback: sans-serif;
-  --pst-font-family-heading: "Poppins", var(--pyos-font-fallback);
-  --pst-font-family-base: "NunitoSans", var(--pyos-font-fallback);
-  --pyos-font-family-h1: "Poppins", var(--pyos-font-fallback);
+  --pst-font-family-heading: "Poppins", sans-serif;
+  --pst-font-family-base: "NunitoSans", sans-serif;
+  --pyos-font-family-h1: "Poppins", sans-serif;
   --pst-font-family-heading-weight: 400;
-}
-
-:root:lang(ja) {
-  --pyos-font-fallback: "Noto Sans JP", sans-serif;
 }
 
 /* anything related to the dark theme */
@@ -45,7 +40,7 @@ body {
 .bd-header .navbar-header-items,
 .bd-header .navbar-item,
 .navbar-item .nav-item {
-  font-family: "Poppins", var(--pyos-font-fallback) !important;
+  font-family: "Poppins", sans-serif !important;
   font-weight: 400 !important;
 }
 
@@ -83,7 +78,7 @@ body p {
 }
 
 .admonition-title {
-  font-family: "Poppins", var(--pyos-font-fallback) !important;
+  font-family: "Poppins", sans-serif !important;
 }
 
 h1 {
@@ -117,7 +112,7 @@ figcaption {
 
 .admonition p {
   font-size: 0.95em;
-  font-family: "Poppins", var(--pyos-font-fallback);
+  font-family: Poppins, sans-serif;
   font-weight: 200;
 }
 
@@ -363,15 +358,6 @@ See https://github.com/pydata/pydata-sphinx-theme/pull/1784
   src: url("./fonts/NunitoSans-Italic-VariableFont.woff2") format("woff2");
 }
 
-/* Noto Sans JP is a fallback on Japanese pages. See fonts/NotoSansJP-OFL.txt. */
-@font-face {
-  font-display: swap;
-  font-family: "Noto Sans JP";
-  font-style: normal;
-  font-weight: 100 900;
-  src: url("./fonts/NotoSansJP-VariableFont.woff2") format("woff2");
-}
-
 /* Cards */
 
 /* todo light and dark adaptations needed */
@@ -383,7 +369,7 @@ See https://github.com/pydata/pydata-sphinx-theme/pull/1784
   border-bottom: 2px solid #999;
   font-size: 1.2rem;
   font-weight: 600 !important;
-  font-family: "Poppins", var(--pyos-font-fallback) !important;
+  font-family: "Poppins", sans-serif !important;
 }
 
 .sd-card-header {

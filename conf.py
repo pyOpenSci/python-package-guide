@@ -17,7 +17,11 @@ sys.path.insert(0, os.path.abspath("."))
 import os
 import subprocess
 from datetime import datetime
+from hashlib import sha256
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING
+from urllib.request import urlopen
 
 from _ext import rss
 
@@ -212,6 +216,17 @@ ogp_social_cards = {
     "image": "_static/pyopensci-logo-package-guide.png",
 }
 
+# Matplotlib needs the TrueType font to render the preview PNG. Keep it in the
+# build cache instead of shipping it with the guide's static assets.
+_JAPANESE_CARD_FONT_URL = (
+    "https://raw.githubusercontent.com/google/fonts/"
+    "5026800714d07231937d92eb4cceabf06e05d74e/"
+    "ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf"
+)
+_JAPANESE_CARD_FONT_SHA256 = (
+    "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+)
+
 # Bibliographies
 bibtex_bibfiles = ["bibliography.bib"]
 # myst complains about bibtex footnotes because of render order
@@ -245,7 +260,36 @@ def _post_build(app: "Sphinx", exception: Exception | None) -> None:
     rss.generate_tutorials_feed(app)
 
 
+def _configure_japanese_social_cards(app: "Sphinx") -> None:
+    cards = app.config.ogp_social_cards
+    if app.builder.format != "html" or app.config.language != "ja":
+        return
+    if not cards.get("enable", True) or cards.get("font"):
+        return
+
+    from matplotlib import font_manager, get_cachedir
+
+    cache_dir = Path(get_cachedir()) / "pyopensci"
+    font_path = cache_dir / "NotoSansJP.ttf"
+    if not font_path.exists() or sha256(font_path.read_bytes()).hexdigest() != (
+        _JAPANESE_CARD_FONT_SHA256
+    ):
+        with urlopen(_JAPANESE_CARD_FONT_URL, timeout=30) as response:
+            font_data = response.read()
+        if sha256(font_data).hexdigest() != _JAPANESE_CARD_FONT_SHA256:
+            raise ValueError("Unexpected SHA256 for the Japanese social card font")
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        with TemporaryDirectory(dir=cache_dir) as staging_dir:
+            staged_font = Path(staging_dir) / font_path.name
+            staged_font.write_bytes(font_data)
+            staged_font.replace(font_path)
+
+    font_manager.fontManager.addfont(font_path)
+    cards["font"] = "Noto Sans JP"
+
+
 def setup(app: "Sphinx"):
+    app.connect("builder-inited", _configure_japanese_social_cards)
     app.connect("build-finished", _post_build)
 
     # Parallel safety: https://www.sphinx-doc.org/en/master/extdev/index.html#extension-metadata
