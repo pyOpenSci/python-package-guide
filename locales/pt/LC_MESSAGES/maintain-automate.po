@@ -24,7 +24,7 @@ msgstr ""
 msgid ""
 "Continuous Integration and Continuous Deployment (CI/CD) For Python "
 "Packages"
-msgstr ""
+msgstr "Integração Contínua e Implantação Contínua (CI/CD) para Pacotes Python"
 
 #: ../../maintain-automate/ci.md:4
 msgid ""
@@ -35,18 +35,30 @@ msgid ""
 "Deployment (CD)** to run tests and checks on your code every time someone"
 " suggests a change online in a platform like GitHub or GitLab."
 msgstr ""
+"Quando você desenvolve, trabalha e contribui para um software, há mais "
+"coisas a considerar do que apenas escrever código. Ter testes e verificações "
+"que garantam que o seu código funciona de forma confiável e segue um formato "
+"consistente também é importante. Você pode usar **Integração Contínua (CI)** "
+"e **Implantação Contínua (CD)** para executar testes e verificações no seu "
+"código sempre que alguém sugerir uma alteração online em uma plataforma como "
+"GitHub ou GitLab."
 
 #: ../../maintain-automate/ci.md:12
 msgid ""
 "**Continuous Integration (CI):** Automates the process of running tests, "
 "code checks, and other workflows each time code is updated."
 msgstr ""
+"**Integração Contínua (CI):** Automatiza o processo de execução de testes, "
+"verificações de código e outros workflows sempre que o código é atualizado."
 
 #: ../../maintain-automate/ci.md:14
 msgid ""
 "**Continuous Deployment (CD):** Extends CI by allowing you to automate "
 "publishing your package to PyPI, publishing your documentation, and more."
 msgstr ""
+"**Implantação Contínua (CD):** Estende a CI ao permitir automatizar a "
+"publicação do seu pacote no PyPI, a publicação da sua documentação e muito "
+"mais."
 
 #: ../../maintain-automate/ci.md:18
 msgid ""
@@ -55,10 +67,15 @@ msgid ""
 "easier for new contributors to contribute to your code base without "
 "setting up all your test suites and other local checks."
 msgstr ""
+"A CI e a CD simplificam o desenvolvimento de software ao automatizar tarefas "
+"repetitivas e garantir a qualidade e a consistência do código. Ter a CI "
+"configurada também facilita que novos contribuidores participem da sua "
+"base de código sem precisar configurar todas as suítes de testes e outras "
+"verificações localmente."
 
 #: ../../maintain-automate/ci.md:23
 msgid "What is continuous integration?"
-msgstr ""
+msgstr "O que é integração contínua?"
 
 #: ../../maintain-automate/ci.md:25
 msgid ""
@@ -66,36 +83,42 @@ msgid ""
 "Integration (CI). CI is a platform that allows you to specify and run "
 "jobs or workflows you define. These workflows include:"
 msgstr ""
+"Quando você estiver pronto para publicar o seu código online, poderá "
+"configurar a Integração Contínua (CI). A CI é uma plataforma que permite "
+"especificar e executar jobs ou workflows definidos por você. Esses workflows "
+"incluem:"
 
 #: ../../maintain-automate/ci.md:28
 msgid "Running your test suite"
-msgstr ""
+msgstr "Executar sua suíte de testes"
 
 #: ../../maintain-automate/ci.md:29
 msgid "Running code checkers / linters / spellcheck"
-msgstr ""
+msgstr "Executar verificadores de código / linters / verificação ortográfica"
 
 #: ../../maintain-automate/ci.md:30
 msgid "Building your documentation"
-msgstr ""
+msgstr "Fazer o build da sua documentação"
 
 #: ../../maintain-automate/ci.md:32
 msgid ""
 "CI allows you to automate running workflows across a suite of "
 "environments, including:"
 msgstr ""
+"A CI permite automatizar a execução de workflows em um conjunto de "
+"ambientes, incluindo:"
 
 #: ../../maintain-automate/ci.md:34
 msgid "environments containing different Python versions and"
-msgstr ""
+msgstr "ambientes com diferentes versões do Python e"
 
 #: ../../maintain-automate/ci.md:35
 msgid "different operating systems (Mac, Linux, Windows)."
-msgstr ""
+msgstr "diferentes sistemas operacionais (Mac, Linux, Windows)."
 
 #: ../../maintain-automate/ci.md:37
 msgid "What is continuous deployment (CD)?"
-msgstr ""
+msgstr "O que é implantação contínua (CD)?"
 
 #: ../../maintain-automate/ci.md:39
 msgid ""
@@ -103,24 +126,31 @@ msgid ""
 "deployment of code changes to production or staging environments. In the "
 "case of your open source tool, CD can be used to:"
 msgstr ""
+"A implantação contínua (CD) estende o processo de CI ao automatizar a "
+"implantação de alterações de código em ambientes de produção ou staging. No "
+"caso da sua ferramenta open source, a CD pode ser usada para:"
 
 #: ../../maintain-automate/ci.md:41
 msgid "Automate publishing to PyPI"
-msgstr ""
+msgstr "Automatizar a publicação no PyPI"
 
 #: ../../maintain-automate/ci.md:42
 msgid "Automate publishing your documentation to GitHub Pages or Read the Docs."
 msgstr ""
+"Automatizar a publicação da sua documentação no GitHub Pages ou no Read the "
+"Docs."
 
 #: ../../maintain-automate/ci.md:44
 msgid ""
 "It is also used once your conda-forge recipe is set up to keep your "
 "package up to date on conda-forge."
 msgstr ""
+"Ela também é usada, depois que sua recipe do conda-forge estiver "
+"configurada, para manter seu pacote atualizado no conda-forge."
 
 #: ../../maintain-automate/ci.md:47
 msgid "Why use CI?"
-msgstr ""
+msgstr "Por que usar CI?"
 
 #: ../../maintain-automate/ci.md:49
 msgid ""
@@ -129,6 +159,10 @@ msgid ""
 " package are tested across environments before merging into the main "
 "branch of your code."
 msgstr ""
+"A CI pode ser configurada para executar um workflow a cada commit enviado "
+"para o GitHub e a cada pull request aberto. Isso garante que quaisquer "
+"alterações feitas no seu pacote sejam testadas em diferentes ambientes antes "
+"de fazer merge na branch principal do seu código."
 
 #: ../../maintain-automate/ci.md:54
 msgid ""
@@ -136,6 +170,9 @@ msgid ""
 "your code. Every contributor's change will be tested when pushed to your "
 "code repository."
 msgstr ""
+"Essas verificações são especialmente úteis quando alguém novo está "
+"contribuindo para o seu código. As alterações de cada contribuidor serão "
+"testadas quando forem enviadas para o repositório do seu código."
 
 #: ../../maintain-automate/ci.md:58
 msgid ""
@@ -143,6 +180,9 @@ msgid ""
 "deploying code. They aim to improve software development and publication "
 "efficiency, quality, and reliability."
 msgstr ""
+"Juntas, CI e CD simplificam o processo de build, teste e implantação de "
+"código. Elas têm como objetivo melhorar a eficiência, a qualidade e a "
+"confiabilidade do desenvolvimento e da publicação de software."
 
 #: ../../maintain-automate/ci.md:63
 msgid ""
@@ -150,16 +190,21 @@ msgid ""
 " if you are not planning to go through peer review, we strongly recommend"
 " that you use continuous integration, too!"
 msgstr ""
+"Todos os pacotes da pyOpenSci devem usar algum tipo de integração contínua. "
+"Mesmo que você não esteja planejando passar por revisão por pares, "
+"recomendamos fortemente que você também use integração contínua!"
 
 #: ../../maintain-automate/ci.md:68
 msgid ""
 "In the case of GitHub actions (which we will focus on here), CI workflows"
 " are running on online servers that support GitHub."
 msgstr ""
+"No caso do GitHub Actions (que será o foco aqui), os workflows de CI são "
+"executados em servidores online que dão suporte ao GitHub."
 
 #: ../../maintain-automate/ci.md:71
 msgid "CI/CD platforms"
-msgstr ""
+msgstr "Plataformas de CI/CD"
 
 #: ../../maintain-automate/ci.md:73
 msgid ""
@@ -167,6 +212,9 @@ msgid ""
 "GitHub Actions (GHA), built into GitHub. GitHub is the most commonly used"
 " platform to store scientific open-source software."
 msgstr ""
+"Existem diversas plataformas disponíveis para CI/CD. Aqui, vamos focar no "
+"GitHub Actions (GHA), integrado ao GitHub. O GitHub é a plataforma mais "
+"utilizada para armazenar software científico open source."
 
 #: ../../maintain-automate/ci.md:78
 msgid ""
@@ -174,10 +222,13 @@ msgid ""
 "principles described here will apply. However, the workflow files may "
 "look different."
 msgstr ""
+"Se você usa o CI/CD do [GitLab](https://about.gitlab.com/), muitos dos "
+"princípios descritos aqui também se aplicam. No entanto, os arquivos de "
+"workflow podem ter uma aparência diferente."
 
 #: ../../maintain-automate/ci.md:83
 msgid "If you aren't sure, use GitHub Actions"
-msgstr ""
+msgstr "Se você não tiver certeza, use o GitHub Actions"
 
 #: ../../maintain-automate/ci.md:85
 msgid ""
@@ -187,10 +238,14 @@ msgid ""
 "entire store of GitHub action templates that you can easily use and adapt"
 " to your own needs."
 msgstr ""
+"Embora você possa usar a plataforma de integração contínua de sua escolha, "
+"recomendamos o GitHub Actions porque ele é gratuito e fortemente integrado à "
+"interface do GitHub. Também existe um marketplace inteiro de templates de GitHub "
+"Actions que você pode usar e adaptar facilmente às suas necessidades."
 
 #: ../../maintain-automate/ci.md:91
 msgid "Other platforms that you may run into"
-msgstr ""
+msgstr "Outras plataformas que você pode encontrar"
 
 #: ../../maintain-automate/ci.md:94
 msgid ""
@@ -198,6 +253,10 @@ msgid ""
 " operating systems and predated the release of GitHub Actions. Today, "
 "AppVeyor supports operating systems beyond Windows."
 msgstr ""
+"[Appveyor:](https://www.appveyor.com/): Oferece suporte à execução de testes "
+"em sistemas operacionais Windows e surgiu antes do lançamento do GitHub "
+"Actions. Atualmente, o AppVeyor oferece suporte a outros sistemas "
+"operacionais além do Windows."
 
 #: ../../maintain-automate/ci.md:97
 msgid ""
@@ -205,6 +264,9 @@ msgid ""
 "choice in our ecosystem. Usage dropped after Travis CI ended free support"
 " for open-source projects."
 msgstr ""
+"[Travis CI:](https://www.travis-ci.com/) já foi uma plataforma de CI muito "
+"comum no nosso ecossistema. Seu uso caiu depois que o Travis CI encerrou o "
+"suporte gratuito para projetos open source."
 
 #: ../../maintain-automate/ci.md:100
 msgid ""
@@ -212,10 +274,13 @@ msgid ""
 "builds of websites and documentation since it offers a preview of the PR "
 "changes."
 msgstr ""
+"[CircleCI:](https://circleci.com/) O CircleCI pode ser útil para builds "
+"automatizados de sites e documentação, pois oferece uma prévia das "
+"alterações feitas no PR."
 
 #: ../../maintain-automate/ci.md:105
 msgid "Embrace automation"
-msgstr ""
+msgstr "Adote a automação"
 
 #: ../../maintain-automate/ci.md:107
 msgid ""
@@ -225,10 +290,15 @@ msgid ""
 "linting and code style. You can even automate spell-checking your "
 "documentation and docstrings!"
 msgstr ""
+"Ao adotar CI/CD, você pode garantir que seu código funcione como esperado "
+"nos mais diversos ambientes de usuários. Além disso, é possível automatizar "
+"certas verificações (e, em alguns casos, correções de código), incluindo "
+"linting e estilo de código. Você pode até automatizar a verificação "
+"ortográfica da sua documentação e das docstrings!"
 
 #: ../../maintain-automate/dev-installs.md:1
 msgid "Installing your own code"
-msgstr ""
+msgstr "Instalando o seu próprio código"
 
 #: ../../maintain-automate/dev-installs.md:3
 msgid ""
@@ -236,6 +306,9 @@ msgid ""
 "hard to install, like GDAL, HDF5, or other compiled scientific "
 "dependencies."
 msgstr ""
+"Você tem um ambiente conda. Ele funciona. Talvez ele tenha pacotes que foram "
+"difíceis de instalar, como GDAL, HDF5 ou outras dependências científicas "
+"compiladas."
 
 #: ../../maintain-automate/dev-installs.md:5
 msgid ""
@@ -244,6 +317,10 @@ msgid ""
 " use that code inside the same environment with GDAL, HDF5, and the other"
 " tools you already installed."
 msgstr ""
+"Você também tem código que está escrevendo localmente. Talvez tenha começado "
+"como um script, ou talvez já esteja organizado como um pacote Python. Você "
+"quer usar esse código dentro do mesmo ambiente com GDAL, HDF5 e as outras "
+"ferramentas que já instalou."
 
 #: ../../maintain-automate/dev-installs.md:7
 msgid ""
@@ -253,6 +330,11 @@ msgid ""
 "this written as `pip install -e .`. See [The Full Command](the-full-"
 "command) section below for more info as to the details of this command."
 msgstr ""
+"As instruções para instalar o seu código em um ambiente conda são: primeiro "
+"ative o ambiente conda com `conda activate your_env_name` e depois execute "
+"`python -m pip install -e . --no-deps`. Você também pode ver isso escrito "
+"como `pip install -e .`. Veja a seção [O comando completo](the-full-command) "
+"abaixo para mais detalhes sobre esse comando."
 
 #: ../../maintain-automate/dev-installs.md:9
 msgid ""
@@ -267,12 +349,24 @@ msgid ""
 "situations are perfectly understandable and totally okay for you to be "
 "going through."
 msgstr ""
+"Se esta é a primeira vez que você vê comandos pip install, talvez não tenha "
+"muita certeza do que está acontecendo aqui. O conda criou o ambiente, por "
+"que estou usando `pip` para instalar coisas agora? Talvez você já tenha "
+"ouvido a recomendação de evitar misturar conda e pip? Talvez você já esteja "
+"misturando conda e pip e tudo esteja funcionando perfeitamente. Talvez você "
+"nem ligue, porque `pip install -e .` parece funcionar bem e você só quer "
+"voltar ao que realmente precisa fazer. (Se essa última opção for você, "
+"provavelmente nem está lendo esta página). De qualquer forma, todas essas "
+"situações são perfeitamente compreensíveis e é totalmente normal passar por "
+"isso."
 
 #: ../../maintain-automate/dev-installs.md:11
 msgid ""
 "So... why pip? The short answer is that conda and pip are doing different"
 " jobs here."
 msgstr ""
+"Então... por que pip? A resposta curta é que o conda e o pip estão fazendo "
+"trabalhos diferentes aqui."
 
 #: ../../maintain-automate/dev-installs.md:13
 msgid ""
@@ -282,6 +376,11 @@ msgid ""
 "you. You're new here. And you're like... wat? And you're totally "
 "justified to feel this way."
 msgstr ""
+"A resposta um pouco mais longa, quase um pedido de desculpas, é que essa é "
+"basicamente a ergonomia atual de como o packaging em Python funciona e, "
+"sinceramente? A maioria de nós já transformou esse ponto confuso em memória "
+"muscular. Mas você não. Você acabou de chegar aqui. E está pensando... hã? E "
+"tem toda razão em se sentir assim."
 
 #: ../../maintain-automate/dev-installs.md:15
 msgid ""
@@ -292,32 +391,42 @@ msgid ""
 "Python-packaging-specific job: installing your local package into the "
 "active environment."
 msgstr ""
+"Então, o que está acontecendo aqui? O `conda` gerencia o ambiente: o runtime "
+"do Python, bibliotecas compiladas, ferramentas de linha de comando e os "
+"pacotes dos quais seu projeto depende. Isso é algo que você já vem fazendo e "
+"com que está confortável (ou pelo menos familiarizado). O `pip` está fazendo "
+"uma única tarefa específica do packaging em Python: instalar o seu pacote "
+"local no ambiente ativo."
 
 #: ../../maintain-automate/dev-installs.md:17
 msgid ""
 "In editable mode, the `-e` flag, `pip` connects the active environment to"
 " the source files you are editing. And... why exactly is that useful?"
 msgstr ""
+"No modo editável, usando a flag `-e`, o `pip` conecta o ambiente ativo aos "
+"arquivos-fonte que você está editando. E... por que exatamente isso é útil?"
 
 #: ../../maintain-automate/dev-installs.md:19
 msgid "It's useful because it gives you a pretty quick development loop:"
-msgstr ""
+msgstr "É útil porque oferece um ciclo de desenvolvimento bem rápido:"
 
 #: ../../maintain-automate/dev-installs.md:21
 msgid "Edit your code in your editor."
-msgstr ""
+msgstr "Edite o código no seu editor."
 
 #: ../../maintain-automate/dev-installs.md:22
 msgid "Run it from a terminal, test suite, or Jupyter notebook."
 msgstr ""
+"Execute-o a partir de um terminal, da suíte de testes ou de um Jupyter "
+"notebook."
 
 #: ../../maintain-automate/dev-installs.md:23
 msgid "Edit the code again."
-msgstr ""
+msgstr "Edite o código novamente."
 
 #: ../../maintain-automate/dev-installs.md:24
 msgid "Run it again without reinstalling your package."
-msgstr ""
+msgstr "Execute-o novamente sem precisar reinstalar o pacote."
 
 #: ../../maintain-automate/dev-installs.md:26
 msgid ""
@@ -325,14 +434,17 @@ msgid ""
 " your conda environment while making your local package importable inside"
 " that environment."
 msgstr ""
+"Portanto, o objetivo não é trocar o conda pelo pip. O objetivo é continuar "
+"usando o seu ambiente conda enquanto torna o seu pacote local importável "
+"dentro desse ambiente."
 
 #: ../../maintain-automate/dev-installs.md:28
 msgid "Should I use pip for everything now?"
-msgstr ""
+msgstr "Devo usar o pip para tudo agora?"
 
 #: ../../maintain-automate/dev-installs.md:30
 msgid "Probably not?"
-msgstr ""
+msgstr "Provavelmente não?"
 
 #: ../../maintain-automate/dev-installs.md:32
 msgid ""
@@ -340,6 +452,9 @@ msgid ""
 "manage the environment. Use pip only for this one task: installing your "
 "local package in editable mode."
 msgstr ""
+"Se o conda já está funcionando bem para o seu projeto, continue usando o "
+"conda para gerenciar o ambiente. Use o pip apenas para esta única tarefa: "
+"instalar seu pacote local em modo editável."
 
 #: ../../maintain-automate/dev-installs.md:34
 msgid ""
@@ -348,6 +463,11 @@ msgid ""
 "tools can be great choices. But you do not need to switch tools just to "
 "develop your local package inside a conda environment."
 msgstr ""
+"Se você tem curiosidade sobre outras ferramentas como uv, pixi, Hatch ou "
+"workflows usando apenas pip, veja [Gerenciadores de "
+"Ambientes](environment-managers.md). Essas ferramentas podem ser ótimas "
+"escolhas. Mas você não precisa trocar de ferramenta só para desenvolver seu "
+"pacote local dentro de um ambiente conda."
 
 #: ../../maintain-automate/dev-installs.md:36
 msgid ""
@@ -356,24 +476,31 @@ msgid ""
 "become less awkward. For now, `python -m pip install -e . --no-deps` is "
 "the standard bridge."
 msgstr ""
+"Como observação final, o pessoal do ecossistema conda está trabalhando "
+"ativamente para melhorar a interoperabilidade entre conda e pip. No futuro, "
+"esse workflow pode ficar bem menos estranho. Por enquanto, `python -m pip "
+"install -e . --no-deps` é a ponte padrão."
 
 #: ../../maintain-automate/dev-installs.md:39
 msgid "The full command"
-msgstr ""
+msgstr "O comando completo"
 
 #: ../../maintain-automate/dev-installs.md:41
 msgid ""
 "`python -m pip install -e . --no-deps` is a mouthful. I know it. You know"
 " it. Why do we do these things?"
 msgstr ""
+"`python -m pip install -e . --no-deps` é um trava-língua gigante. Eu sei. "
+"Você sabe. Por que fazemos essas coisas?"
 
 #: ../../maintain-automate/dev-installs.md:43
 msgid "The simplest version of this is:"
-msgstr ""
+msgstr "A versão mais simples disso é:"
 
 #: ../../maintain-automate/dev-installs.md:48
 msgid "But we recommend the longer version in conda environments for two reasons."
 msgstr ""
+"Mas recomendamos a versão mais longa em ambientes conda por dois motivos."
 
 #: ../../maintain-automate/dev-installs.md:50
 msgid ""
@@ -389,6 +516,17 @@ msgid ""
 "to prevent this from happening. But it does add to the length of the "
 "command."
 msgstr ""
+"A parte `python -m pip` garante que você está usando o pip do ambiente conda "
+"ativo. Às vezes isso gera o erro `pip not found`, o que na verdade é um "
+"erro bom de receber, porque significa que você evitou um problema chato de "
+"depurar. Se isso acontecer, basta executar `conda install pip` e tentar "
+"novamente. Mas por quê? Às vezes o `pip` de um ambiente Python diferente "
+"pode estar no seu PATH, o que significa que você acabaria instalando seu "
+"código por acidente em um ambiente Python que não tem nada a ver. Isso pode "
+"ser bem confuso de depurar. Isso já aconteceu com a maioria (todos?) de nós. "
+"Geralmente acontece quando você menos está preparado para depurar e "
+"corrigir. Por isso recomendamos colocar `python -m` na frente para evitar "
+"que isso aconteça. Mas isso deixa o comando mais longo."
 
 #: ../../maintain-automate/dev-installs.md:52
 msgid ""
@@ -399,44 +537,56 @@ msgid ""
 "conda environment, that can range from \"mostly fine\" to \"now my "
 "environment is broken and I am not sure how to recover.\""
 msgstr ""
+"A flag `--no-deps` diz ao pip para não instalar as dependências do seu "
+"pacote, caso você tenha alguma listada no projeto. Se elas estiverem "
+"listadas, provavelmente no arquivo `pyproject.toml`, o `pip install -e .` "
+"vai tentar instalar as dependências desse arquivo. Em um ambiente conda, o "
+"resultado pode variar de \"de boa na maior parte dos casos\" até \"agora meu "
+"ambiente quebrou e eu não sei como recuperar.\""
 
 #: ../../maintain-automate/dev-installs.md:54
 msgid ""
 "With `--no-deps`, pip installs only your local package. You remain "
 "responsible for managing the environment dependencies with conda."
 msgstr ""
+"Com `--no-deps`, o pip instala apenas o seu pacote local. Você continua "
+"responsável por gerenciar as dependências do ambiente com o conda."
 
 #: ../../maintain-automate/environment-managers.md:2
 msgid "Environment Managers for Python Packaging"
-msgstr ""
+msgstr "Gerenciadores de Ambientes para Packaging em Python"
 
 #: ../../maintain-automate/environment-managers.md:4
 msgid "Quick Decision Guide"
-msgstr ""
+msgstr "Guia Rápido de Decisão"
 
 #: ../../maintain-automate/environment-managers.md:6
 msgid "**Python-only project, want simplicity?** → venv + pip"
-msgstr ""
+msgstr "**Projeto apenas em Python e quer simplicidade?** → venv + pip"
 
 #: ../../maintain-automate/environment-managers.md:7
 msgid "**Python-only, want speed?** → **uv** (recommended)"
-msgstr ""
+msgstr "**Apenas Python e quer velocidade?** → **uv** (recomendado)"
 
 #: ../../maintain-automate/environment-managers.md:8
 msgid "**Installing CLI tools globally?** → pipx"
-msgstr ""
+msgstr "**Vai instalar ferramentas CLI globalmente?** → pipx"
 
 #: ../../maintain-automate/environment-managers.md:9
 msgid ""
 "**Need conda packages or cross-language dependencies?** → **pixi** "
 "(recommended) or conda/mamba"
 msgstr ""
+"**Precisa de pacotes conda ou dependências em várias linguagens?** → **pixi** "
+"(recomendado) ou conda/mamba"
 
 #: ../../maintain-automate/environment-managers.md:10
 msgid ""
 "**Creating a Python package?** → Use Hatch -- with UV as a dependency "
 "manager"
 msgstr ""
+"**Está criando um pacote Python?** → Use o Hatch -- com o uv como "
+"gerenciador de dependências"
 
 #: ../../maintain-automate/environment-managers.md:12
 msgid ""
@@ -444,10 +594,14 @@ msgid ""
 "often (at the command line) like Hatch, ruff or pre-commit, then use "
 "**uv** within your projects for package and environment management."
 msgstr ""
+"Você pode combinar ferramentas! Por exemplo, use o **pipx** para instalar "
+"ferramentas que você usa com frequência (na linha de comando), como Hatch, "
+"ruff ou pre-commit, e use o **uv** nos seus projetos para gerenciar pacotes "
+"e ambientes."
 
 #: ../../maintain-automate/environment-managers.md:15
 msgid "Environment and package managers"
-msgstr ""
+msgstr "Gerenciadores de ambientes e de pacotes"
 
 #: ../../maintain-automate/environment-managers.md:17
 msgid ""
@@ -455,6 +609,9 @@ msgid ""
 "packaging workflows. To make Your packaging experience when selecting a "
 "tool will be easier if you understand the difference between the two."
 msgstr ""
+"Gerenciadores de pacotes e de ambientes são ferramentas importantes nos seus "
+"workflows de packaging em Python. Escolher uma ferramenta fica mais fácil se "
+"você entender a diferença entre os dois."
 
 #: ../../maintain-automate/environment-managers.md:20
 msgid ""
@@ -464,6 +621,11 @@ msgid ""
 "packages from a repository like PyPI (Python Package Index) or a local "
 "repository like GitHub / GitLab."
 msgstr ""
+"Um **gerenciador de pacotes** é usado para instalar, atualizar e remover "
+"pacotes Python (bibliotecas e ferramentas) e suas dependências no seu "
+"ambiente. Quando você usa um gerenciador de pacotes, geralmente está "
+"baixando pacotes de um repositório como o PyPI (Python Package Index) ou de "
+"um repositório local/remoto como GitHub / GitLab."
 
 #: ../../maintain-automate/environment-managers.md:23
 msgid ""
@@ -472,6 +634,10 @@ msgid ""
 "package is PyPI, but it can be used to install packages from other "
 "repositories such as GitHub."
 msgstr ""
+"Quando você executa `pip install numpy`, o pip atua como um gerenciador de "
+"pacotes e instala o numpy a partir do PyPI. O repositório padrão do pip ao "
+"instalar um pacote é o PyPI, mas ele também pode ser usado para instalar "
+"pacotes de outros repositórios, como o GitHub."
 
 #: ../../maintain-automate/environment-managers.md:26
 msgid ""
@@ -481,28 +647,40 @@ msgid ""
 " projects reduces the change of environment conflicts when using the same"
 " environment across different projects with different dependencies."
 msgstr ""
+"Um **gerenciador de ambientes** cria espaços isolados (ambientes) para seus "
+"projetos Python. Cada ambiente tem sua própria instalação do Python e seus "
+"próprios pacotes instalados. Usar ambientes isolados para projetos "
+"diferentes reduz a chance de conflitos ao trabalhar em projetos com "
+"dependências distintas."
 
 #: ../../maintain-automate/environment-managers.md:28
 msgid ""
 "There are many tools listed below, but if you're short on time, you may "
 "want to consider"
 msgstr ""
+"Há várias ferramentas listadas abaixo, mas se você estiver com pouco tempo, "
+"vale considerar"
 
 #: ../../maintain-automate/environment-managers.md:30
 msgid ""
 "Hatch combined with UV if you are managing a Python package. [Check out "
 "our tutorials for more on this workflow.](create-pure-python-package)"
 msgstr ""
+"Hatch combinado com uv se você estiver gerenciando um pacote Python. "
+"[Confira nossos tutoriais para saber mais sobre esse "
+"workflow.](create-pure-python-package)"
 
 #: ../../maintain-automate/environment-managers.md:31
 msgid ""
 "Pixi or mamba as faster alternatives to conda if you are working in the "
 "non-Pure Python packaging space."
 msgstr ""
+"Pixi ou mamba como alternativas mais rápidas ao conda se você estiver "
+"trabalhando em projetos de packaging que não são de Python puro."
 
 #: ../../maintain-automate/environment-managers.md:33
 msgid "Where environment managers save your environment"
-msgstr ""
+msgstr "Onde os gerenciadores de ambientes salvam seu ambiente"
 
 #: ../../maintain-automate/environment-managers.md:35
 msgid ""
@@ -513,16 +691,24 @@ msgid ""
 " in a global location, allowing you to access them easily across "
 "projects."
 msgstr ""
+"Por padrão, cada gerenciador de ambientes salva os ambientes em locais "
+"diferentes. Por exemplo, o `venv`, um gerenciador de ambientes que já vem "
+"com o Python, salva o ambiente por padrão no diretório de trabalho atual. O "
+"uv tem o mesmo comportamento nativo. Já o conda e o mamba salvam os "
+"ambientes em um local global, permitindo que você os acesse facilmente em "
+"diferentes projetos."
 
 #: ../../maintain-automate/environment-managers.md:38
 msgid ""
 "UV does have a global cache even tho its default behavior is to create an"
 " environment in your current working directory."
 msgstr ""
+"O uv possui um cache global, mesmo que o comportamento padrão seja criar um "
+"ambiente no diretório de trabalho atual."
 
 #: ../../maintain-automate/environment-managers.md:42
 msgid "Some tools do everything"
-msgstr ""
+msgstr "Algumas ferramentas fazem tudo"
 
 #: ../../maintain-automate/environment-managers.md:44
 msgid ""
@@ -530,169 +716,176 @@ msgid ""
 "management. For instance, UV, conda and mamba can be used to both create "
 "environments, add dependencies, and build and install tools."
 msgstr ""
+"Algumas ferramentas modernas cuidam tanto da instalação de pacotes quanto do "
+"gerenciamento de ambientes. Por exemplo, uv, conda e mamba podem ser usados "
+"para criar ambientes, adicionar dependências e fazer build e instalação de "
+"ferramentas."
 
 #: ../../maintain-automate/environment-managers.md:46
 msgid "Comparison Table: pip ecosystem"
-msgstr ""
+msgstr "Tabela Comparativa: ecossistema pip"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Tool"
-msgstr ""
+msgstr "Ferramenta"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Language"
-msgstr ""
+msgstr "Linguagem"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Speed"
-msgstr ""
+msgstr "Velocidade"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Default Environment Location"
-msgstr ""
+msgstr "Local Padrão do Ambiente"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Description"
-msgstr ""
+msgstr "Descrição"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**pip**"
-msgstr ""
+msgstr "**pip**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Package manager"
-msgstr ""
+msgstr "Gerenciador de pacotes"
 
 #: ../../maintain-automate/environment-managers.md:37
 #: ../../maintain-automate/task-runners.md
 msgid "Python"
-msgstr ""
+msgstr "Python"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Slower"
-msgstr ""
+msgstr "Mais lento"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "N/A (uses existing environment)"
-msgstr ""
+msgstr "N/A (usa o ambiente existente)"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Python's standard package installer. pip also builds packages"
 msgstr ""
+"Instalador de pacotes padrão do Python. O pip também faz build de pacotes"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**pipx**"
-msgstr ""
+msgstr "**pipx**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Global (isolated per tool)"
-msgstr ""
+msgstr "Global (isolado por ferramenta)"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid ""
 "Installs tools that you need to regularly use across projects such as "
 "nox, pytest or ruff in a global location"
 msgstr ""
+"Instala em um local global ferramentas que você precisa usar regularmente em "
+"vários projetos, como nox, pytest ou ruff"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**uv**"
-msgstr ""
+msgstr "**uv**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Both"
-msgstr ""
+msgstr "Ambos"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Rust"
-msgstr ""
+msgstr "Rust"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Fastest"
-msgstr ""
+msgstr "Mais rápido"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Current working directory"
-msgstr ""
+msgstr "Diretório de trabalho atual"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Fast package installer and environment creator"
-msgstr ""
+msgstr "Instalador de pacotes e criador de ambientes rápido"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**venv**"
-msgstr ""
+msgstr "**venv**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Environment manager"
-msgstr ""
+msgstr "Gerenciador de ambientes"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Python's built-in environment creator"
-msgstr ""
+msgstr "Criador de ambientes integrado ao Python"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**virtualenv**"
-msgstr ""
+msgstr "**virtualenv**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Moderate"
-msgstr ""
+msgstr "Moderada"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Feature-rich alternative to venv"
-msgstr ""
+msgstr "Alternativa ao venv com mais recursos"
 
 #: ../../maintain-automate/environment-managers.md:56
 msgid "Comparison Table: conda ecosystem"
-msgstr ""
+msgstr "Tabela Comparativa: ecossistema conda"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**conda**"
-msgstr ""
+msgstr "**conda**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Python/C++"
-msgstr ""
+msgstr "Python/C++"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Global (`~/anaconda3/envs/`)"
-msgstr ""
+msgstr "Global (`~/anaconda3/envs/`)"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Cross-language package and environment manager"
-msgstr ""
+msgstr "Gerenciador de pacotes e ambientes para várias linguagens"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**mamba**"
-msgstr ""
+msgstr "**mamba**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "C++"
-msgstr ""
+msgstr "C++"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Faster"
-msgstr ""
+msgstr "Mais rápido"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Faster drop-in replacement for conda"
-msgstr ""
+msgstr "Substituto direto e mais rápido para o conda"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "**pixi**"
-msgstr ""
+msgstr "**pixi**"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Current working directory (`.pixi/`)"
-msgstr ""
+msgstr "Diretório de trabalho atual (`.pixi/`)"
 
 #: ../../maintain-automate/environment-managers.md:37
 msgid "Modern conda-based tool with lock files"
-msgstr ""
+msgstr "Ferramenta moderna baseada em conda com arquivos de lock"
 
 #: ../../maintain-automate/environment-managers.md:64
 msgid ""
@@ -701,32 +894,42 @@ msgid ""
 "Python-based tools. Mamba is faster than conda but might be slower than "
 "Rust-based alternatives such as Pixi."
 msgstr ""
+"**Comparação de velocidade:** Ferramentas escritas em Rust (uv, pixi) são "
+"significativamente mais rápidas ao instalar pacotes e resolver ambientes "
+"complexos do que ferramentas baseadas em Python. O mamba é mais rápido que o "
+"conda, mas pode ser mais lento que alternativas em Rust como o Pixi."
 
 #: ../../maintain-automate/environment-managers.md:67
 msgid "Package Managers"
-msgstr ""
+msgstr "Gerenciadores de Pacotes"
 
 #: ../../maintain-automate/environment-managers.md:69
 msgid "pip"
-msgstr ""
+msgstr "pip"
 
 #: ../../maintain-automate/environment-managers.md:71
 msgid ""
 "Pip is Python's standard package installer. It is included with Python by"
 " default."
 msgstr ""
+"O pip é o instalador de pacotes padrão do Python. Ele já vem incluído com o "
+"Python."
 
 #: ../../maintain-automate/environment-managers.md:72
 msgid ""
 "Pip is great for installing packages from PyPI and GitHub / GitLab into "
 "existing environments."
 msgstr ""
+"O pip é ótimo para instalar pacotes do PyPI e do GitHub / GitLab em "
+"ambientes existentes."
 
 #: ../../maintain-automate/environment-managers.md:73
 msgid ""
 "It is also great for development if you want to install your package "
 "locally in editable mode."
 msgstr ""
+"Ele também é ótimo para desenvolvimento se você quiser instalar seu pacote "
+"localmente em modo editável."
 
 #: ../../maintain-automate/environment-managers.md:75
 #: ../../maintain-automate/environment-managers.md:87
@@ -737,27 +940,31 @@ msgstr ""
 #: ../../maintain-automate/environment-managers.md:261
 #: ../../maintain-automate/environment-managers.md:280
 msgid "**Basic usage:**"
-msgstr ""
+msgstr "**Uso básico:**"
 
 #: ../../maintain-automate/environment-managers.md:81
 msgid "pipx"
-msgstr ""
+msgstr "pipx"
 
 #: ../../maintain-automate/environment-managers.md:83
 msgid ""
 "Pipx is can be used to install a tool that you need to use across "
 "projects (like `riff`, `pytest`, `sphinx`, `nox`), globally."
 msgstr ""
+"O pipx pode ser usado para instalar globalmente uma ferramenta que você "
+"precisa usar em vários projetos (como `ruff`, `pytest`, `sphinx`, `nox`)."
 
 #: ../../maintain-automate/environment-managers.md:85
 msgid ""
 "Why use it: You might use it to avoid reinstalling the same tool over and"
 " over on your machine."
 msgstr ""
+"Por que usar: você pode usá-lo para evitar reinstalar a mesma ferramenta "
+"repetidamente na sua máquina."
 
 #: ../../maintain-automate/environment-managers.md:93
 msgid "conda / mamba"
-msgstr ""
+msgstr "conda / mamba"
 
 #: ../../maintain-automate/environment-managers.md:95
 msgid ""
@@ -766,6 +973,10 @@ msgid ""
 "replacement for conda and we highly recommend mamba over conda if you are"
 " still using conda."
 msgstr ""
+"O conda é um gerenciador de pacotes para várias linguagens que instala pacotes "
+"Python, pacotes R, bibliotecas do sistema e muito mais. O mamba é um "
+"substituto direto e mais rápido para o conda, e recomendamos fortemente usar "
+"o mamba no lugar do conda se você ainda usa esse ecossistema."
 
 #: ../../maintain-automate/environment-managers.md:97
 msgid ""
@@ -773,25 +984,30 @@ msgid ""
 "that need non-Python dependencies (like C libraries, GDAL, or R "
 "packages)."
 msgstr ""
+"Essas ferramentas são ideais para projetos de computação científica e "
+"ambientes que precisam de dependências não Python (como bibliotecas C, GDAL "
+"ou pacotes R)."
 
 #: ../../maintain-automate/environment-managers.md:109
 msgid "Conda and mamba also function as environment managers - see below!"
 msgstr ""
+"O conda e o mamba também funcionam como gerenciadores de ambientes - veja "
+"abaixo!"
 
 #: ../../maintain-automate/environment-managers.md:112
 #: ../../maintain-automate/index.md:51
 msgid "Environment Managers"
-msgstr ""
+msgstr "Gerenciadores de Ambientes"
 
 #: ../../maintain-automate/environment-managers.md:114
 msgid "hatch for pure Python packaging"
-msgstr ""
+msgstr "Hatch para packaging em Python puro"
 
 #: ../../maintain-automate/environment-managers.md:116
 #: ../../maintain-automate/environment-managers.md:204
 #: ../../maintain-automate/environment-managers.md:273
 msgid "pyOpenSci Recommends"
-msgstr ""
+msgstr "A pyOpenSci Recomenda"
 
 #: ../../maintain-automate/environment-managers.md:118
 msgid ""
@@ -800,6 +1016,11 @@ msgid ""
 "handles publishing—all in one tool. It can use **uv** as its backend for "
 "even faster operations."
 msgstr ""
+"Recomendamos o **hatch** como uma ferramenta completa de gerenciamento de "
+"projetos para packaging em Python. O Hatch gerencia ambientes, faz build de "
+"pacotes, executa testes e cuida da publicação — tudo em uma única "
+"ferramenta. Ele pode usar o **uv** como backend para operações ainda mais "
+"rápidas."
 
 #: ../../maintain-automate/environment-managers.md:121
 msgid ""
@@ -809,6 +1030,11 @@ msgid ""
 "Hatch uses UV under the hood to install Python, and can be set to use UV "
 "to manage environment installations too."
 msgstr ""
+"O Hatch é um gerenciador moderno e abrangente de projetos Python que cuida "
+"de ambientes, build de pacotes, testes e publicação. Ele cria ambientes "
+"isolados para diferentes tarefas (testes, documentação, desenvolvimento). O "
+"Hatch usa o uv por baixo dos panos para instalar o Python e também pode ser "
+"configurado para usar o uv no gerenciamento das instalações de ambientes."
 
 #: ../../maintain-automate/environment-managers.md:123
 msgid ""
@@ -816,18 +1042,21 @@ msgid ""
 "that handles the entire packaging workflow from development to "
 "publication."
 msgstr ""
+"O Hatch é ideal para desenvolvedores de pacotes Python que querem uma "
+"ferramenta tudo em um que cuide de todo o workflow de packaging, do "
+"desenvolvimento até a publicação."
 
 #: ../../maintain-automate/environment-managers.md:125
 msgid "[Check out our tutorial](create-pure-python-package)"
-msgstr ""
+msgstr "[Confira nosso tutorial](create-pure-python-package)"
 
 #: ../../maintain-automate/environment-managers.md
 msgid "hatch (recommended)"
-msgstr ""
+msgstr "hatch (recomendado)"
 
 #: ../../maintain-automate/environment-managers.md
 msgid "hatch with uv backend"
-msgstr ""
+msgstr "hatch com backend uv"
 
 #: ../../maintain-automate/environment-managers.md:160
 msgid ""
@@ -836,10 +1065,14 @@ msgid ""
 "ideal for package maintainers who want consistency across development "
 "tasks."
 msgstr ""
+"O Hatch atua como um executor de tarefas e pode gerenciar vários ambientes "
+"definidos por você. Ele também cuida da instalação do projeto e das "
+"dependências, sendo ideal para mantenedores de pacotes que buscam "
+"consistência nas tarefas de desenvolvimento."
 
 #: ../../maintain-automate/environment-managers.md:163
 msgid "venv"
-msgstr ""
+msgstr "venv"
 
 #: ../../maintain-automate/environment-managers.md:165
 msgid ""
@@ -848,14 +1081,18 @@ msgid ""
 "with Python, and it is used by Hatch, UV and other tools under the hood, "
 "it is the most widely used tool."
 msgstr ""
+"O venv é o criador de ambientes integrado ao Python (incluído a partir do "
+"Python 3.3). Ele é ideal para projetos simples em Python puro. Como o venv "
+"já vem com o Python e é usado pelo Hatch, uv e outras ferramentas por baixo "
+"dos panos, ele é a ferramenta mais amplamente utilizada."
 
 #: ../../maintain-automate/environment-managers.md:168
 msgid "Basic usage:"
-msgstr ""
+msgstr "Uso básico:"
 
 #: ../../maintain-automate/environment-managers.md:184
 msgid "virtualenv"
-msgstr ""
+msgstr "virtualenv"
 
 #: ../../maintain-automate/environment-managers.md:186
 msgid ""
@@ -863,10 +1100,13 @@ msgid ""
 "performance and additional options. It's best for you if you need more "
 "control over your environments."
 msgstr ""
+"O virtualenv é uma alternativa ao venv com mais recursos, melhor desempenho "
+"e opções adicionais. Ele é ideal para você se precisar de mais controle "
+"sobre os seus ambientes."
 
 #: ../../maintain-automate/environment-managers.md:202
 msgid "uv"
-msgstr ""
+msgstr "uv"
 
 #: ../../maintain-automate/environment-managers.md:206
 msgid ""
@@ -874,6 +1114,10 @@ msgid ""
 "management. It's significantly faster than pip and easily handles both "
 "installing packages and creating environments."
 msgstr ""
+"Recomendamos o **uv** para um gerenciamento rápido e confiável de pacotes e "
+"ambientes Python. Ele é significativamente mais rápido que o pip e lida com "
+"facilidade tanto com a instalação de pacotes quanto com a criação de "
+"ambientes."
 
 #: ../../maintain-automate/environment-managers.md:209
 msgid ""
@@ -882,23 +1126,28 @@ msgid ""
 " is best for any pure Python project. Pixi is better if are working in "
 "the non-pure Python packaging space."
 msgstr ""
+"O uv é uma ferramenta rápida, escrita em Rust, que substitui tanto o pip "
+"quanto o venv. Ele instala pacotes e cria ambientes virtuais em uma "
+"velocidade impressionante. O uv é ideal para qualquer projeto em Python "
+"puro. O Pixi é melhor se você estiver trabalhando em projetos de packaging "
+"que não são de Python puro."
 
 #: ../../maintain-automate/environment-managers.md
 msgid "uv (recommended)"
-msgstr ""
+msgstr "uv (recomendado)"
 
 #: ../../maintain-automate/environment-managers.md
 msgid "venv + pip"
-msgstr ""
+msgstr "venv + pip"
 
 #: ../../maintain-automate/environment-managers.md
 #: ../../maintain-automate/environment-managers.md:272
 msgid "pixi"
-msgstr ""
+msgstr "pixi"
 
 #: ../../maintain-automate/environment-managers.md:256
 msgid "conda / mamba (as environment managers)"
-msgstr ""
+msgstr "conda / mamba (como gerenciadores de ambientes)"
 
 #: ../../maintain-automate/environment-managers.md:258
 msgid ""
@@ -907,6 +1156,10 @@ msgid ""
 "managing complex dependencies across languages or when you need specific "
 "system libraries."
 msgstr ""
+"O conda e o mamba criam ambientes isolados que podem conter Python, R, "
+"bibliotecas do sistema e muito mais. As ferramentas do ecossistema conda são "
+"ideais para gerenciar dependências complexas em várias linguagens ou quando você "
+"precisa de bibliotecas específicas do sistema."
 
 #: ../../maintain-automate/environment-managers.md:275
 msgid ""
@@ -914,6 +1167,9 @@ msgid ""
 "conda/mamba. It's faster, uses lock files for reproducibility, and works "
 "cross-platform."
 msgstr ""
+"Para projetos que precisam de pacotes conda, recomendamos o **pixi** em vez "
+"de conda/mamba. Ele é mais rápido, usa arquivos de lock para "
+"reprodutibilidade e é multiplataforma."
 
 #: ../../maintain-automate/environment-managers.md:278
 msgid ""
@@ -923,32 +1179,39 @@ msgid ""
 "conda packages, teams that require exact reproducibility, or cross-"
 "platform development."
 msgstr ""
+"O Pixi é um gerenciador de pacotes e ambientes moderno e rápido, construído "
+"sobre os ecossistemas conda. Assim como o uv, o Pixi usa arquivos de lock "
+"para ambientes reprodutíveis. Ele é mais indicado para projetos científicos "
+"que precisam de pacotes conda, equipes que exigem reprodutibilidade exata ou "
+"desenvolvimento multiplataforma."
 
 #: ../../maintain-automate/environment-managers.md:299
 msgid ""
 "Pixi automatically creates a lock file (`pixi.lock`) ensuring everyone on"
 " your team gets identical environments."
 msgstr ""
+"O Pixi cria automaticamente um arquivo de lock (`pixi.lock`), garantindo que "
+"todos na sua equipe tenham ambientes idênticos."
 
 #: ../../maintain-automate/index.md:51
 msgid "What is CI?"
-msgstr ""
+msgstr "O que é CI?"
 
 #: ../../maintain-automate/index.md:51
 msgid "Task runners"
-msgstr ""
+msgstr "Executores de tarefas"
 
 #: ../../maintain-automate/index.md:51
 msgid "Development installs with conda"
-msgstr ""
+msgstr "Instalações de desenvolvimento com conda"
 
 #: ../../maintain-automate/index.md:51
 msgid "Maintain & Automate"
-msgstr ""
+msgstr "Manter e Automatizar"
 
 #: ../../maintain-automate/index.md:2
 msgid "Automate Workflows and Maintain Your Package"
-msgstr ""
+msgstr "Automatize Workflows e Mantenha Seu Pacote"
 
 #: ../../maintain-automate/index.md:4
 msgid ""
@@ -960,10 +1223,17 @@ msgid ""
 " to manually set up complex development environments and testing "
 "workflows."
 msgstr ""
+"Depois que você [criou seu pacote](create-pure-python-package), [publicou no "
+"PyPI](publish-pypi-tutorial) e configurou um repositório para ele, o próximo "
+"passo é automatizar os workflows de desenvolvimento e manutenção. A "
+"automação torna a manutenção do seu pacote mais fácil, mais robusta e mais "
+"segura. Ela também ajuda novos contribuidores a começarem rapidamente, sem "
+"precisar configurar manualmente ambientes de desenvolvimento complexos e "
+"workflows de teste."
 
 #: ../../maintain-automate/index.md:11
 msgid "Why automate?"
-msgstr ""
+msgstr "Por que automatizar?"
 
 #: ../../maintain-automate/index.md:13
 msgid ""
@@ -976,16 +1246,26 @@ msgid ""
 "commands or have workflows run automatically when you push code to "
 "GitHub."
 msgstr ""
+"Quando você automatiza tarefas repetitivas como executar testes, verificar o "
+"estilo de código e fazer o build da documentação, garante que essas etapas "
+"importantes aconteçam de forma consistente todas as vezes. Essa consistência "
+"ajuda a encontrar bugs mais cedo, manter a qualidade do código e facilitar a "
+"contribuição de outras pessoas para o seu pacote. A automação também "
+"economiza seu tempo — em vez de lembrar e digitar longas sequências de "
+"comandos, você pode executar tudo com comandos simples ou deixar que os "
+"workflows rodem automaticamente quando você envia código para o GitHub."
 
 #: ../../maintain-automate/index.md:22
 msgid "What you'll learn"
-msgstr ""
+msgstr "O que você vai aprender"
 
 #: ../../maintain-automate/index.md:24
 msgid ""
 "This section will walk you through two key automation strategies for "
 "Python packages:"
 msgstr ""
+"Esta seção apresenta duas estratégias principais de automação para pacotes "
+"Python:"
 
 #: ../../maintain-automate/index.md:27
 msgid ""
@@ -997,6 +1277,13 @@ msgid ""
 "manage isolated environments for different workflows, ensuring you have "
 "the right dependencies for each task."
 msgstr ""
+"[**Executores de tarefas**](task-runners-intro) ajudam você a automatizar "
+"tarefas comuns de desenvolvimento localmente — como executar testes, fazer o "
+"build da documentação, formatar código e verificar erros. Em vez de digitar "
+"longas sequências de comandos toda vez, você define as tarefas uma vez e as "
+"executa com comandos simples. Executores de tarefas como Hatch e Nox também "
+"gerenciam ambientes isolados para diferentes workflows, garantindo que você "
+"tenha as dependências certas para cada tarefa."
 
 #: ../../maintain-automate/index.md:35
 msgid ""
@@ -1007,6 +1294,13 @@ msgid ""
 "they're merged. You can also use Continuous Deployment (CD) to automate "
 "publishing your package to PyPI and deploying your documentation."
 msgstr ""
+"[**Integração Contínua (CI)**](ci-cd) leva a automação além, executando seus "
+"testes e verificações automaticamente toda vez que o código é enviado para o "
+"GitHub ou quando alguém abre um pull request. A CI garante que todas as "
+"alterações sejam testadas em diferentes versões do Python e sistemas "
+"operacionais antes de fazer merge. Você também pode usar a Implantação "
+"Contínua (CD) para automatizar a publicação do seu pacote no PyPI e da sua "
+"documentação."
 
 #: ../../maintain-automate/index.md:42
 msgid ""
@@ -1014,6 +1308,9 @@ msgid ""
 "that makes your package easier to maintain and more welcoming to "
 "contributors."
 msgstr ""
+"Juntos, os executores de tarefas e a CI/CD criam um workflow de "
+"desenvolvimento robusto que torna seu pacote mais fácil de manter e mais "
+"acolhedor para contribuidores."
 
 #: ../../maintain-automate/index.md:46
 msgid ""
@@ -1022,14 +1319,18 @@ msgid ""
 " package development. This is especially useful when your package depends"
 " on compiled or system-level dependencies that conda manages well."
 msgstr ""
+"[**Instalações de desenvolvimento em ambientes conda**](dev-installs) ajudam "
+"você a conectar ambientes científicos baseados em conda ao desenvolvimento "
+"local de pacotes Python. Isso é especialmente útil quando seu pacote depende "
+"de bibliotecas compiladas ou em nível de sistema que o conda gerencia bem."
 
 #: ../../maintain-automate/task-runners.md:2
 msgid "Task Runners for Python Packaging"
-msgstr ""
+msgstr "Executores de Tarefas para Packaging em Python"
 
 #: ../../maintain-automate/task-runners.md:4
 msgid "What is a Task Runner?"
-msgstr ""
+msgstr "O que é um Executor de Tarefas?"
 
 #: ../../maintain-automate/task-runners.md:6
 msgid ""
@@ -1038,14 +1339,18 @@ msgid ""
 "your code, build documentation, or check your package, you define these "
 "tasks once and run them with simple commands."
 msgstr ""
+"Um executor de tarefas é uma ferramenta que automatiza workflows repetitivos "
+"de desenvolvimento. Em vez de digitar longas sequências de comandos toda vez "
+"que precisa testar o código, fazer o build da documentação ou verificar o "
+"pacote, você define essas tarefas uma vez e as executa com comandos simples."
 
 #: ../../maintain-automate/task-runners.md:11
 msgid "For example, rather than running:"
-msgstr ""
+msgstr "Por exemplo, em vez de executar:"
 
 #: ../../maintain-automate/task-runners.md:19
 msgid "You can define a task and run:"
-msgstr ""
+msgstr "Você pode definir uma tarefa e executar:"
 
 #: ../../maintain-automate/task-runners.md:25
 msgid ""
@@ -1056,10 +1361,16 @@ msgid ""
 "easier for contributors to recreate the same workflows in their local "
 "environments."
 msgstr ""
+"A maioria dos executores de tarefas modernos também inclui recursos de "
+"gerenciamento de ambientes que tornam a execução das tarefas rápida e fácil. "
+"Eles garantem que os workflows sejam executados de forma consistente todas "
+"as vezes, seja no seu computador ou na integração contínua, e também "
+"facilitam para que contribuidores reproduzam os mesmos workflows em seus "
+"ambientes locais."
 
 #: ../../maintain-automate/task-runners.md:32
 msgid "Benefits of task runners"
-msgstr ""
+msgstr "Benefícios dos executores de tarefas"
 
 #: ../../maintain-automate/task-runners.md:34
 msgid ""
@@ -1069,6 +1380,12 @@ msgid ""
 "problems. Complex multi-step processes become single commands, so "
 "contributors don't need to memorize or look up lengthy command sequences."
 msgstr ""
+"Os executores de tarefas trazem vários benefícios para o desenvolvimento de "
+"pacotes. Quando você usa um, todo mundo na equipe executa as tarefas da "
+"mesma forma, reduzindo problemas específicos de ambiente e o clássico "
+"\"na minha máquina funciona\". Processos complexos de várias etapas viram "
+"comandos únicos, então os contribuidores não precisam decorar nem procurar "
+"longas sequências de comandos."
 
 #: ../../maintain-automate/task-runners.md:41
 msgid ""
@@ -1077,26 +1394,35 @@ msgid ""
 "without conflicts. This means your tasks run the same way locally and in "
 "continuous integration, making debugging easier and builds more reliable."
 msgstr ""
+"Muitos executores de tarefas também criam ambientes isolados para diferentes "
+"workflows, garantindo que as dependências certas estejam disponíveis para "
+"cada tarefa sem conflitos. Isso significa que suas tarefas são executadas do mesmo "
+"jeito localmente e na integração contínua, facilitando a depuração e "
+"deixando os builds mais confiáveis."
 
 #: ../../maintain-automate/task-runners.md:47
 msgid "Two types of task runners"
-msgstr ""
+msgstr "Dois tipos de executores de tarefas"
 
 #: ../../maintain-automate/task-runners.md:49
 msgid ""
 "The most common task runners used in the Python ecosystem fall into two "
 "categories:"
 msgstr ""
+"Os executores de tarefas mais comuns no ecossistema Python se dividem em "
+"duas categorias:"
 
 #: ../../maintain-automate/task-runners.md:51
 msgid "Environment + command managers"
-msgstr ""
+msgstr "Gerenciadores de ambientes + comandos"
 
 #: ../../maintain-automate/task-runners.md:53
 msgid ""
 "You can use these to both create custom isolated environments and also to"
 " run your tasks."
 msgstr ""
+"Você pode usá-los tanto para criar ambientes isolados personalizados quanto "
+"para executar suas tarefas."
 
 #: ../../maintain-automate/task-runners.md:55
 msgid ""
@@ -1107,6 +1433,12 @@ msgid ""
 "tasks—lives in one place. Hatch also integrates with UV for fast "
 "environment creation."
 msgstr ""
+"**[Hatch](https://hatch.pypa.io/):** O Hatch é uma ferramenta completa de "
+"gerenciamento de pacotes que inclui um executor de tarefas integrado. Ele "
+"usa uma configuração declarativa em TOML no seu arquivo `pyproject.toml`, ou "
+"seja, tudo relacionado ao seu pacote — metadados, dependências e tarefas — "
+"fica em um só lugar. O Hatch também se integra ao uv para criar ambientes "
+"rapidamente."
 
 #: ../../maintain-automate/task-runners.md:56
 msgid ""
@@ -1117,6 +1449,12 @@ msgid ""
 "conditional logic. It's especially popular in the Scientific Python "
 "ecosystem."
 msgstr ""
+"**[Nox](https://nox.thea.codes/):** O Nox é um executor de tarefas flexível "
+"baseado em Python que usa uma abordagem de configuração baseada em código "
+"(imperativa). Você escreve funções Python para definir suas tarefas em um "
+"arquivo `noxfile.py`, o que oferece máxima flexibilidade para cenários de "
+"teste complexos e lógica condicional. Ele é especialmente popular no "
+"ecossistema Python Científico."
 
 #: ../../maintain-automate/task-runners.md:57
 msgid ""
@@ -1125,14 +1463,18 @@ msgid ""
 "testing across multiple Python versions and dependency combinations, and "
 "has been a standard in the Python community for years."
 msgstr ""
+"**[Tox](https://tox.wiki/):** O Tox é uma ferramenta declarativa madura que "
+"usa arquivos de configuração INI ou TOML. Ele é particularmente adequado "
+"para testar em várias versões do Python e combinações de dependências, sendo "
+"um padrão na comunidade Python há anos."
 
 #: ../../maintain-automate/task-runners.md:59
 msgid "Command-only tools"
-msgstr ""
+msgstr "Ferramentas apenas de comandos"
 
 #: ../../maintain-automate/task-runners.md:61
 msgid "These tools execute your commands but don't manage environments."
-msgstr ""
+msgstr "Essas ferramentas executam seus comandos, mas não gerenciam ambientes."
 
 #: ../../maintain-automate/task-runners.md:63
 msgid ""
@@ -1142,6 +1484,12 @@ msgid ""
 "automation when you don't need Python-specific features. However, it can "
 "have cross-platform compatibility issues, especially on Windows."
 msgstr ""
+"**[Make](https://www.gnu.org/software/make/):** O Make é uma ferramenta "
+"tradicional de automação de builds que usa Makefiles. Ela é amplamente "
+"conhecida e está disponível na maioria dos sistemas, sendo uma boa escolha "
+"para automação simples quando você não precisa de recursos específicos do "
+"Python. No entanto, pode ter problemas de compatibilidade multiplataforma, "
+"especialmente no Windows."
 
 #: ../../maintain-automate/task-runners.md:64
 msgid ""
@@ -1150,6 +1498,11 @@ msgid ""
 " and easy to learn, making it a good lightweight alternative when you "
 "need basic task running without environment management."
 msgstr ""
+"**[Just](https://just.systems/):** O Just é um executor de comandos moderno "
+"escrito em Rust com uma sintaxe simples, parecida com a do Make. Ele é "
+"rápido, multiplataforma e fácil de aprender, sendo uma boa alternativa leve "
+"quando você precisa apenas executar tarefas básicas sem gerenciamento de "
+"ambientes."
 
 #: ../../maintain-automate/task-runners.md:66
 msgid ""
@@ -1159,10 +1512,15 @@ msgid ""
 "about the differences between all of the tools and can make a decision "
 "for yourself depending on your needs."
 msgstr ""
+"De modo geral, os dois executores de tarefas que a pyOpenSci sugere e usa "
+"são o [Nox](https://nox.thea.codes/en/stable/) e o [Hatch (também uma "
+"ferramenta de gerenciamento de pacotes)](https://hatch.pypa.io/latest/). "
+"Abaixo, você vai conhecer as diferenças entre todas as ferramentas e poderá "
+"decidir por conta própria de acordo com suas necessidades."
 
 #: ../../maintain-automate/task-runners.md:71
 msgid "pyOpenSci recommends: Hatch and Nox"
-msgstr ""
+msgstr "A pyOpenSci recomenda: Hatch e Nox"
 
 #: ../../maintain-automate/task-runners.md:73
 msgid ""
@@ -1170,22 +1528,29 @@ msgid ""
 "development. Hatch also includes a task and environment system feature. "
 "Using Hatch means you don't need to setup another tool like Nox."
 msgstr ""
+"Na pyOpenSci, a recomendação é o **Hatch** para o desenvolvimento de pacotes "
+"Python. O Hatch também inclui um sistema de tarefas e ambientes. Usar o "
+"Hatch significa que você não precisa configurar outra ferramenta como o Nox."
 
 #: ../../maintain-automate/task-runners.md:77
 msgid ""
 "However, **Nox** is also an excellent choice, particularly if you need "
 "complex testing, build or workflow logic."
 msgstr ""
+"No entanto, o **Nox** também é uma excelente escolha, especialmente se você "
+"precisar de uma lógica complexa de testes, build ou workflows."
 
 #: ../../maintain-automate/task-runners.md:80
 msgid ""
 "You'll find many of the pyOpenSci documentation repositories use Nox to "
 "automate workflows such as building and testing documentation."
 msgstr ""
+"Você vai perceber que muitos repositórios de documentação da pyOpenSci usam "
+"o Nox para automatizar workflows como fazer o build e testar a documentação."
 
 #: ../../maintain-automate/task-runners.md:83
 msgid "Why use Hatch?"
-msgstr ""
+msgstr "Por que usar o Hatch?"
 
 #: ../../maintain-automate/task-runners.md:85
 msgid ""
@@ -1198,10 +1563,18 @@ msgid ""
 "follows modern packaging practices (for example, PEP 621), so your "
 "project stays aligned with community standards."
 msgstr ""
+"O Hatch é uma ferramenta tudo em um que ajuda você a gerenciar metadados, "
+"dependências, configuração de build e tarefas juntos no `pyproject.toml`. "
+"Com o Hatch, tudo relacionado ao seu pacote fica em um único lugar. Ele "
+"combina packaging (build e publicação) com tarefas do dia a dia, como "
+"testes, documentação e formatação, facilitando executar e compartilhar "
+"workflows. O Hatch também se integra ao uv, tornando-o extremamente rápido. "
+"Por fim, ele segue práticas modernas de packaging (por exemplo, PEP 621), "
+"mantendo seu projeto alinhado aos padrões da comunidade."
 
 #: ../../maintain-automate/task-runners.md:95
 msgid "Why use Nox?"
-msgstr ""
+msgstr "Por que usar o Nox?"
 
 #: ../../maintain-automate/task-runners.md:97
 msgid ""
@@ -1211,20 +1584,30 @@ msgid ""
 "is particularly powerful for handling complex test and build scenarios "
 "that some packages require."
 msgstr ""
+"A configuração baseada em Python dá ao Nox máxima flexibilidade, facilitando "
+"expressar lógica complexa e condicionais diretamente. Como as sessões são "
+"escritas em Python, elas são explícitas e fáceis de inspecionar e depurar. O "
+"Nox é particularmente poderoso para lidar com cenários complexos de teste e "
+"build que alguns pacotes exigem."
 
 #: ../../maintain-automate/task-runners.md:103
 msgid "Declarative vs. imperative configuration"
-msgstr ""
+msgstr "Configuração declarativa vs. imperativa"
 
 #: ../../maintain-automate/task-runners.md:105
 msgid "An important distinction between these tools is how you configure them:"
 msgstr ""
+"Uma distinção importante entre essas ferramentas é a forma como você as "
+"configura:"
 
 #: ../../maintain-automate/task-runners.md:107
 msgid ""
 "Hatch is a **Declarative tool**. This means it uses a configuration file "
 "where you specify *what* you want. See the example below:"
 msgstr ""
+"O Hatch é uma **ferramenta declarativa**. Isso significa que ele usa um "
+"arquivo de configuração onde você especifica *o que* deseja. Veja o exemplo "
+"abaixo:"
 
 #: ../../maintain-automate/task-runners.md:119
 msgid ""
@@ -1233,10 +1616,14 @@ msgid ""
 " function (which would live in a separate noxfile.py file) is shown "
 "below:"
 msgstr ""
+"O Nox usa uma abordagem **imperativa** para definir workflows. Com o Nox, "
+"você escreve código Python que define como executar uma tarefa. Um exemplo "
+"de função Nox (que ficaria em um arquivo noxfile.py separado) é mostrado "
+"abaixo:"
 
 #: ../../maintain-automate/task-runners.md:132
 msgid "Trade-offs: declarative vs. imperative"
-msgstr ""
+msgstr "Vantagens e desvantagens: declarativa vs. imperativa"
 
 #: ../../maintain-automate/task-runners.md:134
 msgid ""
@@ -1244,12 +1631,17 @@ msgid ""
 "maintain. Might be slightly less flexible for complex logic (this is user"
 " dependent)."
 msgstr ""
+"**Declarativa (Hatch, Tox):** Sintaxe mais simples, mais fácil de ler e "
+"manter. Pode ser um pouco menos flexível para lógica complexa (isso depende "
+"do usuário)."
 
 #: ../../maintain-automate/task-runners.md:137
 msgid ""
 "**Imperative (Nox):** You can easily include complex logic and "
 "conditionals. Because it uses Python, it might be more familiar to you!"
 msgstr ""
+"**Imperativa (Nox):** Você pode incluir facilmente lógica complexa e "
+"condicionais. Como usa Python, pode ser mais familiar para você!"
 
 #: ../../maintain-automate/task-runners.md:141
 msgid ""
@@ -1258,18 +1650,25 @@ msgid ""
 "Nox's flexibility, while projects wanting simple, standardized workflows "
 "may prefer the clarity of declarative configuration."
 msgstr ""
+"Nenhuma abordagem é inerentemente melhor — tudo depende das suas "
+"necessidades e preferências. Projetos com cenários de teste complexos podem "
+"se beneficiar da flexibilidade do Nox, enquanto projetos que buscam "
+"workflows simples e padronizados podem preferir a clareza da configuração "
+"declarativa."
 
 #: ../../maintain-automate/task-runners.md:146
 msgid "An overview of the core task runners tools that you will find in"
 msgstr ""
+"Uma visão geral das principais ferramentas executoras de tarefas que você "
+"encontrará"
 
 #: ../../maintain-automate/task-runners.md:147
 msgid "the Python ecosystem"
-msgstr ""
+msgstr "no ecossistema Python"
 
 #: ../../maintain-automate/task-runners.md:149
 msgid "Comparison table"
-msgstr ""
+msgstr "Tabela comparativa"
 
 #: ../../maintain-automate/task-runners.md:151
 msgid ""
@@ -1277,147 +1676,150 @@ msgid ""
 "Each tool is then described in a bit more detail just in case you want a "
 "better lay of the land."
 msgstr ""
+"Abaixo você verá uma comparação dos recursos de cada ferramenta. Em seguida, "
+"cada uma é descrita com um pouco mais de detalhes caso você queira ter um "
+"panorama mais completo."
 
 #: ../../maintain-automate/task-runners.md
 msgid "Feature"
-msgstr ""
+msgstr "Recurso"
 
 #: ../../maintain-automate/task-runners.md
 #: ../../maintain-automate/task-runners.md:167
 msgid "Hatch"
-msgstr ""
+msgstr "Hatch"
 
 #: ../../maintain-automate/task-runners.md
 #: ../../maintain-automate/task-runners.md:223
 msgid "Nox"
-msgstr ""
+msgstr "Nox"
 
 #: ../../maintain-automate/task-runners.md
 #: ../../maintain-automate/task-runners.md:275
 msgid "Tox"
-msgstr ""
+msgstr "Tox"
 
 #: ../../maintain-automate/task-runners.md
 #: ../../maintain-automate/task-runners.md:321
 msgid "Make"
-msgstr ""
+msgstr "Make"
 
 #: ../../maintain-automate/task-runners.md
 #: ../../maintain-automate/task-runners.md:360
 msgid "Just"
-msgstr ""
+msgstr "Just"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Configuration**"
-msgstr ""
+msgstr "**Configuração**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "pyproject.toml"
-msgstr ""
+msgstr "pyproject.toml"
 
 #: ../../maintain-automate/task-runners.md
 msgid "noxfile.py"
-msgstr ""
+msgstr "noxfile.py"
 
 #: ../../maintain-automate/task-runners.md
 msgid "tox.ini"
-msgstr ""
+msgstr "tox.ini"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Makefile"
-msgstr ""
+msgstr "Makefile"
 
 #: ../../maintain-automate/task-runners.md
 msgid "justfile"
-msgstr ""
+msgstr "justfile"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Configuration Style**"
-msgstr ""
+msgstr "**Estilo de Configuração**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Declarative"
-msgstr ""
+msgstr "Declarativo"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Imperative"
-msgstr ""
+msgstr "Imperativo"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Language**"
-msgstr ""
+msgstr "**Linguagem**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "TOML"
-msgstr ""
+msgstr "TOML"
 
 #: ../../maintain-automate/task-runners.md
 msgid "INI/TOML"
-msgstr ""
+msgstr "INI/TOML"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Make syntax"
-msgstr ""
+msgstr "Sintaxe Make"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Just syntax"
-msgstr ""
+msgstr "Sintaxe Just"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Python-specific**"
-msgstr ""
+msgstr "**Específico para Python**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Yes"
-msgstr ""
+msgstr "Sim"
 
 #: ../../maintain-automate/task-runners.md
 msgid "No"
-msgstr ""
+msgstr "Não"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Environment Management**"
-msgstr ""
+msgstr "**Gerenciamento de Ambientes**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Matrix Testing**"
-msgstr ""
+msgstr "**Testes em Matriz**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Packaging Integration**"
-msgstr ""
+msgstr "**Integração com Packaging**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Cross-platform**"
-msgstr ""
+msgstr "**Multiplataforma**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Limited"
-msgstr ""
+msgstr "Limitado"
 
 #: ../../maintain-automate/task-runners.md
 msgid "**Best For**"
-msgstr ""
+msgstr "**Ideal Para**"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Complete package development"
-msgstr ""
+msgstr "Desenvolvimento completo de pacotes"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Complex testing workflows and other builds"
-msgstr ""
+msgstr "Workflows de teste complexos e outros builds"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Legacy projects, standard testing"
-msgstr ""
+msgstr "Projetos legados, testes padrão"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Simple tasks"
-msgstr ""
+msgstr "Tarefas simples"
 
 #: ../../maintain-automate/task-runners.md
 msgid "Simple commands"
-msgstr ""
+msgstr "Comandos simples"
 
 #: ../../maintain-automate/task-runners.md:169
 msgid ""
@@ -1427,10 +1829,15 @@ msgid ""
 "formatting code. Hatch is what we use [in our packaging tutorials found "
 "in this guidebook](packaging-101)."
 msgstr ""
+"O [Hatch](https://hatch.pypa.io/) é uma ferramenta moderna e tudo em um de "
+"packaging e automação de tarefas que simplifica o desenvolvimento de pacotes "
+"Python, cuidando de tudo, desde build e publicação até execução de testes e "
+"formatação de código. O Hatch é a ferramenta que usamos [nos nossos "
+"tutoriais de packaging deste guia](packaging-101)."
 
 #: ../../maintain-automate/task-runners.md:174
 msgid "Why we like Hatch"
-msgstr ""
+msgstr "Por que gostamos do Hatch"
 
 #: ../../maintain-automate/task-runners.md:176
 msgid ""
@@ -1443,10 +1850,19 @@ msgid ""
 "read and maintain, and it supports matrix testing so you can easily test "
 "your package across multiple Python versions."
 msgstr ""
+"O Hatch se destaca por ser uma única ferramenta que cuida tanto do packaging "
+"QUANTO da execução de tarefas. Em vez de lidar com várias ferramentas, você "
+"configura tudo no seu arquivo `pyproject.toml` — sem precisar de arquivos de "
+"configuração extras. O Hatch cria ambientes isolados para tarefas diferentes "
+"(como testes ou build da documentação) e se integra ao uv para uma "
+"configuração de ambiente extremamente rápida. Ele usa uma sintaxe "
+"declarativa e limpa, fácil de ler e manter, e oferece suporte a testes em "
+"matriz para que você teste seu pacote facilmente em várias versões do "
+"Python."
 
 #: ../../maintain-automate/task-runners.md:185
 msgid "When to use Hatch"
-msgstr ""
+msgstr "Quando usar o Hatch"
 
 #: ../../maintain-automate/task-runners.md:187
 msgid ""
@@ -1456,6 +1872,12 @@ msgid ""
 "PyPI. If you want a modern, all-in-one solution that follows current "
 "Python packaging standards (like PEP 621), Hatch is an excellent choice."
 msgstr ""
+"O Hatch é ideal para workflows completos de desenvolvimento de pacotes. Você "
+"pode usá-lo para testar em várias versões do Python, fazer o build da "
+"documentação, executar formatadores de código e linters e fazer o build e a "
+"publicação do seu pacote no PyPI. Se você quer uma solução moderna e tudo em "
+"um que siga os padrões atuais de packaging em Python (como a PEP 621), o "
+"Hatch é uma excelente escolha."
 
 #: ../../maintain-automate/task-runners.md:194
 #: ../../maintain-automate/task-runners.md:251
@@ -1463,7 +1885,7 @@ msgstr ""
 #: ../../maintain-automate/task-runners.md:344
 #: ../../maintain-automate/task-runners.md:383
 msgid "Example configuration"
-msgstr ""
+msgstr "Exemplo de configuração"
 
 #: ../../maintain-automate/task-runners.md:196
 msgid ""
@@ -1472,6 +1894,10 @@ msgid ""
 "installed, defines a `run` script to execute your tests, and sets up "
 "matrix testing to run tests on Python 3.10, 3.11, and 3.12:"
 msgstr ""
+"Abaixo há um exemplo de como configurar um ambiente de testes no Hatch. Essa "
+"configuração cria um ambiente `test` com pytest e pytest-cov instalados, "
+"define um script `run` para executar seus testes e configura testes em "
+"matriz para executar os testes no Python 3.10, 3.11 e 3.12:"
 
 #: ../../maintain-automate/task-runners.md:217
 #: ../../maintain-automate/task-runners.md:269
@@ -1479,15 +1905,15 @@ msgstr ""
 #: ../../maintain-automate/task-runners.md:356
 #: ../../maintain-automate/task-runners.md:396
 msgid "You would run the above in your terminal using:"
-msgstr ""
+msgstr "Você executaria o exemplo acima no terminal usando:"
 
 #: ../../maintain-automate/task-runners.md:219
 msgid "`hatch run test:run`"
-msgstr ""
+msgstr "`hatch run test:run`"
 
 #: ../../maintain-automate/task-runners.md:221
 msgid "**Learn more:** [Hatch documentation](https://hatch.pypa.io/)"
-msgstr ""
+msgstr "**Saiba mais:** [Documentação do Hatch](https://hatch.pypa.io/)"
 
 #: ../../maintain-automate/task-runners.md:225
 msgid ""
@@ -1496,10 +1922,14 @@ msgid ""
 " configuration approach that gives you maximum flexibility for complex "
 "testing workflows."
 msgstr ""
+"O [Nox](https://nox.thea.codes/) é um kit de ferramentas de automação "
+"baseado em Python focado em testes em múltiplos ambientes. Ele usa uma "
+"abordagem de configuração baseada em código (imperativa) que oferece máxima "
+"flexibilidade para workflows de teste complexos."
 
 #: ../../maintain-automate/task-runners.md:230
 msgid "Why we like Nox"
-msgstr ""
+msgstr "Por que gostamos do Nox"
 
 #: ../../maintain-automate/task-runners.md:232
 msgid ""
@@ -1512,10 +1942,18 @@ msgid ""
 "Python ecosystem. You'll find many pyOpenSci documentation repositories "
 "use Nox to automate workflows such as building and testing documentation."
 msgstr ""
+"O Nox se destaca por usar código Python para definir suas tarefas, o que "
+"permite incluir lógica complexa e condicionais diretamente nos seus "
+"workflows de automação. Como as sessões são escritas em Python, elas são "
+"explícitas, fáceis de inspecionar e simples de depurar. O Nox é "
+"particularmente poderoso para lidar com cenários complexos de teste e build "
+"exigidos por alguns pacotes, e é especialmente popular no ecossistema Python "
+"Científico. Você verá que muitos repositórios de documentação da pyOpenSci "
+"usam o Nox para automatizar workflows como build e testes da documentação."
 
 #: ../../maintain-automate/task-runners.md:242
 msgid "When to use Nox"
-msgstr ""
+msgstr "Quando usar o Nox"
 
 #: ../../maintain-automate/task-runners.md:244
 msgid ""
@@ -1525,6 +1963,12 @@ msgid ""
 "multiple testing environments. If packaging is handled separately and you"
 " want maximum flexibility in your task automation, Nox is a great choice."
 msgstr ""
+"O Nox é ideal quando você precisa de cenários de teste complexos com lógica "
+"condicional ou quando prefere uma configuração baseada em Python em vez de "
+"formatos declarativos. Ele é excelente para testar em várias versões do "
+"Python e gerenciar múltiplos ambientes de teste. Se o packaging for "
+"gerenciado separadamente e você quiser máxima flexibilidade na automação de "
+"tarefas, o Nox é uma ótima escolha."
 
 #: ../../maintain-automate/task-runners.md:253
 msgid ""
@@ -1533,14 +1977,18 @@ msgid ""
 "to a task), and you specify which Python versions to test with. Nox will "
 "create isolated environments for each version and run your tests:"
 msgstr ""
+"Abaixo há um exemplo de uma sessão do Nox que executa testes em várias "
+"versões do Python. O decorador `@nox.session` define uma sessão (parecida "
+"com uma tarefa), e você especifica quais versões do Python testar. O Nox "
+"criará ambientes isolados para cada versão e executará seus testes:"
 
 #: ../../maintain-automate/task-runners.md:271
 msgid "`nox -s tests`"
-msgstr ""
+msgstr "`nox -s tests`"
 
 #: ../../maintain-automate/task-runners.md:273
 msgid "**Learn more:** [Nox documentation](https://nox.thea.codes/)"
-msgstr ""
+msgstr "**Saiba mais:** [Documentação do Nox](https://nox.thea.codes/)"
 
 #: ../../maintain-automate/task-runners.md:277
 msgid ""
@@ -1548,10 +1996,13 @@ msgid ""
 "multiple environments. It uses declarative configuration and has been a "
 "standard in the Python community for years."
 msgstr ""
+"O [Tox](https://tox.wiki/) é uma ferramenta de automação madura para testes "
+"em múltiplos ambientes. Ele usa configuração declarativa e tem sido um "
+"padrão na comunidade Python há anos."
 
 #: ../../maintain-automate/task-runners.md:281
 msgid "Why people use Tox"
-msgstr ""
+msgstr "Por que as pessoas usam o Tox"
 
 #: ../../maintain-automate/task-runners.md:283
 msgid ""
@@ -1561,10 +2012,16 @@ msgid ""
 "Python versions and dependency sets. Many projects use Tox because it "
 "integrates well with CI/CD systems and has a robust plugin ecosystem."
 msgstr ""
+"O Tox é maduro e estável, com uma longa história no ecossistema Python. Ele "
+"usa configuração declarativa (tradicionalmente no formato INI, embora o "
+"suporte a TOML tenha sido adicionado recentemente) e é particularmente bom "
+"para testar em várias versões do Python e conjuntos de dependências. Muitos "
+"projetos usam o Tox porque ele se integra bem a sistemas de CI/CD e tem um "
+"ecossistema robusto de plugins."
 
 #: ../../maintain-automate/task-runners.md:290
 msgid "When to use Tox"
-msgstr ""
+msgstr "Quando usar o Tox"
 
 #: ../../maintain-automate/task-runners.md:292
 msgid ""
@@ -1574,6 +2031,12 @@ msgid ""
 "declarative configuration separate from your packaging tools. However, "
 "keep in mind that Tox can be slower than modern alternatives like Hatch."
 msgstr ""
+"O Tox é ideal se você estiver mantendo um projeto legado que já o utiliza ou "
+"se tiver uma configuração `tox.ini` existente que queira preservar. Também é "
+"uma boa escolha se você precisar de plugins específicos do Tox ou preferir "
+"configuração declarativa separada das suas ferramentas de packaging. No "
+"entanto, tenha em mente que o Tox pode ser mais lento que alternativas "
+"modernas como o Hatch."
 
 #: ../../maintain-automate/task-runners.md:301
 msgid ""
@@ -1581,16 +2044,21 @@ msgid ""
 "multiple Python versions. The `envlist` specifies which Python versions "
 "to test, and the `testenv` section defines what to install and run:"
 msgstr ""
+"Abaixo há um exemplo de configuração do Tox que executa testes em várias "
+"versões do Python. O `envlist` especifica quais versões do Python testar, e "
+"a seção `testenv` define o que instalar e executar:"
 
 #: ../../maintain-automate/task-runners.md:317
 msgid ""
 "`tox` (runs all environments) or `tox -e py310` (runs a specific "
 "environment)"
 msgstr ""
+"`tox` (executa todos os ambientes) ou `tox -e py310` (executa um ambiente "
+"específico)"
 
 #: ../../maintain-automate/task-runners.md:319
 msgid "**Learn more:** [Tox documentation](https://tox.wiki/)"
-msgstr ""
+msgstr "**Saiba mais:** [Documentação do Tox](https://tox.wiki/)"
 
 #: ../../maintain-automate/task-runners.md:323
 msgid ""
@@ -1598,10 +2066,13 @@ msgid ""
 "automation tool that uses Makefiles. It's been around since the 1970s and"
 " is widely used across many programming languages."
 msgstr ""
+"O [Make](https://www.gnu.org/software/make/) é uma ferramenta tradicional de "
+"automação de builds que usa Makefiles. Ela existe desde a década de 1970 e é "
+"amplamente usada em muitas linguagens de programação."
 
 #: ../../maintain-automate/task-runners.md:327
 msgid "Why people use Make"
-msgstr ""
+msgstr "Por que as pessoas usam o Make"
 
 #: ../../maintain-automate/task-runners.md:329
 msgid ""
@@ -1610,10 +2081,15 @@ msgid ""
 "executes very quickly. Because it's not Python-specific, you can use it "
 "to coordinate tasks across different languages in the same project."
 msgstr ""
+"O Make é amplamente conhecido e está disponível na maioria dos sistemas, o "
+"que o torna uma escolha familiar para muitos desenvolvedores. Ele tem uma "
+"sintaxe simples para tarefas básicas e executa muito rápido. Por não ser "
+"específico para Python, você pode usá-lo para coordenar tarefas de "
+"diferentes linguagens no mesmo projeto."
 
 #: ../../maintain-automate/task-runners.md:335
 msgid "When to use Make"
-msgstr ""
+msgstr "Quando usar o Make"
 
 #: ../../maintain-automate/task-runners.md:337
 msgid ""
@@ -1624,26 +2100,36 @@ msgid ""
 "on Windows, and you'll need to handle Python environment management "
 "separately."
 msgstr ""
+"O Make é mais indicado para automação simples de tarefas quando você não "
+"precisa de recursos específicos do Python nem de gerenciamento de ambientes. "
+"É uma boa opção leve se você quer algo rápido e universalmente disponível. "
+"No entanto, saiba que o Make pode ter problemas de compatibilidade "
+"multiplataforma, especialmente no Windows, e você precisará cuidar do "
+"gerenciamento de ambientes Python separadamente."
 
 #: ../../maintain-automate/task-runners.md:346
 msgid ""
 "Below is an example of a simple Makefile with tasks for testing and "
 "building documentation:"
 msgstr ""
+"Abaixo há um exemplo de um Makefile simples com tarefas para testes e build "
+"da documentação:"
 
 #: ../../maintain-automate/task-runners.md:358
 msgid "`make test` or `make docs`"
-msgstr ""
+msgstr "`make test` ou `make docs`"
 
 #: ../../maintain-automate/task-runners.md:362
 msgid ""
 "[Just](https://just.systems/) is a modern command runner written in Rust "
 "that offers a simpler, more user-friendly alternative to Make."
 msgstr ""
+"O [Just](https://just.systems/) é um executor de comandos moderno escrito em "
+"Rust que oferece uma alternativa mais simples e amigável ao Make."
 
 #: ../../maintain-automate/task-runners.md:365
 msgid "Why people use Just"
-msgstr ""
+msgstr "Por que as pessoas usam o Just"
 
 #: ../../maintain-automate/task-runners.md:367
 msgid ""
@@ -1653,10 +2139,15 @@ msgid ""
 "performant, and it avoids many of the quirks and gotchas that Make has "
 "accumulated over decades."
 msgstr ""
+"O Just tem uma sintaxe simples, parecida com a do Make, mas com mensagens de "
+"erro melhores e um comportamento mais intuitivo. Ele é rápido, "
+"verdadeiramente multiplataforma (ao contrário do Make) e fácil de aprender. "
+"Por ser escrito em Rust, ele tem ótimo desempenho e evita muitas das "
+"peculiaridades e armadilhas que o Make acumulou ao longo de décadas."
 
 #: ../../maintain-automate/task-runners.md:373
 msgid "When to use Just"
-msgstr ""
+msgstr "Quando usar o Just"
 
 #: ../../maintain-automate/task-runners.md:375
 msgid ""
@@ -1667,116 +2158,124 @@ msgid ""
 " requires separate installation and has less integration with the Python "
 "packaging ecosystem compared to tools like Hatch or Nox."
 msgstr ""
+"O Just é ideal quando você precisa de um executor de comandos leve para "
+"tarefas simples e não requer recursos específicos do Python nem "
+"gerenciamento de ambientes. É uma ótima escolha se você quer algo mais "
+"rápido e moderno que o Make, com melhor suporte multiplataforma. No entanto, "
+"lembre-se de que o Just exige instalação separada e tem menos integração com "
+"o ecossistema de packaging em Python do que ferramentas como Hatch ou Nox."
 
 #: ../../maintain-automate/task-runners.md:385
 msgid ""
 "Below is an example of a justfile with tasks for testing and building "
 "documentation:"
 msgstr ""
+"Abaixo há um exemplo de um justfile com tarefas para testes e build da "
+"documentação:"
 
 #: ../../maintain-automate/task-runners.md:398
 msgid "`just test` or `just docs`"
-msgstr ""
+msgstr "`just test` ou `just docs`"
 
 #: ../../maintain-automate/task-runners.md:400
 msgid "**Learn more:** [Just documentation](https://just.systems/)"
-msgstr ""
+msgstr "**Saiba mais:** [Documentação do Just](https://just.systems/)"
 
 #: ../../maintain-automate/task-runners.md:402
 msgid "Choosing the right task runner"
-msgstr ""
+msgstr "Escolhendo o executor de tarefas certo"
 
 #: ../../maintain-automate/task-runners.md:404
 msgid "**Choose Hatch if:**"
-msgstr ""
+msgstr "**Escolha o Hatch se:**"
 
 #: ../../maintain-automate/task-runners.md:406
 msgid "You're building a Python package"
-msgstr ""
+msgstr "Você está criando um pacote Python"
 
 #: ../../maintain-automate/task-runners.md:407
 msgid "You want an all-in-one tool"
-msgstr ""
+msgstr "Você quer uma ferramenta tudo em um"
 
 #: ../../maintain-automate/task-runners.md:408
 msgid "You prefer configuration in pyproject.toml"
-msgstr ""
+msgstr "Você prefere manter a configuração no pyproject.toml"
 
 #: ../../maintain-automate/task-runners.md:409
 msgid "You want fast environment management"
-msgstr ""
+msgstr "Você quer um gerenciamento de ambientes rápido"
 
 #: ../../maintain-automate/task-runners.md:410
 msgid "You prefer declarative configuration"
-msgstr ""
+msgstr "Você prefere configuração declarativa"
 
 #: ../../maintain-automate/task-runners.md:412
 msgid "**Choose Nox if:**"
-msgstr ""
+msgstr "**Escolha o Nox se:**"
 
 #: ../../maintain-automate/task-runners.md:414
 msgid "You need complex testing scenarios with conditional logic"
-msgstr ""
+msgstr "Você precisa de cenários de teste complexos com lógica condicional"
 
 #: ../../maintain-automate/task-runners.md:415
 msgid "You prefer Python-based, imperative configuration"
-msgstr ""
+msgstr "Você prefere configuração imperativa baseada em Python"
 
 #: ../../maintain-automate/task-runners.md:416
 msgid "You're working in the Scientific Python ecosystem"
-msgstr ""
+msgstr "Você trabalha no ecossistema Python Científico"
 
 #: ../../maintain-automate/task-runners.md:417
 msgid "Packaging is handled separately"
-msgstr ""
+msgstr "O packaging é gerenciado separadamente"
 
 #: ../../maintain-automate/task-runners.md:418
 msgid "You want maximum flexibility"
-msgstr ""
+msgstr "Você quer máxima flexibilidade"
 
 #: ../../maintain-automate/task-runners.md:420
 msgid "**Choose Tox if:**"
-msgstr ""
+msgstr "**Escolha o Tox se:**"
 
 #: ../../maintain-automate/task-runners.md:422
 msgid "You're maintaining a legacy project already using it"
-msgstr ""
+msgstr "Você está mantendo um projeto legado que já o usa"
 
 #: ../../maintain-automate/task-runners.md:423
 msgid "You have existing tox.ini configuration"
-msgstr ""
+msgstr "Você já tem uma configuração tox.ini existente"
 
 #: ../../maintain-automate/task-runners.md:424
 msgid "You need specific tox plugins"
-msgstr ""
+msgstr "Você precisa de plugins específicos do tox"
 
 #: ../../maintain-automate/task-runners.md:425
 msgid "You prefer declarative configuration separate from packaging"
-msgstr ""
+msgstr "Você prefere configuração declarativa separada do packaging"
 
 #: ../../maintain-automate/task-runners.md:427
 msgid "**Choose Make or Just if:**"
-msgstr ""
+msgstr "**Escolha o Make ou o Just se:**"
 
 #: ../../maintain-automate/task-runners.md:429
 msgid "You need a lightweight command runner"
-msgstr ""
+msgstr "Você precisa de um executor de comandos leve"
 
 #: ../../maintain-automate/task-runners.md:430
 msgid "You're not doing Python-specific workflows"
-msgstr ""
+msgstr "Você não está executando workflows específicos do Python"
 
 #: ../../maintain-automate/task-runners.md:431
 msgid "You want something simple and fast"
-msgstr ""
+msgstr "Você quer algo simples e rápido"
 
 #: ../../maintain-automate/task-runners.md:432
 msgid "You don't need environment management"
-msgstr ""
+msgstr "Você não precisa de gerenciamento de ambientes"
 
 #: ../../maintain-automate/task-runners.md:434
 msgid "Next steps"
-msgstr ""
+msgstr "Próximos passos"
 
 #: ../../maintain-automate/task-runners.md:436
 msgid ""
@@ -1784,12 +2283,16 @@ msgid ""
 "environments](https://hatch.pypa.io/latest/tutorials/environment/basic-"
 "usage/)"
 msgstr ""
+"Aprenda a usar [ambientes do "
+"Hatch](https://hatch.pypa.io/latest/tutorials/environment/basic-usage/)"
 
 #: ../../maintain-automate/task-runners.md:437
 msgid ""
 "[Create a package using the Python package tutorial.](create-pure-python-"
 "package)"
 msgstr ""
+"[Crie um pacote usando o tutorial de pacote "
+"Python.](create-pure-python-package)"
 
 #: ../../maintain-automate/task-runners.md:438
 msgid ""
@@ -1797,6 +2300,9 @@ msgid ""
 "template](https://github.com/pyOpenSci/pyos-package-template) with pre-"
 "configured Hatch tasks"
 msgstr ""
+"Explore e use o [template de pacote da "
+"pyOpenSci](https://github.com/pyOpenSci/pyos-package-template) com tarefas "
+"pré-configuradas do Hatch"
 
 #: ../../maintain-automate/task-runners.md:441
 msgid ""
@@ -1805,3 +2311,7 @@ msgid ""
 "This guide is excellent if you plan to use nox as your task runner as it "
 "has lots of examples that you can follow."
 msgstr ""
+"Leia o [guia de desenvolvimento do Scientific Python sobre executores de "
+"tarefas](https://learn.scientific-python.org/development/guides/tasks/). "
+"Esse guia é excelente se você planeja usar o nox como executor de tarefas, "
+"pois traz vários exemplos que você pode seguir."
