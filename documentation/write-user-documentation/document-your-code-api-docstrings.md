@@ -3,7 +3,7 @@
 
 ## What is an API?
 
-API stands for **A**pplied **P**rogramming **I**nterface. When
+API stands for **A**pplication **P**rogramming **I**nterface. When
 discussed in the context of a (Python) package, the API refers to
 the functions, classes, methods, and attributes that a package maintainer creates for users.
 
