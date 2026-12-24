@@ -1190,17 +1190,17 @@ msgstr ""
 "`project.dependencies` do seu arquivo pyproject.toml."
 
 #: ../../package-structure-code/declare-dependencies.md:60
-#, fuzzy
 msgid ""
 "**Feature Dependencies:** These are dependencies that are required if a "
 "user wants to access additional functionality (that is not core) to your "
 "package. Store these in the `[project.optional-dependencies]` table or "
 "your pyproject.toml file."
 msgstr ""
-"**Dependências de funcionalidades:** São dependências necessárias caso o "
-"usuário queira acessar funcionalidades adicionais (que não fazem parte do"
-" núcleo) do seu pacote. Armazene essas dependências na tabela `[project"
-".optional-dependencies]` do seu arquivo pyproject.toml."
+"**Dependências de funcionalidades:** São dependências necessárias se um "
+"usuário quiser acessar funcionalidades adicionais (que não fazem parte "
+"das funcionalidades principais do seu pacote). Armazene essas dependências "
+"na tabela "
+"`[project.optional-dependencies]` do arquivo pyproject.toml."
 
 #: ../../package-structure-code/declare-dependencies.md:61
 msgid ""
@@ -1344,9 +1344,8 @@ msgstr ""
 "opcionais só são instaladas se o usuário solicitá-las explicitamente."
 
 #: ../../package-structure-code/declare-dependencies.md
-#, fuzzy
 msgid "How to Add optional dependencies using UV"
-msgstr "Como adicionar dependências opcionais usando UV"
+msgstr "Como adicionar dependências opcionais usando uv"
 
 #: ../../package-structure-code/declare-dependencies.md:164
 msgid "**Add an optional dependency:**"
@@ -1354,7 +1353,7 @@ msgstr "**Adicionar uma dependência opcional:**"
 
 #: ../../package-structure-code/declare-dependencies.md:170
 msgid "Will add this to your pyproject.toml file:"
-msgstr ""
+msgstr "Adicionará o seguinte ao seu arquivo pyproject.toml:"
 
 #: ../../package-structure-code/declare-dependencies.md:181
 msgid "3. Dependency groups"
@@ -1397,9 +1396,8 @@ msgstr ""
 "localmente."
 
 #: ../../package-structure-code/declare-dependencies.md:196
-#, fuzzy
 msgid "New: PEP 735 dependency groups"
-msgstr "Novo: grupos de dependências de desenvolvimento PEP 735"
+msgstr "Novidade: grupos de dependências da PEP 735"
 
 #: ../../package-structure-code/declare-dependencies.md:199
 msgid ""
@@ -1435,7 +1433,7 @@ msgstr ""
 
 #: ../../package-structure-code/declare-dependencies.md
 msgid "How to Add [dependency-groups] using UV"
-msgstr "Como adicionar [dependency-groups] usando UV"
+msgstr "Como adicionar [dependency-groups] usando uv"
 
 #: ../../package-structure-code/declare-dependencies.md:224
 msgid "**Add a development dependency group:**"
@@ -1637,6 +1635,8 @@ msgid ""
 "use ``--active`` with ``uv sync`` to prefer the currently active virtual "
 "environment over the project's own managed environment:"
 msgstr ""
+"use ``--active`` com ``uv sync`` para priorizar o ambiente virtual "
+"atualmente ativo em vez do ambiente gerenciado pelo próprio projeto:"
 
 #: ../../package-structure-code/declare-dependencies.md:319
 #: ../../package-structure-code/declare-dependencies.md:354
@@ -1648,6 +1648,8 @@ msgid ""
 "Use the `--active` flag with `uv run` to prefer the currently active "
 "virtual environment over the project's own managed environment:"
 msgstr ""
+"Use a opção `--active` com `uv run` para priorizar o ambiente virtual "
+"atualmente ativo em vez do ambiente gerenciado pelo próprio projeto:"
 
 #: ../../package-structure-code/declare-dependencies.md:336
 msgid ""
@@ -1655,6 +1657,9 @@ msgid ""
 " run` to use it instead of automatically creating or selecting the "
 "project's environment."
 msgstr ""
+"Isso é útil quando você ativou um ambiente virtual e quer que `uv run` o "
+"utilize, em vez de criar ou selecionar automaticamente o ambiente do "
+"projeto."
 
 #: ../../package-structure-code/declare-dependencies.md:341
 msgid "**Install everything (package + all dependencies):**"
@@ -1972,9 +1977,8 @@ msgstr ""
 " usar diferentes especificadores"
 
 #: ../../package-structure-code/declare-dependencies.md:530
-#, fuzzy
 msgid "Dependency Locking"
-msgstr "Especificação de dependências"
+msgstr "Bloqueio de dependências"
 
 #: ../../package-structure-code/declare-dependencies.md:532
 msgid ""
@@ -1988,21 +1992,34 @@ msgid ""
 "installing the project gets a known-good set of dependencies instead of "
 "whatever happens to be latest."
 msgstr ""
+"Além de declarar dependências em `pyproject.toml`, é comum que pacotes fixem"
+" as versões exatas de todas as suas dependências em um arquivo de bloqueio "
+"separado. Um arquivo de bloqueio oferece benefícios como reprodutibilidade, "
+"segurança e, possivelmente, instalações mais rápidas, entre outros. Fixar as"
+" versões exatas das dependências usadas em um projeto elimina problemas do "
+"tipo “funciona na minha máquina” e oferece à integração contínua (CI) uma "
+"base reproduzível. Para aplicativos feitos para serem executados em vez de "
+"importados, os arquivos de bloqueio também garantem que qualquer pessoa que "
+"instale o projeto receba um conjunto de dependências que se sabe funcionar, "
+"em vez das versões mais recentes disponíveis no momento."
 
 #: ../../package-structure-code/declare-dependencies.md:541
-#, fuzzy
 msgid "`pyproject.toml` vs lock file"
-msgstr "Sobre o arquivo pyproject.toml"
+msgstr "`pyproject.toml` versus arquivo de bloqueio"
 
 #: ../../package-structure-code/declare-dependencies.md:542
 msgid ""
 "`pyproject.toml`: defines all environments you intend to support for "
 "users importing your package into their project."
 msgstr ""
+"`pyproject.toml`: define todos os ambientes aos quais você pretende dar "
+"suporte para usuários que importam seu pacote em seus projetos."
 
 #: ../../package-structure-code/declare-dependencies.md:544
 msgid "**lock file**: defines a specific environment used for development"
 msgstr ""
+"**arquivo de bloqueio**: define um ambiente específico usado para "
+"desenvolvimento"
 
 #: ../../package-structure-code/declare-dependencies.md:546
 msgid ""
@@ -2012,16 +2029,24 @@ msgid ""
 " being restricted from installing your package by the `pyproject.toml` "
 "when it would otherwise work."
 msgstr ""
+"O `pyproject.toml` deve ser permissivo, preferindo permitir ambientes "
+"demais, mesmo que isso possa incluir ambientes não testados. Na maioria dos "
+"casos, é melhor que usuários instalem seu pacote e encontrem um problema do "
+"que sejam impedidos pelo `pyproject.toml` de instalar o pacote em um "
+"ambiente no qual ele funcionaria."
 
 #: ../../package-structure-code/declare-dependencies.md:552
 msgid ""
 "A lock file is the opposite. If it installs, the resulting environment "
 "should work even if this means some valid environments are excluded."
 msgstr ""
+"Um arquivo de bloqueio funciona de maneira oposta. Se a instalação for "
+"concluída, o ambiente resultante deve funcionar, mesmo que isso signifique "
+"excluir alguns ambientes válidos."
 
 #: ../../package-structure-code/declare-dependencies.md:555
 msgid "Standardized Lock File"
-msgstr ""
+msgstr "Arquivo de bloqueio padronizado"
 
 #: ../../package-structure-code/declare-dependencies.md:557
 msgid ""
@@ -2033,16 +2058,27 @@ msgid ""
 "specification](https://packaging.python.org/en/latest/specifications"
 "/pylock-toml/) for up-to-date formatting info on `pylock.toml`"
 msgstr ""
+"Em março de 2025, a [PEP 751](https://peps.python.org/pep-0751) definiu um "
+"formato padrão `pylock.toml` para unificar os diversos formatos de arquivo "
+"de bloqueio usados por outros gerenciadores de pacotes (por exemplo, "
+"`uv.lock`, `poetry.lock`, `pdm.lock`). A maioria dos gerenciadores de "
+"pacotes oferece maneiras de gerar um arquivo compatível com a PEP 751. "
+"Consulte a [especificação da "
+"PyPA](https://packaging.python.org/en/latest/specifications/pylock-toml/) "
+"para obter informações atualizadas sobre o formato de `pylock.toml`"
 
 #: ../../package-structure-code/declare-dependencies.md:565
 msgid "How to work with lock files?"
-msgstr ""
+msgstr "Como trabalhar com arquivos de bloqueio?"
 
 #: ../../package-structure-code/declare-dependencies.md:567
 msgid ""
 "Lock files are not written by hand. Package managers and IDEs provide "
 "tools to create, update, and reformat lock files as needed."
 msgstr ""
+"Arquivos de bloqueio não são escritos à mão. Gerenciadores de pacotes e IDEs"
+" oferecem ferramentas para criar, atualizar e reformatar esses arquivos "
+"conforme necessário."
 
 #: ../../package-structure-code/declare-dependencies.md:570
 msgid ""
@@ -2050,6 +2086,10 @@ msgid ""
 "be done manually. For example, calling `uv add numpy` will automatically "
 "create a `uv.lock` file, setup the environment, and install numpy."
 msgstr ""
+"**Criar** - Os gerenciadores de pacotes geralmente fazem isso "
+"automaticamente, embora também seja possível fazê-lo manualmente. Por "
+"exemplo, executar `uv add numpy` cria automaticamente um arquivo `uv.lock`, "
+"configura o ambiente e instala o numpy."
 
 #: ../../package-structure-code/declare-dependencies.md:573
 msgid ""
@@ -2057,6 +2097,10 @@ msgid ""
 "Maintainers can choose to do this manually or setup their own automated "
 "workflow. Updates can be for specific packages or all dependencies."
 msgstr ""
+"**Atualizar** - Os gerenciadores de pacotes não fazem isso automaticamente. "
+"Mantenedores podem optar por atualizar manualmente ou configurar seu próprio"
+" fluxo automatizado. As atualizações podem incluir pacotes específicos ou "
+"todas as dependências."
 
 #: ../../package-structure-code/declare-dependencies.md:576
 msgid ""
@@ -2064,10 +2108,16 @@ msgid ""
 "uses `uv.lock`) and provide tools for converting into `pylock.toml` and "
 "other formats (e.g. `requirements.txt`) when needed"
 msgstr ""
+"**Reformatar** - Atualmente, os gerenciadores de pacotes usam formatos "
+"nativos (por exemplo, o uv usa `uv.lock`) e oferecem ferramentas para "
+"convertê-los em `pylock.toml` e outros formatos (por exemplo, "
+"`requirements.txt`) quando necessário"
 
 #: ../../package-structure-code/declare-dependencies.md:580
 msgid "Below is the uv CLI workflow for lock files:"
 msgstr ""
+"A seguir está o fluxo de trabalho da linha de comando do uv para arquivos de"
+" bloqueio:"
 
 #: ../../package-structure-code/declare-dependencies.md:597
 msgid ""
@@ -2076,10 +2126,15 @@ msgid ""
 "://python-poetry.org/docs/basic-usage/#installing-dependencies) and "
 "[PDM](https://pdm-project.org/latest/usage/lockfile/)."
 msgstr ""
+"Consulte a [documentação "
+"oficial](https://docs.astral.sh/uv/concepts/projects/sync/) para obter mais "
+"detalhes. Consulte também a documentação relevante do [Poetry]( "
+"https://python-poetry.org/docs/basic-usage/#installing-dependencies) e do "
+"[PDM](https://pdm-project.org/latest/usage/lockfile/)."
 
 #: ../../package-structure-code/declare-dependencies.md:601
 msgid "Should I use a lock file?"
-msgstr ""
+msgstr "Devo usar um arquivo de bloqueio?"
 
 #: ../../package-structure-code/declare-dependencies.md:603
 msgid ""
@@ -2087,16 +2142,21 @@ msgid ""
 "(e.g. uv, Poetry, PDM). The real question is when you version control the"
 " lock file as part of your package."
 msgstr ""
+"A maioria dos gerenciadores de pacotes gerará um arquivo de bloqueio "
+"automaticamente (por exemplo, uv, Poetry e PDM). A questão é quando incluir "
+"o arquivo de bloqueio no controle de versão do seu pacote."
 
 #: ../../package-structure-code/declare-dependencies.md:607
 msgid "Recommendation: Versioning a lock file"
-msgstr ""
+msgstr "Recomendação: versionar um arquivo de bloqueio"
 
 #: ../../package-structure-code/declare-dependencies.md:609
 msgid ""
 "If your project is an application others use directly, include a lock "
 "file as the recommended environment."
 msgstr ""
+"Se o seu projeto for um aplicativo que outras pessoas usam diretamente, "
+"inclua um arquivo de bloqueio como ambiente recomendado."
 
 #: ../../package-structure-code/declare-dependencies.md:612
 msgid ""
@@ -2106,6 +2166,12 @@ msgid ""
 "know, waiting to add a lock file is not an issue. In general, you should "
 "version the lock file."
 msgstr ""
+"Se o seu projeto for uma biblioteca usada em outros projetos e tiver "
+"maturidade suficiente para usar CI, inclua um arquivo de bloqueio para a CI "
+"e para os contribuidores. Para uma pequena biblioteca mantida apenas por "
+"você e compartilhada entre pessoas conhecidas, não há problema em esperar "
+"para adicionar um arquivo de bloqueio. Em geral, você deve versionar o "
+"arquivo de bloqueio."
 
 #: ../../package-structure-code/declare-dependencies.md:618
 msgid ""
@@ -2116,26 +2182,37 @@ msgid ""
 "set of dependencies instead of having each user resolve from "
 "pyproject.toml."
 msgstr ""
+"Para bibliotecas privadas compartilhadas dentro de uma equipe, um arquivo de"
+" bloqueio é menos importante. Mas, se o projeto for um aplicativo ou uma "
+"ferramenta que outras pessoas executam diretamente, em vez de importar em "
+"seus códigos, incluir o arquivo de bloqueio em um commit geralmente é a "
+"escolha mais conveniente. Ele fornece aos usuários um conjunto reproduzível "
+"de dependências, em vez de exigir que cada usuário resolva as dependências a"
+" partir do pyproject.toml."
 
 #: ../../package-structure-code/declare-dependencies.md:625
 msgid "Recommendation: Which format to version control"
-msgstr ""
+msgstr "Recomendação: qual formato incluir no controle de versão"
 
 #: ../../package-structure-code/declare-dependencies.md:627
 msgid "Version control the standard `pylock.toml` format."
-msgstr ""
+msgstr "Inclua o formato padrão `pylock.toml` no controle de versão."
 
 #: ../../package-structure-code/declare-dependencies.md:630
 msgid ""
 "There is some maintenance cost from lock files. Maintainers should aim to"
 " update the lock file neither too rarely nor too often."
 msgstr ""
+"Arquivos de bloqueio exigem alguma manutenção. Mantenedores devem procurar "
+"atualizá-los nem muito raramente nem com frequência excessiva."
 
 #: ../../package-structure-code/declare-dependencies.md:632
 msgid ""
 "Too rarely means you risk missing updates with bugfixes, security "
 "patches, performance improvements, etc."
 msgstr ""
+"Atualizá-los muito raramente significa correr o risco de perder atualizações"
+" com correções de bugs, correções de segurança, melhorias de desempenho etc."
 
 #: ../../package-structure-code/declare-dependencies.md:634
 msgid ""
@@ -2143,10 +2220,14 @@ msgid ""
 "before maintainers of your dependencies catch them. Package managers are "
 "starting to support dependency cooldowns to mitigate this."
 msgstr ""
+"Atualizá-los com frequência excessiva pode introduzir bugs ou até "
+"vulnerabilidades de segurança antes que os mantenedores das dependências as "
+"identifiquem. Os gerenciadores de pacotes estão começando a oferecer suporte"
+" a períodos de espera para dependências para reduzir esse risco."
 
 #: ../../package-structure-code/declare-dependencies.md:638
 msgid "Recommendation: Updating a lock file"
-msgstr ""
+msgstr "Recomendação: atualizar um arquivo de bloqueio"
 
 #: ../../package-structure-code/declare-dependencies.md:640
 msgid ""
@@ -2155,11 +2236,15 @@ msgid ""
 "packages. Only override the cooldown if a new package has a needed bug "
 "fix or security patch."
 msgstr ""
+"Atualize os arquivos de bloqueio com frequência (por exemplo, semanalmente),"
+" mas configure um período de espera de vários dias para dependências para "
+"evitar instalar automaticamente os pacotes mais recentes. Ignore esse "
+"período somente se uma nova versão de um pacote contiver uma correção de bug"
+" ou de segurança necessária."
 
 #: ../../package-structure-code/declare-dependencies.md
-#, fuzzy
 msgid "Dependency cooldowns"
-msgstr "Especificações de dependências"
+msgstr "Períodos de espera para dependências"
 
 #: ../../package-structure-code/declare-dependencies.md:649
 msgid ""
@@ -2170,11 +2255,16 @@ msgid ""
 "with malware. Package manager tools are starting to support "
 "configurations for cooldowns"
 msgstr ""
+"Os [períodos de espera para dependências]( "
+"https://blog.pypi.org/posts/2026-04-02-incident-report-litellm-telnyx-supply-chain-attack/#dependency-cooldowns"
+" ) são fortemente recomendados por especialistas em segurança para evitar o "
+"download automático das atualizações mais recentes de pacotes, que podem ter"
+" sido comprometidas por malware. As ferramentas de gerenciamento de pacotes "
+"estão começando a oferecer configurações para esses períodos de espera"
 
 #: ../../package-structure-code/declare-dependencies.md:657
-#, fuzzy
 msgid "or in `pyproject.toml`"
-msgstr "Configuração do linter no `pyproject.toml`"
+msgstr "ou em `pyproject.toml`"
 
 #: ../../package-structure-code/declare-dependencies.md:663
 msgid ""
@@ -2182,14 +2272,18 @@ msgid ""
 "this is where new packages are commonly tested first. Automated testing "
 "code that resolves `[project.dependencies]` every time"
 msgstr ""
+"É importante integrar à CI arquivos de bloqueio que respeitem períodos de "
+"espera, pois é nela que novos pacotes costumam ser testados primeiro. O "
+"código de testes automatizados que resolve `[project.dependencies]` a cada "
+"execução"
 
 #: ../../package-structure-code/declare-dependencies.md:669
 msgid "can be replaced with lock file based installations"
-msgstr ""
+msgstr "pode ser substituído por instalações baseadas em arquivos de bloqueio"
 
 #: ../../package-structure-code/declare-dependencies.md:673
 msgid "after pylock.toml has been added to the project."
-msgstr ""
+msgstr "depois que pylock.toml for adicionado ao projeto."
 
 #: ../../package-structure-code/declare-dependencies.md:678
 msgid ""
@@ -2197,6 +2291,9 @@ msgid ""
 "nox) so consult their documentation for how to install dependencies from "
 "lock files with dependency cooldowns."
 msgstr ""
+"O suporte a isso varia entre ferramentas de testes automatizados (por "
+"exemplo, hatch e nox); portanto, consulte a documentação delas para saber "
+"como instalar dependências de arquivos de bloqueio com períodos de espera."
 
 #: ../../package-structure-code/declare-dependencies.md:683
 msgid ""
@@ -2206,6 +2303,11 @@ msgid ""
 "`pyproject.toml` to cap the supported versions of that dependency "
 "unless/until the code can be updated to support it."
 msgstr ""
+"Quando decidir atualizar um arquivo de bloqueio, teste se o ambiente "
+"resultante funciona antes de fazer o commit. Se ele falhar devido à "
+"atualização de alguma dependência, pode ser necessário atualizar o "
+"`pyproject.toml` para limitar as versões compatíveis dessa dependência, até "
+"que o código possa ser atualizado para dar suporte a ela."
 
 #: ../../package-structure-code/declare-dependencies.md:688
 msgid ""
@@ -2213,15 +2315,20 @@ msgid ""
 "when updating a lock file. The diff can be noisy so the main changes to "
 "focus on are"
 msgstr ""
+"Também pode ser útil, embora não seja necessário, conferir novamente o que "
+"mudou ao atualizar um arquivo de bloqueio. O diff pode conter muitas "
+"alterações, por isso as principais mudanças a observar são"
 
 #: ../../package-structure-code/declare-dependencies.md:690
 msgid "major version updates (e.g.  `pandas 2.X.X` -> `pandas 3.X.X`)"
 msgstr ""
+"atualizações de versões principais (por exemplo, `pandas 2.X.X` -> `pandas "
+"3.X.X`)"
 
 #: ../../package-structure-code/declare-dependencies.md:691
-#, fuzzy
 msgid "new transitive dependencies (i.e. not part of your `pyproject.toml`)"
-msgstr "Adicione dependências ao seu arquivo pyproject.toml"
+msgstr "novas dependências transitivas (ou seja, que não fazem parte do seu "
+"`pyproject.toml`)"
 
 #: ../../package-structure-code/declare-dependencies.md:694
 msgid ""
@@ -2229,6 +2336,9 @@ msgid ""
 "compatibility range declared in `pyproject.toml`. Projects that use lock "
 "files may want to have CI test other environments such as"
 msgstr ""
+"Um arquivo de bloqueio registra um ambiente para testes de CI, não toda a "
+"faixa de compatibilidade declarada no `pyproject.toml`. Projetos que usam "
+"arquivos de bloqueio podem querer que a CI teste outros ambientes, como"
 
 #: ../../package-structure-code/declare-dependencies.md:698
 msgid ""
@@ -2236,16 +2346,22 @@ msgid ""
 "dependency cooldowns. This lets you know if a dependency update breaks "
 "your package."
 msgstr ""
+"os pacotes mais recentes compatíveis com seu `pyproject.toml`, sujeitos aos "
+"períodos de espera para dependências. Isso permite identificar se uma "
+"atualização de dependência quebra seu pacote."
 
 #: ../../package-structure-code/declare-dependencies.md:701
 msgid ""
 "older supported versions of Python to let you know if a recent change to "
 "your package no longer works with an older Python release."
 msgstr ""
+"versões mais antigas do Python que ainda são compatíveis, para identificar "
+"se uma alteração recente no pacote deixou de funcionar em uma versão "
+"anterior do Python."
 
 #: ../../package-structure-code/declare-dependencies.md
 msgid "What about `requirements.txt`"
-msgstr ""
+msgstr "E quanto ao `requirements.txt`?"
 
 #: ../../package-structure-code/declare-dependencies.md:712
 msgid ""
@@ -2254,12 +2370,18 @@ msgid ""
 "files that pin a specific version for the system on which the command was"
 " run. They might look like"
 msgstr ""
+"Abordagens anteriores de bloqueio usavam `pip freeze` para gerar um "
+"`requirements.txt` que funcionava como arquivo de bloqueio. Esses arquivos "
+"mínimos fixam uma versão específica para o sistema no qual o comando foi "
+"executado. Eles podem ter esta aparência"
 
 #: ../../package-structure-code/declare-dependencies.md:722
 msgid ""
 "However, this minimal level of specificity has several downsides making "
 "lock files the preferred format:"
 msgstr ""
+"No entanto, esse nível mínimo de detalhamento tem várias desvantagens que "
+"tornam os arquivos de bloqueio o formato preferível:"
 
 #: ../../package-structure-code/declare-dependencies.md:724
 msgid ""
@@ -2270,6 +2392,13 @@ msgid ""
 "is needed to store this information (e.g. `requirements.ci.txt`, "
 "`requirements.py313-macos.txt`)"
 msgstr ""
+"As versões que satisfazem o `pyproject.toml` podem ser diferentes no seu "
+"computador Windows e no servidor Linux em que a CI é executada. Um único "
+"arquivo de bloqueio contém as informações necessárias para criar ambientes "
+"específicos de cada plataforma e versão do Python. Em contrapartida, são "
+"necessários arquivos `requirements.txt` separados para armazenar essas "
+"informações (por exemplo, `requirements.ci.txt`, "
+"`requirements.py313-macos.txt`)"
 
 #: ../../package-structure-code/declare-dependencies.md:730
 msgid ""
@@ -2280,6 +2409,13 @@ msgid ""
 " to have a different hash even if is given the same release version "
 "number."
 msgstr ""
+"Pacotes podem ser atualizados sem uma alteração no número da versão, tanto "
+"por motivos legítimos quanto maliciosos. Arquivos de bloqueio incluem hashes"
+" dos pacotes para detectar isso. Um "
+"[hash](https://en.wikipedia.org/wiki/Hash_function) é uma assinatura única "
+"calculada a partir do código, e qualquer alteração no código fará com que a "
+"versão publicada tenha um hash diferente, mesmo que receba o mesmo número de"
+" versão."
 
 #: ../../package-structure-code/declare-dependencies.md:736
 msgid ""
@@ -2287,6 +2423,10 @@ msgid ""
 "which dependencies are transitive, where the packages were downloaded "
 "from, etc.) that can help speed up future installs is lost."
 msgstr ""
+"Outros metadados determinados durante a resolução do `pyproject.toml` (por "
+"exemplo, quais dependências são transitivas, de onde os pacotes foram "
+"baixados etc.), que podem ajudar a acelerar instalações futuras, são "
+"perdidos."
 
 #: ../../package-structure-code/intro.md:163
 msgid "Intro"
@@ -2485,7 +2625,7 @@ msgstr "Configuração do pacote"
 
 #: ../../package-structure-code/intro.md:66
 msgid "✨ Package file structure ✨"
-msgstr ""
+msgstr "✨ Estrutura de arquivos do pacote ✨"
 
 #: ../../package-structure-code/intro.md:68
 msgid ""
@@ -7432,6 +7572,9 @@ msgid ""
 "Hatchling can also be used with any of the modern build tools including "
 "**Flit** and **PDM** if you prefer those for your day to day workflow."
 msgstr ""
+"O Hatchling também pode ser usado com qualquer uma das ferramentas modernas "
+"de build, incluindo **Flit** e **PDM**, se você preferir usá-las no seu "
+"fluxo de trabalho diário."
 
 #: ../../package-structure-code/python-package-versions.md:189
 msgid "Hatch example setup in your pyproject.toml"
