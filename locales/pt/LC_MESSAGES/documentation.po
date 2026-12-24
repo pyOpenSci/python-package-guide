@@ -22,15 +22,15 @@ msgstr ""
 
 #: ../../documentation/glossary.md:7
 msgid "Python packaging glossary"
-msgstr ""
+msgstr "Glossário de packaging em Python"
 
 #: ../../documentation/glossary.md:9
 msgid "Core packaging"
-msgstr ""
+msgstr "Conceitos essenciais de packaging"
 
 #: ../../documentation/glossary.md
 msgid "`__init__.py`"
-msgstr ""
+msgstr "`__init__.py`"
 
 #: ../../documentation/glossary.md:13
 msgid ""
@@ -39,10 +39,14 @@ msgid ""
 "can either be empty or contain code that runs when the package is "
 "imported."
 msgstr ""
+"Um arquivo Python especial que marca um diretório como um pacote Python. "
+"Quando o Python vê esse arquivo, ele sabe que a pasta contém código "
+"importável. Ele pode ficar vazio ou conter código que é executado quando o "
+"pacote é importado."
 
 #: ../../documentation/glossary.md:6
 msgid "API token"
-msgstr ""
+msgstr "Token de API"
 
 #: ../../documentation/glossary.md:19
 msgid ""
@@ -51,10 +55,14 @@ msgid ""
 "of a password. **Treat it like a password and never share it or commit it"
 " to version control**."
 msgstr ""
+"Uma chave secreta usada para autenticar no PyPI ou no TestPyPI ao publicar "
+"um pacote. Você gera uma nas configurações da sua conta e a usa no lugar de "
+"uma senha. **Trate-a como uma senha e nunca a compartilhe nem faça commit "
+"dela no controle de versão**."
 
 #: ../../documentation/glossary.md:12
 msgid "Build backend"
-msgstr ""
+msgstr "Backend de build"
 
 #: ../../documentation/glossary.md:25
 msgid ""
@@ -62,6 +70,9 @@ msgid ""
 "distribution files. In this guide, the build backend is Hatchling. You "
 "specify it in your `pyproject.toml` file under `[build-system]`."
 msgstr ""
+"A ferramenta que faz o trabalho real de build do seu pacote em arquivos de "
+"distribuição. Neste guia, o backend de build é o Hatchling. Você o "
+"especifica no seu arquivo `pyproject.toml` em `[build-system]`."
 
 #: ../../documentation/glossary.md:29
 msgid ""
@@ -70,10 +81,13 @@ msgid ""
 "documentation](https://packaging.python.org/en/latest/tutorials"
 "/packaging-projects/#choosing-a-build-backend)"
 msgstr ""
+"Você executa um build usando `hatch build`. Como alternativa, pode executar "
+"`python -m build`. [Referência: documentação oficial de Packaging em "
+"Python](https://packaging.python.org/en/latest/tutorials/packaging-projects/#choosing-a-build-backend)"
 
 #: ../../documentation/glossary.md:20
 msgid "Distribution files"
-msgstr ""
+msgstr "Arquivos de distribuição"
 
 #: ../../documentation/glossary.md:33
 msgid ""
@@ -81,10 +95,14 @@ msgid ""
 "are two common types: a wheel (`.whl`) and a source distribution "
 "(`.tar.gz`). See also `Wheel (.whl)` and `Source distribution (sdist)`."
 msgstr ""
+"Os arquivos que você envia para o PyPI para que outras pessoas possam "
+"instalar o seu pacote. Existem dois tipos comuns: um wheel (`.whl`) e uma "
+"distribuição de código-fonte (`.tar.gz`). Veja também `Wheel (.whl)` e "
+"`Distribuição de código-fonte (sdist)`."
 
 #: ../../documentation/glossary.md:26
 msgid "Module"
-msgstr ""
+msgstr "Módulo"
 
 #: ../../documentation/glossary.md:39
 msgid ""
@@ -92,10 +110,13 @@ msgid ""
 "or variables that can be imported. A package is made up of one or more "
 "modules."
 msgstr ""
+"Um único arquivo Python (`.py`) contendo código como funções, classes ou "
+"variáveis que podem ser importadas. Um pacote é composto por um ou mais "
+"módulos."
 
 #: ../../documentation/glossary.md:31
 msgid "`pyproject.toml`"
-msgstr ""
+msgstr "`pyproject.toml`"
 
 #: ../../documentation/glossary.md:44
 msgid ""
@@ -104,10 +125,14 @@ msgid ""
 "license. It can also configure tools such as Hatch, uv, and pytest. See "
 "also [Make your Python package PyPI ready](../tutorials/pyproject-toml)."
 msgstr ""
+"O arquivo de configuração na raiz do seu pacote Python. Escrito no formato "
+"TOML, ele armazena metadados como nome, versão, autores e licença. Também "
+"pode configurar ferramentas como Hatch, uv e pytest. Veja também [Deixe seu "
+"pacote Python pronto para o PyPI](../tutorials/pyproject-toml)."
 
 #: ../../documentation/glossary.md:37
 msgid "Python package"
-msgstr ""
+msgstr "Pacote Python"
 
 #: ../../documentation/glossary.md:50
 msgid ""
@@ -116,6 +141,10 @@ msgid ""
 " and a `pyproject.toml` file. This is sometimes referred to as a "
 "**regular package**."
 msgstr ""
+"Um diretório de código Python estruturado para poder ser instalado, "
+"importado e compartilhado com outras pessoas. Um pacote inclui pelo menos um "
+"arquivo `__init__.py` e um arquivo `pyproject.toml`. Às vezes isso é chamado "
+"de **pacote regular**."
 
 #: ../../documentation/glossary.md:55
 msgid ""
@@ -125,10 +154,14 @@ msgid ""
 "documentation](https://docs.python.org/3/glossary.html#term-namespace-"
 "package)."
 msgstr ""
+"Info: Você pode ouvir o termo **namespaced package**, que na verdade não é "
+"um pacote, mas um contêiner de subpacotes. Isso está fora do escopo deste "
+"guia. Se tiver interesse, consulte a [documentação do "
+"Python](https://docs.python.org/3/glossary.html#term-namespace-package)."
 
 #: ../../documentation/glossary.md:47
 msgid "PyPI / TestPyPI"
-msgstr ""
+msgstr "PyPI / TestPyPI"
 
 #: ../../documentation/glossary.md:60
 msgid ""
@@ -139,10 +172,15 @@ msgid ""
 "[test.pypi.org](https://test.pypi.org). See also [Publish your Python "
 "package to PyPI](../tutorials/publish-pypi)."
 msgstr ""
+"O PyPI (Python Package Index) é o repositório oficial onde pacotes Python "
+"são publicados e de onde são instalados. O TestPyPI é um ambiente de prática "
+"separado usado para aprender e testar workflows de publicação. Veja "
+"[pypi.org](https://pypi.org) e [test.pypi.org](https://test.pypi.org). Veja "
+"também [Publique seu pacote Python no PyPI](../tutorials/publish-pypi)."
 
 #: ../../documentation/glossary.md:55
 msgid "Source distribution (sdist)"
-msgstr ""
+msgstr "Distribuição de código-fonte (sdist)"
 
 #: ../../documentation/glossary.md:68
 msgid ""
@@ -151,10 +189,15 @@ msgid ""
 " from an sdist, tools build the package locally first. See also [Publish "
 "your Python package to PyPI](../tutorials/publish-pypi)."
 msgstr ""
+"Um dos dois tipos de arquivo de distribuição para um pacote Python. O sdist "
+"(`.tar.gz`) contém o código-fonte e os arquivos do projeto. Quando alguém "
+"instala a partir de um sdist, as ferramentas fazem o build do pacote "
+"localmente primeiro. Veja também [Publique seu pacote Python no "
+"PyPI](../tutorials/publish-pypi)."
 
 #: ../../documentation/glossary.md:61
 msgid "TOML"
-msgstr ""
+msgstr "TOML"
 
 #: ../../documentation/glossary.md:74
 msgid ""
@@ -162,10 +205,13 @@ msgid ""
 "TOML organizes data into tables such as `[project]` or `[tool.hatch]` and"
 " arrays. `pyproject.toml` uses TOML."
 msgstr ""
+"Tom's Obvious Minimal Language, um formato simples para arquivos de "
+"configuração. O TOML organiza os dados em tabelas como `[project]` ou "
+"`[tool.hatch]` e arrays. O `pyproject.toml` usa TOML."
 
 #: ../../documentation/glossary.md:66
 msgid "Trusted publishing"
-msgstr ""
+msgstr "Trusted Publishing"
 
 #: ../../documentation/glossary.md:79
 msgid ""
@@ -175,10 +221,15 @@ msgid ""
 "and automated publishing via GitHub Actions](../tutorials/trusted-"
 "publishing)."
 msgstr ""
+"Uma maneira segura de publicar no PyPI usando o GitHub Actions em vez de um "
+"token de API. Em vez de armazenar um token secreto, você configura o PyPI "
+"para confiar diretamente no seu repositório. Veja também [Configurar Trusted "
+"Publishing para publicação segura e automatizada via GitHub "
+"Actions](../tutorials/trusted-publishing)."
 
 #: ../../documentation/glossary.md:72
 msgid "Wheel (.whl)"
-msgstr ""
+msgstr "Wheel (.whl)"
 
 #: ../../documentation/glossary.md:85
 msgid ""
@@ -188,14 +239,19 @@ msgid ""
 "platforms. See also [Publish your Python package to PyPI](../tutorials"
 "/publish-pypi)."
 msgstr ""
+"O tipo de distribuição binária para um pacote Python. Um wheel é um formato "
+"binário pré-compilado (`.whl`, um arquivo ZIP) que instala diretamente sem "
+"uma etapa de build. Para muitos pacotes em Python puro, um único wheel "
+"funciona em várias plataformas. Veja também [Publique seu pacote Python no "
+"PyPI](../tutorials/publish-pypi)."
 
 #: ../../documentation/glossary.md:92
 msgid "Tools"
-msgstr ""
+msgstr "Ferramentas"
 
 #: ../../documentation/glossary.md
 msgid "copier"
-msgstr ""
+msgstr "copier"
 
 #: ../../documentation/glossary.md:96
 msgid ""
@@ -204,10 +260,14 @@ msgid ""
 "structure, configuration, and tooling quickly. See "
 "[copier.readthedocs.io](https://copier.readthedocs.io)."
 msgstr ""
+"Uma ferramenta de linha de comando para criar novos projetos a partir de "
+"templates. Neste guia, você pode usar o copier com o template de pacote da "
+"pyOpenSci para configurar estrutura, configuração e ferramentas rapidamente. "
+"Veja [copier.readthedocs.io](https://copier.readthedocs.io)."
 
 #: ../../documentation/glossary.md:6
 msgid "coverage.py"
-msgstr ""
+msgstr "coverage.py"
 
 #: ../../documentation/glossary.md:102
 msgid ""
@@ -215,10 +275,13 @@ msgid ""
 "as a percentage. It shows which lines and branches are covered. See "
 "[coverage.readthedocs.io](https://coverage.readthedocs.io)."
 msgstr ""
+"Uma ferramenta que mede quanto do seu código é exercitado pelos testes, "
+"geralmente em porcentagem. Ela mostra quais linhas e branches estão "
+"cobertas. Veja [coverage.readthedocs.io](https://coverage.readthedocs.io)."
 
 #: ../../documentation/glossary.md:11
 msgid "Hatch"
-msgstr ""
+msgstr "Hatch"
 
 #: ../../documentation/glossary.md:107
 msgid ""
@@ -228,10 +291,15 @@ msgid ""
 "[hatch.pypa.io](https://hatch.pypa.io). See also [Get to know "
 "Hatch](../tutorials/get-to-know-hatch)."
 msgstr ""
+"Uma ferramenta moderna de packaging e gerenciamento de projetos em Python. "
+"Neste guia, o Hatch é usado para fazer build de pacotes, gerenciar "
+"ambientes, executar scripts e publicar. A configuração fica no "
+"`pyproject.toml`. Veja [hatch.pypa.io](https://hatch.pypa.io). Veja também "
+"[Conheça o Hatch](../tutorials/get-to-know-hatch)."
 
 #: ../../documentation/glossary.md:18
 msgid "Hatchling"
-msgstr ""
+msgstr "Hatchling"
 
 #: ../../documentation/glossary.md:114
 msgid ""
@@ -240,10 +308,14 @@ msgid ""
 "files. See "
 "[hatch.pypa.io/latest/backend](https://hatch.pypa.io/latest/backend/)."
 msgstr ""
+"O backend de build usado pelo Hatch. Quando você executa `python -m build` "
+"ou `hatch build`, o Hatchling lê o `pyproject.toml` e cria os arquivos sdist "
+"e wheel. Veja "
+"[hatch.pypa.io/latest/backend](https://hatch.pypa.io/latest/backend/)."
 
 #: ../../documentation/glossary.md:24
 msgid "pip"
-msgstr ""
+msgstr "pip"
 
 #: ../../documentation/glossary.md:120
 msgid ""
@@ -251,10 +323,13 @@ msgid ""
 "from PyPI into an environment with commands such as `pip install package-"
 "name`. See [pip.pypa.io](https://pip.pypa.io)."
 msgstr ""
+"O instalador de pacotes padrão do Python. Você pode usá-lo para instalar "
+"pacotes do PyPI em um ambiente com comandos como `pip install package-name`. "
+"Veja [pip.pypa.io](https://pip.pypa.io)."
 
 #: ../../documentation/glossary.md:29
 msgid "pytest"
-msgstr ""
+msgstr "pytest"
 
 #: ../../documentation/glossary.md:125
 msgid ""
@@ -262,10 +337,13 @@ msgid ""
 " In this guide, pytest often runs through Hatch scripts. See "
 "[docs.pytest.org](https://docs.pytest.org)."
 msgstr ""
+"Um framework de testes Python amplamente usado para descobrir e executar "
+"testes. Neste guia, o pytest costuma ser executado por meio de scripts do "
+"Hatch. Veja [docs.pytest.org](https://docs.pytest.org)."
 
 #: ../../documentation/glossary.md:34
 msgid "Ruff"
-msgstr ""
+msgstr "Ruff"
 
 #: ../../documentation/glossary.md:130
 msgid ""
@@ -273,10 +351,13 @@ msgid ""
 " fix many styling issues. See "
 "[docs.astral.sh/ruff](https://docs.astral.sh/ruff)."
 msgstr ""
+"Um linter e formatador rápido para Python. Ele verifica o estilo e pode "
+"corrigir automaticamente muitos problemas de formatação. Veja "
+"[docs.astral.sh/ruff](https://docs.astral.sh/ruff)."
 
 #: ../../documentation/glossary.md:39
 msgid "Sphinx"
-msgstr ""
+msgstr "Sphinx"
 
 #: ../../documentation/glossary.md:135
 msgid ""
@@ -284,20 +365,25 @@ msgid ""
 "and documentation files to build a docs site. See [sphinx-"
 "doc.org](https://www.sphinx-doc.org)."
 msgstr ""
+"Um gerador de documentação para projetos Python. O Sphinx lê docstrings e "
+"arquivos de documentação para fazer o build de um site de documentação. Veja "
+"[sphinx-doc.org](https://www.sphinx-doc.org)."
 
 #: ../../documentation/glossary.md:44
 msgid "Twine"
-msgstr ""
+msgstr "Twine"
 
 #: ../../documentation/glossary.md:140
 msgid ""
 "A tool for securely uploading distribution files to PyPI or TestPyPI. See"
 " [twine.readthedocs.io](https://twine.readthedocs.io)."
 msgstr ""
+"Uma ferramenta para enviar arquivos de distribuição com segurança para o "
+"PyPI ou TestPyPI. Veja [twine.readthedocs.io](https://twine.readthedocs.io)."
 
 #: ../../documentation/glossary.md:48
 msgid "uv"
-msgstr ""
+msgstr "uv"
 
 #: ../../documentation/glossary.md:144
 msgid ""
@@ -305,14 +391,17 @@ msgid ""
 " uv to manage dependencies and run commands in project environments. See "
 "[docs.astral.sh/uv](https://docs.astral.sh/uv)."
 msgstr ""
+"Um gerenciador rápido de pacotes e ambientes Python. Neste guia, você pode "
+"usar o uv para gerenciar dependências e executar comandos em ambientes de "
+"projeto. Veja [docs.astral.sh/uv](https://docs.astral.sh/uv)."
 
 #: ../../documentation/glossary.md:149
 msgid "Hatch-specific concepts"
-msgstr ""
+msgstr "Conceitos específicos do Hatch"
 
 #: ../../documentation/glossary.md
 msgid "Hatch environment"
-msgstr ""
+msgstr "Ambiente Hatch"
 
 #: ../../documentation/glossary.md:153
 msgid ""
@@ -320,10 +409,13 @@ msgid ""
 "environments in `pyproject.toml` for testing, docs, builds, and style "
 "checks, each with its own dependencies and scripts."
 msgstr ""
+"Um ambiente Python isolado gerenciado pelo Hatch. Você pode definir vários "
+"ambientes no `pyproject.toml` para testes, documentação, builds e "
+"verificações de estilo, cada um com suas próprias dependências e scripts."
 
 #: ../../documentation/glossary.md:5
 msgid "Script (Hatch)"
-msgstr ""
+msgstr "Script (Hatch)"
 
 #: ../../documentation/glossary.md:158
 msgid ""
@@ -331,10 +423,13 @@ msgid ""
 "Scripts provide shortcuts such as `hatch run build:check` and `hatch run "
 "test:run`."
 msgstr ""
+"Um comando nomeado definido dentro de um ambiente Hatch no `pyproject.toml`. "
+"Os scripts fornecem atalhos como `hatch run build:check` e `hatch run "
+"test:run`."
 
 #: ../../documentation/glossary.md:10
 msgid "Task runner"
-msgstr ""
+msgstr "Executor de tarefas"
 
 #: ../../documentation/glossary.md:163
 msgid ""
@@ -342,14 +437,17 @@ msgid ""
 "function as a task runner by letting you define scripts that run in "
 "specific environments."
 msgstr ""
+"Uma ferramenta que automatiza workflows repetitivos de desenvolvimento. O "
+"Hatch pode funcionar como um executor de tarefas permitindo definir scripts "
+"que são executados em ambientes específicos."
 
 #: ../../documentation/glossary.md:168
 msgid "Development concepts"
-msgstr ""
+msgstr "Conceitos de desenvolvimento"
 
 #: ../../documentation/glossary.md
 msgid "Code coverage"
-msgstr ""
+msgstr "Cobertura de código"
 
 #: ../../documentation/glossary.md:172
 msgid ""
@@ -357,10 +455,13 @@ msgid ""
 "percentage. High coverage does not guarantee no bugs, but low coverage "
 "can indicate untested areas."
 msgstr ""
+"Uma medida de quanto do código-fonte é executado durante os testes, "
+"geralmente em porcentagem. Uma cobertura alta não garante ausência de bugs, "
+"mas uma cobertura baixa pode indicar áreas não testadas."
 
 #: ../../documentation/glossary.md:5
 msgid "Dependencies"
-msgstr ""
+msgstr "Dependências"
 
 #: ../../documentation/glossary.md:177
 msgid ""
@@ -368,10 +469,13 @@ msgid ""
 "include required dependencies, optional dependencies, and development "
 "dependencies."
 msgstr ""
+"Outros pacotes Python necessários para que o seu pacote funcione. Os tipos "
+"comuns incluem dependências obrigatórias, dependências opcionais e "
+"dependências de desenvolvimento."
 
 #: ../../documentation/glossary.md:10
 msgid "Docstring"
-msgstr ""
+msgstr "Docstring"
 
 #: ../../documentation/glossary.md:182
 msgid ""
@@ -379,10 +483,13 @@ msgid ""
 "behavior, inputs, and outputs. Docstrings can be used by tools such as "
 "Sphinx to generate API documentation."
 msgstr ""
+"Uma string no topo de uma função, classe ou módulo que descreve o "
+"comportamento, as entradas e as saídas. Docstrings podem ser usadas por "
+"ferramentas como o Sphinx para gerar documentação da API."
 
 #: ../../documentation/glossary.md:15
 msgid "End-to-end test"
-msgstr ""
+msgstr "Teste ponta a ponta (end-to-end)"
 
 #: ../../documentation/glossary.md:187
 msgid ""
@@ -390,40 +497,50 @@ msgid ""
 "scientific packages, tutorials executed during docs builds can serve as "
 "end-to-end tests."
 msgstr ""
+"Um teste que simula um workflow completo do usuário do início ao fim. Em "
+"pacotes científicos, tutoriais executados durante o build da documentação "
+"podem servir como testes ponta a ponta."
 
 #: ../../documentation/glossary.md:20
 msgid "Integration test"
-msgstr ""
+msgstr "Teste de integração"
 
 #: ../../documentation/glossary.md:192
 msgid ""
 "A test that checks how multiple functions or components work together. "
 "Unlike a unit test, it verifies behavior across a broader workflow."
 msgstr ""
+"Um teste que verifica como várias funções ou componentes trabalham juntos. "
+"Diferente de um teste unitário, ele verifica o comportamento em um workflow "
+"mais amplo."
 
 #: ../../documentation/glossary.md:24
 msgid "Linting"
-msgstr ""
+msgstr "Linting"
 
 #: ../../documentation/glossary.md:196
 msgid ""
 "Automatic checks for style issues, formatting problems, and potential "
 "errors in code."
 msgstr ""
+"Verificações automáticas para problemas de estilo, formatação e possíveis "
+"erros no código."
 
 #: ../../documentation/glossary.md:28
 msgid "Unit test"
-msgstr ""
+msgstr "Teste unitário"
 
 #: ../../documentation/glossary.md:200
 msgid ""
 "A test that checks one function or method in isolation. Unit tests are "
 "fast and help pinpoint where failures occur."
 msgstr ""
+"Um teste que verifica uma função ou método isoladamente. Testes unitários "
+"são rápidos e ajudam a identificar exatamente onde ocorrem as falhas."
 
 #: ../../documentation/glossary.md:32
 msgid "Version specifier / lower bound"
-msgstr ""
+msgstr "Especificador de versão / limite inferior"
 
 #: ../../documentation/glossary.md:204
 msgid ""
@@ -431,76 +548,92 @@ msgid ""
 "`numpy>=1.24` sets a lower bound so versions older than 1.24 are not "
 "used."
 msgstr ""
+"Uma restrição sobre quais versões de dependência são aceitas. Por exemplo, "
+"`numpy>=1.24` define um limite inferior para que versões anteriores à versão "
+"1.24 não sejam usadas."
 
 #: ../../documentation/glossary.md:209
 msgid "Git / GitHub"
-msgstr ""
+msgstr "Git / GitHub"
 
 #: ../../documentation/glossary.md
 msgid "git"
-msgstr ""
+msgstr "git"
 
 #: ../../documentation/glossary.md:213
 msgid "A tool for version control."
-msgstr ""
+msgstr "Uma ferramenta de controle de versão."
 
 #: ../../documentation/glossary.md:3
 msgid "GitHub"
-msgstr ""
+msgstr "GitHub"
 
 #: ../../documentation/glossary.md:216
 msgid ""
 "A service providing accounts and organizations to facilitate sharing "
 "repositories."
 msgstr ""
+"Um serviço que fornece contas e organizações para facilitar o "
+"compartilhamento de repositórios."
 
 #: ../../documentation/glossary.md:6
 msgid "GitHub Codespace"
-msgstr ""
+msgstr "GitHub Codespace"
 
 #: ../../documentation/glossary.md:219
 msgid ""
 "A cloud-based development environment that runs in a browser. See "
 "[github.com/features/codespaces](https://github.com/features/codespaces)."
 msgstr ""
+"Um ambiente de desenvolvimento baseado em nuvem que executa no navegador. "
+"Veja "
+"[github.com/features/codespaces](https://github.com/features/codespaces)."
 
 #: ../../documentation/glossary.md:10
 msgid "Scoped commit"
-msgstr ""
+msgstr "Commit focado (scoped commit)"
 
 #: ../../documentation/glossary.md:223
 msgid ""
 "A git commit that makes one focused change, such as one fix or one "
 "feature update. Scoped commits improve reviewability and history clarity."
 msgstr ""
+"Um commit do git que faz uma alteração focada, como uma correção ou "
+"atualização de recurso. Commits focados melhoram a facilidade de revisão e a "
+"clareza do histórico."
 
 #: ../../documentation/glossary.md:228
 msgid "Documentation"
-msgstr ""
+msgstr "Documentação"
 
 #: ../../documentation/glossary.md
 msgid "Code of conduct"
-msgstr "código de conduta"
+msgstr "Código de conduta"
 
 #: ../../documentation/glossary.md:232
 msgid ""
 "A document that sets expectations for how contributors and community "
 "members treat one another in a project."
 msgstr ""
+"Um documento que define as expectativas de como contribuidores e membros da "
+"comunidade tratam uns aos outros em um projeto."
 
 #: ../../documentation/glossary.md:4
 msgid "Contributing guide"
-msgstr ""
+msgstr "Guia de contribuição"
 
 #: ../../documentation/glossary.md:236
 msgid ""
 "A document, often `CONTRIBUTING.md`, that explains how others can "
 "contribute, including setup steps, workflow, and code style."
 msgstr ""
+"Um documento, geralmente `CONTRIBUTING.md`, que explica como outras pessoas "
+"podem contribuir, incluindo etapas de configuração, workflow e estilo de "
+"código."
 
 #: ../../documentation/glossary.md:8
 msgid "MyST Markdown"
-msgstr ""
+msgstr "MyST Markdown"
 
 #: ../../documentation/glossary.md:240
 msgid ""
@@ -509,24 +642,30 @@ msgid ""
 "features. See [myst-parser.readthedocs.io](https://myst-"
 "parser.readthedocs.io)."
 msgstr ""
+"Markedly Structured Text, uma variante de Markdown que suporta diretivas e "
+"roles do Sphinx. Ele permite criar documentação em Markdown mantendo os "
+"recursos do Sphinx. Veja "
+"[myst-parser.readthedocs.io](https://myst-parser.readthedocs.io)."
 
 #: ../../documentation/glossary.md:14
 msgid "README"
-msgstr ""
+msgstr "README"
 
 #: ../../documentation/glossary.md:246
 msgid ""
 "The front page of your package on GitHub and often on PyPI. A good README"
 " explains purpose, installation, usage, and support options."
 msgstr ""
+"A página inicial do seu pacote no GitHub e, muitas vezes, no PyPI. Um bom "
+"README explica o propósito, a instalação, o uso e as opções de suporte."
 
 #: ../../documentation/glossary.md:250
 msgid "AI"
-msgstr ""
+msgstr "IA"
 
 #: ../../documentation/glossary.md
 msgid "Generative AI / LLM"
-msgstr ""
+msgstr "IA generativa / LLM"
 
 #: ../../documentation/glossary.md:254
 msgid ""
@@ -534,10 +673,13 @@ msgid ""
 "stands for Large Language Model, the technology behind tools such as "
 "ChatGPT, GitHub Copilot, and Claude."
 msgstr ""
+"Sistemas de IA generativa produzem conteúdo como texto, código ou imagens. "
+"LLM significa Large Language Model (Modelo de Linguagem de Grande Escala), a "
+"tecnologia por trás de ferramentas como ChatGPT, GitHub Copilot e Claude."
 
 #: ../../documentation/hosting-tools/intro.md:1
 msgid "Tools to Build and Host your Documentation"
-msgstr ""
+msgstr "Ferramentas para Fazer o Build e Hospedar sua Documentação"
 
 #: ../../documentation/hosting-tools/intro.md:3
 msgid ""
@@ -546,6 +688,10 @@ msgid ""
 "[mkdocs](https://www.mkdocs.org/) for documentation. It is up to you to "
 "use the platform that you prefer for your documentation!"
 msgstr ""
+"A ferramenta mais comum para fazer o build de documentação no ecossistema "
+"Python atualmente é o Sphinx. No entanto, alguns mantenedores estão usando "
+"ferramentas como [mkdocs](https://www.mkdocs.org/) para documentação. Fica a "
+"seu critério usar a plataforma que preferir para sua documentação!"
 
 #: ../../documentation/hosting-tools/intro.md:8
 msgid ""
@@ -553,20 +699,29 @@ msgid ""
 "documentation. We talk about various syntax options that you can use when"
 " writing Sphinx documentation including mySt and rST."
 msgstr ""
+"Nesta seção, apresentamos o Sphinx como uma ferramenta comum para fazer o "
+"build de documentação. Falamos sobre várias opções de sintaxe que você pode "
+"usar ao escrever documentação no Sphinx, incluindo MyST e rST."
 
 #: ../../documentation/hosting-tools/intro.md:12
 msgid ""
 "We also talk about ways to publish your documentation online and Sphinx "
 "tools that might help you optimize your documentation website."
 msgstr ""
+"Também falamos sobre maneiras de publicar sua documentação online e "
+"ferramentas do Sphinx que podem ajudar você a otimizar seu site de "
+"documentação."
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:1
 msgid "Documentation syntax: markdown vs. myST vs. rst syntax to create your docs"
 msgstr ""
+"Sintaxe de documentação: Markdown vs. MyST vs. rST para criar sua "
+"documentação"
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:3
 msgid "There are three commonly used syntaxes for creating Python documentation:"
 msgstr ""
+"Existem três sintaxes comumente usadas para criar documentação em Python:"
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:4
 msgid ""
@@ -578,6 +733,13 @@ msgid ""
 " blocks and other custom elements to your documentation, you will need to"
 " use either **myST** or **rST**."
 msgstr ""
+"[Markdown](https://www.markdownguide.org/): Markdown é uma sintaxe de texto "
+"fácil de aprender. É a sintaxe padrão usada em Jupyter Notebooks. Existem "
+"ferramentas que você pode adicionar a um site Sphinx para permitir que ele "
+"renderize Markdown como HTML. No entanto, usar Markdown para escrever "
+"documentação tem limitações. Por exemplo, se você quiser adicionar "
+"referências, blocos de destaque coloridos e outros elementos personalizados "
+"à sua documentação, precisará usar **MyST** ou **rST**."
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:8
 msgid ""
@@ -588,6 +750,12 @@ msgid ""
 "the top as a favorite for documentation given the flexibility that it "
 "allows."
 msgstr ""
+"[rST (ReStructured "
+"Text):](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html). "
+"**rST** é a sintaxe nativa do Sphinx. O rST foi a sintaxe padrão "
+"usada para documentação por muitos anos. No entanto, nos últimos anos, o "
+"MyST se tornou o favorito para documentação devido à flexibilidade que "
+"oferece."
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:9
 msgid ""
@@ -597,44 +765,59 @@ msgid ""
 "offers both the rich functionality of rST combined with a simple-to-write"
 " markdown syntax."
 msgstr ""
+"[MyST:](https://myst-parser.readthedocs.io/en/latest/intro.html) MyST é uma "
+"combinação da sintaxe de `markdown` e `rST`. É uma boa opção se você está "
+"confortável escrevendo Markdown. O `myst` é preferido por muitos porque "
+"oferece tanto a funcionalidade rica do rST quanto uma sintaxe Markdown "
+"simples de escrever."
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:12
 msgid ""
 "While you can chose to use any of the syntaxes listed above, we suggest "
 "using `myST` because:"
 msgstr ""
+"Embora você possa escolher usar qualquer uma das sintaxes listadas acima, "
+"sugerimos usar `myST` porque:"
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:15
 msgid "It is a simpler syntax and thus easier to learn;"
-msgstr ""
+msgstr "É uma sintaxe mais simples e, portanto, mais fácil de aprender;"
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:16
 msgid ""
 "The above simplicity will make it easier for more people to contribute to"
 " your documentation."
 msgstr ""
+"A simplicidade acima facilita a contribuição de mais pessoas para a "
+"sua documentação."
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:17
 msgid ""
 "Most of your core Python package text files, such as your README.md file,"
 " are already in `.md` format"
 msgstr ""
+"A maioria dos arquivos de texto principais do seu pacote Python, como o "
+"arquivo README.md, já está no formato `.md`"
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:18
 msgid ""
 "`GitHub` and `Jupyter Notebooks` support markdown thus it's more widely "
 "used in the scientific ecosystem."
 msgstr ""
+"`GitHub` e `Jupyter Notebooks` suportam Markdown, portanto ele é mais "
+"amplamente usado no ecossistema científico."
 
 #: ../../documentation/hosting-tools/myst-markdown-rst-doc-syntax.md:22
 msgid ""
 "If you are on the fence about myST vs rst, you might find that **myST** "
 "is easier for more people to contribute to."
 msgstr ""
+"Se você estiver em dúvida entre MyST e rST, pode achar que o **MyST** "
+"facilita a contribuição de mais pessoas."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:1
 msgid "How to publish your Python package documentation online"
-msgstr ""
+msgstr "Como publicar a documentação do seu pacote Python online"
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:3
 msgid ""
@@ -642,50 +825,66 @@ msgid ""
 "documentation. Two free and commonly used ways to quickly create a "
 "documentation website hosting environment are below."
 msgstr ""
+"Sugerimos que você configure um serviço de hospedagem para a documentação do "
+"seu pacote Python. Abaixo estão duas maneiras gratuitas e comumente usadas "
+"para criar rapidamente um ambiente de hospedagem para um site de "
+"documentação."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:7
 msgid ""
 "You can host your documentation yourself using [GitHub "
 "Pages](https://pages.github.com/) or another online hosting service."
 msgstr ""
+"Você pode hospedar sua documentação por conta própria usando o [GitHub "
+"Pages](https://pages.github.com/) ou outro serviço de hospedagem online."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:8
 msgid ""
 "You can host your documentation using [Read the "
 "Docs](https://readthedocs.org/)."
 msgstr ""
+"Você pode hospedar sua documentação usando o [Read the "
+"Docs](https://readthedocs.org/)."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:10
 msgid "What is Read the Docs ?"
-msgstr ""
+msgstr "O que é Read the Docs?"
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:11
 msgid ""
 "[Read the Docs](https://readthedocs.org/) is a documentation hosting "
 "service that supports publishing your project's documentation."
 msgstr ""
+"O [Read the Docs](https://readthedocs.org/) é um serviço de hospedagem de "
+"documentação que dá suporte à publicação da documentação do seu projeto."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:13
 msgid ""
 "Read the Docs is a fully featured, free, documentation hosting service. "
 "Some of its many features include:"
 msgstr ""
+"O Read the Docs é um serviço gratuito e completo de hospedagem de "
+"documentação. Alguns de seus muitos recursos incluem:"
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:16
 msgid ""
 "Is free to host your documentation (but there are also paid tiers if you "
 "wish to customize hosting)"
 msgstr ""
+"É gratuito para hospedar sua documentação (mas também existem planos pagos "
+"se você quiser personalizar a hospedagem)"
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:17
 msgid "Automates building your documentation"
-msgstr ""
+msgstr "Automatiza o build da sua documentação"
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:18
 msgid ""
 "Allows you to turn on integration with pull requests where you can view "
 "documentation build progress (success vs failure)."
 msgstr ""
+"Permite ativar a integração com pull requests onde você pode visualizar o "
+"progresso do build da documentação (sucesso vs falha)."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:19
 msgid ""
@@ -693,20 +892,25 @@ msgid ""
 "older tagged versions of the docs if they are using older versions of "
 "your package."
 msgstr ""
+"Oferece suporte ao versionamento da sua documentação, permitindo que "
+"usuários consultem versões mais antigas marcadas com tags caso estejam "
+"usando versões mais antigas do seu pacote."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:20
 msgid "Supports downloading of documentation in PDF and other formats."
-msgstr ""
+msgstr "Oferece suporte ao download da documentação em PDF e outros formatos."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:21
 msgid ""
 "You can customize the documentation build using a **.readthedocs.yaml** "
 "file in your GitHub repository."
 msgstr ""
+"Você pode personalizar o build da documentação usando um arquivo "
+"**.readthedocs.yaml** no seu repositório GitHub."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:24
 msgid "What is GitHub Pages?"
-msgstr ""
+msgstr "O que é GitHub Pages?"
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:25
 msgid ""
@@ -716,10 +920,17 @@ msgid ""
 "or using a Continuous Integration setup, and then push to a branch in "
 "your GitHub repository that is setup to run the GitHub Pages web build."
 msgstr ""
+"O [GitHub "
+"Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) "
+"é um serviço gratuito de hospedagem web oferecido pelo GitHub. Usando o "
+"GitHub Pages, você pode fazer o build da documentação localmente ou usando "
+"uma configuração de Integração Contínua e, em seguida, enviar para uma "
+"branch no seu repositório GitHub configurada para executar o build web do "
+"GitHub Pages."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:33
 msgid "Read the Docs vs GitHub Pages"
-msgstr ""
+msgstr "Read the Docs vs GitHub Pages"
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:35
 msgid ""
@@ -727,6 +938,9 @@ msgid ""
 "However, you will need to do a bit more work to build and deploy your "
 "documentation if you use GitHub pages."
 msgstr ""
+"O GitHub Pages é uma ótima opção para a publicação da sua documentação. No "
+"entanto, você precisará de um pouco mais de trabalho para fazer o build e a "
+"publicação da documentação se usar o GitHub Pages."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:39
 msgid ""
@@ -734,16 +948,21 @@ msgid ""
 "service automates the entire process of building and deploying your "
 "documentation."
 msgstr ""
+"O Read the Docs pode ser configurado na sua conta de usuário do Read the "
+"Docs. O serviço automatiza todo o processo de build e publicação da sua "
+"documentação."
 
 #: ../../documentation/hosting-tools/publish-documentation-online.md:42
 msgid ""
 "If you don't want to maintain a documentation website for your Python "
 "package, we suggest using the Read the Docs website."
 msgstr ""
+"Se você não quiser manter um site de documentação para o seu pacote Python, "
+"sugerimos usar o site do Read the Docs."
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:1
 msgid "Using Sphinx to Build Python Package Documentation"
-msgstr ""
+msgstr "Usando o Sphinx para Fazer o Build da Documentação de Pacotes Python"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:17
 msgid ""
@@ -754,30 +973,40 @@ msgid ""
 "[mkdocs](https://www.mkdocs.org/) which is gaining popularity in the "
 "Python packaging ecosystem."
 msgstr ""
+"Nesta página discutimos o uso do [Sphinx](https://www.sphinx-doc.org/) para "
+"fazer o build da documentação voltada ao usuário do seu pacote. Embora o "
+"Sphinx seja atualmente a ferramenta mais usada no ecossistema Python "
+"científico, você pode ficar à vontade para explorar outras ferramentas de "
+"build de documentação como o [mkdocs](https://www.mkdocs.org/), que está "
+"ganhando popularidade no ecossistema de packaging em Python."
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:25
 msgid "Examples of documentation websites that we love:"
-msgstr ""
+msgstr "Exemplos de sites de documentação que adoramos:"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:27
 msgid "[GeoPandas](https://geopandas.org/en/stable/)"
-msgstr ""
+msgstr "[GeoPandas](https://geopandas.org/en/stable/)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:28
 msgid ""
 "[View rst to create landing "
 "page](https://raw.githubusercontent.com/geopandas/geopandas/main/doc/source/index.rst)"
 msgstr ""
+"[Ver rST para criar a página "
+"inicial](https://raw.githubusercontent.com/geopandas/geopandas/main/doc/source/index.rst)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:29
 msgid "[verde](https://www.fatiando.org/verde/latest/)"
-msgstr ""
+msgstr "[verde](https://www.fatiando.org/verde/latest/)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:30
 msgid ""
 "[View verde landing page code - rst "
 "file.](https://github.com/fatiando/verde/blob/main/doc/index.rst)"
 msgstr ""
+"[Ver o código da página inicial do verde - arquivo "
+"rST.](https://github.com/fatiando/verde/blob/main/doc/index.rst)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:31
 msgid ""
@@ -785,10 +1014,13 @@ msgid ""
 " page.](https://github.com/pyOpenSci/python-package-"
 "guide/blob/main/index.md)"
 msgstr ""
+"[Aqui está a nossa documentação se você quiser ver um exemplo em MyST de "
+"página "
+"inicial.](https://github.com/pyOpenSci/python-package-guide/blob/main/index.md)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:34
 msgid "Sphinx - a static site generator"
-msgstr ""
+msgstr "Sphinx - um gerador de sites estáticos"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:36
 msgid ""
@@ -799,26 +1031,36 @@ msgid ""
 "\"Statically\" which means that there is no generation or modification of"
 " the files on the fly."
 msgstr ""
+"O Sphinx é um [gerador de sites "
+"estáticos](https://www.cloudflare.com/learning/performance/static-site-generator/). "
+"Um gerador de sites estáticos é uma ferramenta que cria HTML para um site "
+"com base em um conjunto de templates. Os arquivos HTML são então servidos "
+"\"estaticamente\", o que significa que não há geração ou modificação dos "
+"arquivos em tempo real."
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:39
 msgid "Sphinx is written using Python."
-msgstr ""
+msgstr "O Sphinx é escrito em Python."
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:41
 msgid "Sphinx sites can be customized using extensions and themes"
-msgstr ""
+msgstr "Sites Sphinx podem ser personalizados usando extensões e temas"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:43
 msgid ""
 "The functionality of Sphinx can be extended using extensions and themes. "
 "A few examples include:"
 msgstr ""
+"A funcionalidade do Sphinx pode ser ampliada usando extensões e temas. "
+"Alguns exemplos incluem:"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:46
 msgid ""
 "You can apply documentation themes for quick generation of beautiful "
 "documentation."
 msgstr ""
+"Você pode aplicar temas de documentação para gerar rapidamente uma "
+"documentação bonita."
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:47
 msgid ""
@@ -827,6 +1069,10 @@ msgid ""
 "autodoc extension](https://www.sphinx-"
 "doc.org/en/master/usage/extensions/autodoc.html)"
 msgstr ""
+"Você pode [criar automaticamente a documentação para as funções e classes do "
+"seu pacote (a API do pacote) a partir das docstrings no seu código usando a "
+"extensão "
+"autodoc](https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:48
 msgid ""
@@ -834,6 +1080,9 @@ msgid ""
 "extension](https://www.sphinx-"
 "doc.org/en/master/usage/extensions/doctest.html)"
 msgstr ""
+"Você pode [executar e testar exemplos de código nas suas docstrings usando a "
+"extensão "
+"doctest](https://www.sphinx-doc.org/en/master/usage/extensions/doctest.html)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:49
 msgid ""
@@ -841,10 +1090,13 @@ msgid ""
 "syntax parsers to support easier-to-write syntax using tools such as [the"
 " MyST parser](https://myst-parser.readthedocs.io/)."
 msgstr ""
+"Embora o Sphinx ofereça suporte nativo à sintaxe `rST`, você pode adicionar "
+"parsers de sintaxe personalizados para usar sintaxes mais fáceis de escrever "
+"com ferramentas como [o parser MyST](https://myst-parser.readthedocs.io/)."
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:51
 msgid "Commonly used Sphinx themes"
-msgstr ""
+msgstr "Temas do Sphinx mais usados"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:53
 msgid ""
@@ -852,26 +1104,30 @@ msgid ""
 "most common Sphinx themes used in the Python scientific community "
 "include:"
 msgstr ""
+"Fique à vontade para usar o tema do Sphinx que preferir. No entanto, os "
+"temas do Sphinx mais comuns na comunidade Python científica incluem:"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:57
 msgid "[pydata-sphinx-theme](https://pydata-sphinx-theme.readthedocs.io/)"
-msgstr ""
+msgstr "[pydata-sphinx-theme](https://pydata-sphinx-theme.readthedocs.io/)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:58
 msgid "[sphinx-book-theme](https://sphinx-book-theme.readthedocs.io/)"
-msgstr ""
+msgstr "[sphinx-book-theme](https://sphinx-book-theme.readthedocs.io/)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:59
 msgid "[furo](https://pradyunsg.me/furo/quickstart/)"
-msgstr ""
+msgstr "[furo](https://pradyunsg.me/furo/quickstart/)"
 
 #: ../../documentation/hosting-tools/sphinx-python-package-documentation-tools.md:63
 msgid "This book is created using Sphinx and the `furo` theme."
-msgstr ""
+msgstr "Este livro é criado usando o Sphinx e o tema `furo`."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:1
 msgid "Optimizing your documentation so search engines (and other users) find it"
 msgstr ""
+"Otimizando sua documentação para que mecanismos de busca (e outros usuários) "
+"a encontrem"
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:3
 msgid ""
@@ -879,10 +1135,13 @@ msgid ""
 "to add some core Sphinx extensions (and theme settings) that will help "
 "search engines such as Google find your documentation."
 msgstr ""
+"Se você quer que mais pessoas encontrem seu pacote, pode adicionar algumas "
+"extensões principais do Sphinx (e configurações de tema) que ajudam "
+"mecanismos de busca como o Google a encontrar sua documentação."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:7
 msgid "Google Analytics"
-msgstr ""
+msgstr "Google Analytics"
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:11
 msgid ""
@@ -897,12 +1156,25 @@ msgid ""
 "[Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) and"
 " [Matomo](https://matomo.org) for web analytics."
 msgstr ""
+"O Google Analytics [não está em conformidade com o Regulamento Geral de "
+"Proteção de Dados europeu "
+"(GDPR)](https://matomo.org/blog/2022/05/google-analytics-4-gdpr/). Embora "
+"haja vários componentes nesse regulamento, um dos elementos centrais é que "
+"você precisa avisar aos usuários no seu site que está coletando dados e "
+"eles precisam consentir. Embora seja possível adicionar infraestrutura ao "
+"redor do Google Analytics para deixá-lo próximo de cumprir as regras do "
+"GDPR, a comunidade está aos poucos se afastando do Google e usando "
+"ferramentas abertas como [Plausible](https://plausible.io/), [Cloudflare "
+"Web Analytics](https://www.cloudflare.com/web-analytics/) e "
+"[Matomo](https://matomo.org) para análise da web."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:13
 msgid ""
 "pyOpenSci is currently looking into free options for open source "
 "developers."
 msgstr ""
+"A pyOpenSci está atualmente avaliando opções gratuitas para desenvolvedores "
+"open source."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:16
 msgid ""
@@ -915,6 +1187,14 @@ msgid ""
 "extension will add a Google Analytics site tag to each page of your "
 "documentation."
 msgstr ""
+"Alguns dos [temas do Sphinx como `pydata-sphinx-theme` e sphinx-book-theme "
+"têm suporte integrado para o Google "
+"Analytics](https://pydata-sphinx-theme.readthedocs.io/en/latest/user_guide/analytics.html#google-analytics). "
+"No entanto, se o tema que você escolheu não oferece suporte ao Google "
+"Analytics, você pode usar a [extensão "
+"`sphinxcontrib-gtagjs`](https://github.com/attakei/sphinxcontrib-gtagjs). "
+"Essa extensão adiciona uma tag de site do Google Analytics em cada página da "
+"sua documentação."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:22
 msgid ""
@@ -922,6 +1202,8 @@ msgid ""
 "sitemap.readthedocs.io/en/latest/index.html) for search engine "
 "optimization"
 msgstr ""
+"[sphinx-sitemap](https://sphinx-sitemap.readthedocs.io/en/latest/index.html) "
+"para otimização em mecanismos de busca"
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:24
 msgid ""
@@ -930,6 +1212,11 @@ msgid ""
 " is the most popular search engine. And if your documentation is search "
 "optimized, users are more likely to find your package!"
 msgstr ""
+"Embora estejamos tentando nos afastar do Google Analytics devido a questões "
+"de conformidade e privacidade, a otimização para mecanismos de busca ainda é "
+"importante. O Google é o mecanismo de busca mais popular. E se a sua "
+"documentação estiver otimizada para busca, há mais chances de os usuários "
+"encontrarem seu pacote!"
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:30
 msgid ""
@@ -938,10 +1225,14 @@ msgid ""
 "sitemap to Google and it will index your entire site. This over time can "
 "make the content on your site more visible to others when they search."
 msgstr ""
+"Se você quiser otimizar sua documentação para mecanismos de busca como o "
+"Google, vai querer um arquivo **sitemap.xml**. Você pode enviar esse sitemap "
+"ao Google e ele indexará todo o seu site. Com o tempo, isso pode tornar o "
+"conteúdo do seu site mais visível para outras pessoas quando pesquisarem."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:36
 msgid "This extension is lightweight."
-msgstr ""
+msgstr "Essa extensão é leve."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:38
 msgid ""
@@ -949,10 +1240,14 @@ msgid ""
 "and site your documentation base url](https://sphinx-"
 "sitemap.readthedocs.io/en/latest/getting-started.html)."
 msgstr ""
+"Ela [exige que você a adicione à lista de extensões do `conf.py` do Sphinx e "
+"informe a URL base da sua "
+"documentação](https://sphinx-sitemap.readthedocs.io/en/latest/getting-started.html)."
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:40
 msgid "[sphinxext.opengraph](https://github.com/sphinx-doc/sphinxext-opengraph)"
 msgstr ""
+"[sphinxext.opengraph](https://github.com/sphinx-doc/sphinxext-opengraph)"
 
 #: ../../documentation/hosting-tools/website-hosting-optimizing-your-docs.md:42
 msgid ""
@@ -965,87 +1260,94 @@ msgid ""
 "media and even for shares on collaboration platforms like Slack and "
 "Discourse."
 msgstr ""
+"O OpenGraph é uma extensão que permite adicionar metadados às páginas de "
+"conteúdo da sua documentação. [O protocolo OpenGraph permite que outros "
+"sites exibam uma prévia útil do conteúdo da sua página quando ela é "
+"compartilhada](https://www.freecodecamp.org/news/what-is-open-graph-and-how-can-i-use-it-for-my-website/#heading-what-is-open-graph). "
+"Isso é importante para quando as páginas da sua documentação são "
+"compartilhadas em redes sociais e até em plataformas de colaboração como "
+"Slack e Discourse."
 
 #: ../../documentation/index.md:3
 msgid "Documentation Overview"
-msgstr ""
+msgstr "Visão Geral da Documentação"
 
 #: ../../documentation/index.md:3 ../../documentation/index.md:10
 #: ../../documentation/index.md:21 ../../documentation/index.md:42
 msgid "Intro"
-msgstr ""
+msgstr "Introdução"
 
 #: ../../documentation/index.md:10
 msgid "Create Your Docs"
-msgstr ""
+msgstr "Crie Sua Documentação"
 
 #: ../../documentation/index.md:10
 msgid "Document Your Code (API)"
-msgstr ""
+msgstr "Documente Seu Código (API)"
 
 #: ../../documentation/index.md:10
 msgid "Create Package Tutorials"
-msgstr ""
+msgstr "Crie Tutoriais do Pacote"
 
 #: ../../documentation/index.md:10
 msgid "Write User Documentation"
-msgstr ""
+msgstr "Escreva Documentação para Usuários"
 
 #: ../../documentation/index.md:21
 msgid "Contributing File"
-msgstr ""
+msgstr "Arquivo Contributing"
 
 #: ../../documentation/index.md:21
 msgid "Development Guide"
-msgstr ""
+msgstr "Guia de Desenvolvimento"
 
 #: ../../documentation/index.md:21
 msgid "Changelog File"
-msgstr ""
+msgstr "Arquivo Changelog"
 
 #: ../../documentation/index.md:21
 msgid "Docs for Contributors & Maintainers"
-msgstr ""
+msgstr "Documentação para Contribuidores e Mantenedores"
 
 #: ../../documentation/index.md:32
 msgid "README file"
-msgstr ""
+msgstr "Arquivo README"
 
 #: ../../documentation/index.md:32
 msgid "Code of Conduct File"
-msgstr ""
+msgstr "Arquivo de Código de Conduta"
 
 #: ../../documentation/index.md:32
 msgid "LICENSE files"
-msgstr ""
+msgstr "Arquivos LICENSE"
 
 #: ../../documentation/index.md:32
 msgid "Community Docs"
-msgstr ""
+msgstr "Documentação da Comunidade"
 
 #: ../../documentation/index.md:42
 msgid "Sphinx for Docs"
-msgstr ""
+msgstr "Sphinx para Documentação"
 
 #: ../../documentation/index.md:42
 msgid "myST vs Markdown vs rst"
-msgstr ""
+msgstr "MyST vs Markdown vs rST"
 
 #: ../../documentation/index.md:42
 msgid "Publish Your Docs"
-msgstr ""
+msgstr "Publique Sua Documentação"
 
 #: ../../documentation/index.md:42
 msgid "Website Hosting and Optimization"
-msgstr ""
+msgstr "Hospedagem e Otimização do Site"
 
 #: ../../documentation/index.md:42
 msgid "Publication tools for your docs"
-msgstr ""
+msgstr "Ferramentas de publicação para sua documentação"
 
 #: ../../documentation/index.md:1
 msgid "Documentation for your Open Source Python Package"
-msgstr ""
+msgstr "Documentação para o Seu Pacote Python Open Source"
 
 #: ../../documentation/index.md:55
 msgid ""
@@ -1057,16 +1359,25 @@ msgid ""
 "requirements. Our requirements are focused on the documentation content "
 "of your package."
 msgstr ""
+"Observe que as ferramentas discutidas aqui são as que costumamos ver sendo "
+"usadas na comunidade. Conforme as ferramentas evoluem, vamos atualizar este "
+"guia. Se você estiver submetendo um pacote para revisão por pares na "
+"pyOpenSci e usar outras ferramentas que não estão listadas no nosso guia "
+"para fazer o build do seu pacote, ainda assim pode submeter para revisão! As "
+"ferramentas listadas aqui são sugestões, não requisitos. Nossos requisitos "
+"têm foco no conteúdo da documentação do seu pacote."
 
 #: ../../documentation/index.md:65
 msgid "Documentation is critical for your Python package's success"
-msgstr ""
+msgstr "A documentação é essencial para o sucesso do seu pacote Python"
 
 #: ../../documentation/index.md:67
 msgid ""
 "Documentation is as important to the success of your Python open source "
 "package as the code itself."
 msgstr ""
+"A documentação é tão importante para o sucesso do seu pacote Python open "
+"source quanto o próprio código."
 
 #: ../../documentation/index.md:70
 msgid ""
@@ -1074,26 +1385,33 @@ msgid ""
 " done. However, if users don't understand how to use your package in "
 "their workflows, then they won't use it."
 msgstr ""
+"Código de qualidade é, claro, valioso, pois é assim que seu pacote realiza "
+"as tarefas. No entanto, se os usuários não entenderem como usar seu pacote "
+"nos workflows deles, não vão usá-lo."
 
 #: ../../documentation/index.md:73
 msgid ""
 "Further, explicitly documenting how to contribute is important if you "
 "wish to build a base of contributors to your package."
 msgstr ""
+"Além disso, documentar explicitamente como contribuir é importante se você "
+"quiser construir uma base de contribuidores para o seu pacote."
 
 #: ../../documentation/index.md:76
 msgid "Two types of Python package users"
-msgstr ""
+msgstr "Dois tipos de usuários de pacotes Python"
 
 #: ../../documentation/index.md:78
 msgid ""
 "The documentation that you write for your package should target two types"
 " of users:"
 msgstr ""
+"A documentação que você escreve para o seu pacote deve atender a dois tipos "
+"de usuários:"
 
 #: ../../documentation/index.md:81
 msgid "1. Basic Tool Users"
-msgstr ""
+msgstr "1. Usuários Básicos da Ferramenta"
 
 #: ../../documentation/index.md:83
 msgid ""
@@ -1102,56 +1420,70 @@ msgid ""
 " expert programmers. But they might not have a background in software "
 "development. These users need to know:"
 msgstr ""
+"Usuários básicos da ferramenta são as pessoas que vão usar o código do seu "
+"pacote nos workflows Python delas. Elas podem ser novas em Python e/ou "
+"ciência de dados. Ou programadores experientes. Mas podem não ter "
+"experiência em desenvolvimento de software. Esses usuários precisam saber:"
 
 #: ../../documentation/index.md:88
 msgid "How to install your package"
-msgstr ""
+msgstr "Como instalar seu pacote"
 
 #: ../../documentation/index.md:89
 msgid "How to install dependencies that your package requires"
-msgstr ""
+msgstr "Como instalar as dependências que seu pacote exige"
 
 #: ../../documentation/index.md:90
 msgid "How to get started using the code base"
-msgstr ""
+msgstr "Como começar a usar a base de código"
 
 #: ../../documentation/index.md:91
 msgid ""
 "Information on how to cite your code / give you credit if they are using "
 "it in a research application."
 msgstr ""
+"Informações sobre como citar seu código / dar créditos a você caso estejam "
+"usando em uma aplicação de pesquisa."
 
 #: ../../documentation/index.md:93
 msgid ""
 "Information on the license that your code uses so they know how they can "
 "or can't use the code in an operational setting."
 msgstr ""
+"Informações sobre a licença que seu código usa, para que saibam como podem "
+"ou não usar o código em um ambiente operacional."
 
 #: ../../documentation/index.md:96
 msgid "2. Potential tool contributors"
-msgstr ""
+msgstr "2. Potenciais contribuidores da ferramenta"
 
 #: ../../documentation/index.md:98
 msgid ""
 "The other subset of users are more experienced and/or more engaged with "
 "your package. As such they are potential contributors. These users:"
 msgstr ""
+"O outro grupo de usuários é mais experiente e/ou mais engajado com o seu "
+"pacote. Por isso, são potenciais contribuidores. Esses usuários:"
 
 #: ../../documentation/index.md:102
 msgid "might have a software development background,"
-msgstr ""
+msgstr "podem ter experiência em desenvolvimento de software,"
 
 #: ../../documentation/index.md:103
 msgid ""
 "might also be able to contribute bug fixes to your package or updates to "
 "your documentation"
 msgstr ""
+"também podem contribuir com correções de bugs no seu pacote ou atualizações "
+"na sua documentação"
 
 #: ../../documentation/index.md:104
 msgid ""
 "might also just be users who will find spelling errors in your "
 "documentation, or bugs in your tutorials."
 msgstr ""
+"também podem ser simplesmente usuários que vão encontrar erros de ortografia "
+"na sua documentação ou bugs nos seus tutoriais."
 
 #: ../../documentation/index.md:106
 msgid ""
@@ -1159,18 +1491,25 @@ msgid ""
 "also need to understand how you'd like for them to contribute to your "
 "package. These potential contributors need:"
 msgstr ""
+"Esses usuários precisam de tudo que um usuário básico precisa. Mas também "
+"precisam entender como você gostaria que eles contribuíssem para o seu "
+"pacote. Esses potenciais contribuidores precisam de:"
 
 #: ../../documentation/index.md:110
 msgid ""
 "A development guide to help them understand the infrastructure used in "
 "your package repository."
 msgstr ""
+"Um guia de desenvolvimento para ajudá-los a entender a infraestrutura usada "
+"no repositório do seu pacote."
 
 #: ../../documentation/index.md:111
 msgid ""
 "Contributing guidelines that clarify the types of contributions that you "
 "welcome and how you'd prefer those contributions to be submitted."
 msgstr ""
+"Diretrizes de contribuição que deixem claros os tipos de contribuições que "
+"você aceita e como prefere que essas contribuições sejam enviadas."
 
 #: ../../documentation/index.md:114
 msgid ""
@@ -1180,10 +1519,16 @@ msgid ""
 "a code fix that includes a new test that covers an edge-case that they "
 "discovered."
 msgstr ""
+"É importante lembrar que a definição do que é uma contribuição pode ser "
+"ampla. Uma contribuição pode ser algo tão simples quanto um relato de bug. "
+"Ou corrigir um erro de ortografia na sua documentação. Ou pode ser uma "
+"correção de código que inclui um novo teste cobrindo um caso de borda que "
+"eles descobriram."
 
 #: ../../documentation/index.md:120
 msgid "Documentation elements that pyOpenSci looks for reviewing a Python package"
 msgstr ""
+"Elementos de documentação que a pyOpenSci avalia ao revisar um pacote Python"
 
 #: ../../documentation/index.md:122
 msgid ""
@@ -1192,6 +1537,11 @@ msgid ""
 "and elements that we look for specifically can be found in our peer "
 "review check list (see link below)."
 msgstr ""
+"Na revisão por pares aberta da pyOpenSci, buscamos uma estrutura de "
+"documentação que dê suporte tanto aos usuários da sua ferramenta quanto aos "
+"potenciais contribuidores. Os arquivos e elementos que buscamos "
+"especificamente podem ser encontrados na nossa checklist de revisão por "
+"pares (veja o link abaixo)."
 
 #: ../../documentation/index.md:127
 msgid ""
@@ -1199,10 +1549,12 @@ msgid ""
 "elements that you should consider in your package's documentation in more"
 " detail."
 msgstr ""
+"Neste guia, discutimos cada elemento obrigatório e também outros elementos "
+"que você deve considerar na documentação do seu pacote com mais detalhes."
 
 #: ../../documentation/index.md:131
 msgid "View pyOpenSci peer review check list"
-msgstr ""
+msgstr "Ver checklist de revisão por pares da pyOpenSci"
 
 #: ../../documentation/index.md:138
 msgid ""
@@ -1210,6 +1562,9 @@ msgid ""
 "in the image include code of conduct.md contributing.md license.txt and "
 "readme.md."
 msgstr ""
+"Imagem mostrando os arquivos no repositório GitHub do MovingPandas. Os "
+"arquivos na imagem incluem code of conduct.md contributing.md license.txt e "
+"readme.md."
 
 #: ../../documentation/index.md:144
 msgid ""
@@ -1217,10 +1572,13 @@ msgid ""
 "files in it including CONTRIBUTING.md, README.md, CODE_OF_CONDUCT.md and "
 "a LICENSE.txt file. *(screen shot taken Nov 23 2022)*"
 msgstr ""
+"Um exemplo do repositório GitHub do MovingPandas com todos os principais "
+"arquivos, incluindo CONTRIBUTING.md, README.md, CODE_OF_CONDUCT.md e um "
+"arquivo LICENSE.txt. *(captura de tela feita em 23 nov 2022)*"
 
 #: ../../documentation/index.md:147
 msgid "What's next in this Python package documentation section?"
-msgstr ""
+msgstr "O que vem a seguir nesta seção de documentação de pacotes Python?"
 
 #: ../../documentation/index.md:149
 msgid ""
@@ -1229,10 +1587,14 @@ msgid ""
 "will also suggest tools that you can use to build your user-facing "
 "documentation website."
 msgstr ""
+"Nesta seção do guia de pacotes da pyOpenSci, vamos mostrar as melhores "
+"práticas para configurar a documentação do seu pacote Python. Também vamos "
+"sugerir ferramentas que você pode usar para fazer o build do seu site de "
+"documentação voltado ao usuário."
 
 #: ../../documentation/index.md:154
 msgid "Todo"
-msgstr ""
+msgstr "A Fazer"
 
 #: ../../documentation/index.md:156
 msgid ""
@@ -1242,14 +1604,19 @@ msgid ""
 "is that the package should support, at least, the latest three Python "
 "versions (e.g., 3.8, 3.7, 3.6)."
 msgstr ""
+"Suporte a versões do Python Você deve sempre deixar explícito quais versões "
+"do Python seu pacote suporta. Manter compatibilidade com versões antigas do "
+"Python pode ser difícil conforme as funcionalidades mudam. Uma boa regra "
+"geral é que o pacote deve suportar, pelo menos, as três versões mais "
+"recentes do Python (por exemplo, 3.8, 3.7, 3.6)."
 
 #: ../../documentation/repository-files/changelog-file.md:1
 msgid "CHANGELOG.md Guide"
-msgstr ""
+msgstr "Guia do CHANGELOG.md"
 
 #: ../../documentation/repository-files/changelog-file.md:3
 msgid "Introduction"
-msgstr ""
+msgstr "Introdução"
 
 #: ../../documentation/repository-files/changelog-file.md:5
 msgid ""
@@ -1259,10 +1626,15 @@ msgid ""
 "contributors stay informed about new features, bug fixes, and other "
 "changes introduced in each release."
 msgstr ""
+"O documento `CHANGELOG.md` serve como um recurso valioso tanto para "
+"desenvolvedores quanto para usuários acompanharem a evolução de um projeto "
+"ao longo do tempo. Entender a estrutura e o propósito de um changelog ajuda "
+"usuários e contribuidores a se manterem informados sobre novos recursos, "
+"correções de bugs e outras alterações introduzidas em cada versão."
 
 #: ../../documentation/repository-files/changelog-file.md:7
 msgid "What is CHANGELOG.md?"
-msgstr ""
+msgstr "O que é CHANGELOG.md?"
 
 #: ../../documentation/repository-files/changelog-file.md:9
 msgid ""
@@ -1271,6 +1643,10 @@ msgid ""
 "users understand what has been added, fixed, modified, or removed with "
 "each version of the software."
 msgstr ""
+"O principal objetivo do `CHANGELOG.md` é fornecer um registro das alterações "
+"relevantes feitas no projeto a cada nova versão. Esse documento ajuda os "
+"usuários a entender o que foi adicionado, corrigido, modificado ou removido "
+"em cada versão do software."
 
 #: ../../documentation/repository-files/changelog-file.md:11
 msgid ""
@@ -1278,10 +1654,13 @@ msgid ""
 "simple resource for understanding what a changelog is and how to create a"
 " good changelog. It also includes examples of things to avoid."
 msgstr ""
+"[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) é um recurso ótimo "
+"e simples para entender o que é um changelog e como criar um bom changelog. "
+"Ele também inclui exemplos de coisas a evitar."
 
 #: ../../documentation/repository-files/changelog-file.md:13
 msgid "Versioning your Python package and semantic versioning"
-msgstr ""
+msgstr "Versionando seu pacote Python e versionamento semântico"
 
 #: ../../documentation/repository-files/changelog-file.md:16
 msgid ""
@@ -1289,20 +1668,25 @@ msgid ""
 "the changelog file is a good versioning scheme. Semantic Versioning is "
 "widely used across Python packages."
 msgstr ""
+"Um componente importante de um pacote que serve como base para o arquivo "
+"changelog é um bom esquema de versionamento. O Versionamento Semântico é "
+"amplamente usado em pacotes Python."
 
 #: ../../documentation/repository-files/changelog-file.md:17
 msgid ""
 "[Creating New Versions of Your Python Package](../../package-structure-"
 "code/python-package-versions.md)"
 msgstr ""
+"[Criando Novas Versões do Seu Pacote "
+"Python](../../package-structure-code/python-package-versions.md)"
 
 #: ../../documentation/repository-files/changelog-file.md:18
 msgid "[Semantic Versioning](https://semver.org)"
-msgstr ""
+msgstr "[Versionamento Semântico](https://semver.org)"
 
 #: ../../documentation/repository-files/changelog-file.md:21
 msgid "Why is it important?"
-msgstr ""
+msgstr "Por que isso é importante?"
 
 #: ../../documentation/repository-files/changelog-file.md:23
 msgid ""
@@ -1312,10 +1696,15 @@ msgid ""
 " changelog up-to-date, project maintainers can build trust with their "
 "user base and demonstrate their commitment to improving the software."
 msgstr ""
+"Um changelog bem mantido é essencial para uma comunicação transparente com "
+"usuários e desenvolvedores. Ele serve como um ponto central para documentar "
+"alterações e destaca o progresso feito em cada versão. Ao manter o changelog "
+"atualizado, os mantenedores do projeto podem construir confiança com sua "
+"base de usuários e demonstrar seu comprometimento em melhorar o software."
 
 #: ../../documentation/repository-files/changelog-file.md:25
 msgid "What does it include?"
-msgstr ""
+msgstr "O que ele inclui?"
 
 #: ../../documentation/repository-files/changelog-file.md:27
 msgid ""
@@ -1324,18 +1713,27 @@ msgid ""
 " format may vary depending on the project's conventions, some common "
 "elements found in changelogs for Python packages include:"
 msgstr ""
+"O conteúdo de um arquivo `CHANGELOG.md` geralmente segue um formato "
+"estruturado, detalhando as alterações introduzidas em cada versão. Embora o "
+"formato exato possa variar conforme as convenções do projeto, alguns "
+"elementos comuns encontrados em changelogs de pacotes Python incluem:"
 
 #: ../../documentation/repository-files/changelog-file.md:29
 msgid ""
 "**Versioning**: Clear identification of each release version using "
 "semantic versioning or another versioning scheme adopted by the project."
 msgstr ""
+"**Versionamento**: Identificação clara de cada versão lançada usando "
+"versionamento semântico ou outro esquema de versionamento adotado pelo "
+"projeto."
 
 #: ../../documentation/repository-files/changelog-file.md:31
 msgid ""
 "**Release Date**: The date when each version was released to the public, "
 "providing context for the timeline of changes."
 msgstr ""
+"**Data de Lançamento**: A data em que cada versão foi disponibilizada ao "
+"público, dando contexto à linha do tempo das alterações."
 
 #: ../../documentation/repository-files/changelog-file.md:33
 msgid ""
@@ -1343,6 +1741,9 @@ msgid ""
 "\"Added,\" \"Changed,\" \"Fixed,\" and \"Removed\" to facilitate "
 "navigation and understanding."
 msgstr ""
+"**Categorias de Alterações**: Organização das alterações em categorias como "
+"\"Added\", \"Changed\", \"Fixed\" e \"Removed\" para facilitar a navegação "
+"e o entendimento."
 
 #: ../../documentation/repository-files/changelog-file.md:35
 msgid ""
@@ -1350,6 +1751,9 @@ msgid ""
 "each category, including new features, enhancements, bug fixes, and "
 "deprecated functionality."
 msgstr ""
+"**Descrição das Alterações**: Uma descrição concisa das alterações feitas em "
+"cada categoria, incluindo novos recursos, melhorias, correções de bugs e "
+"funcionalidades descontinuadas."
 
 #: ../../documentation/repository-files/changelog-file.md:37
 msgid ""
@@ -1357,6 +1761,10 @@ msgid ""
 "tracker items or pull requests associated with each change, enabling "
 "users to access more detailed information if needed."
 msgstr ""
+"**Links para Issues ou Pull Requests**: Referências a itens relevantes no "
+"rastreador de issues ou pull requests associados a cada alteração, "
+"permitindo que os usuários acessem informações mais detalhadas se "
+"precisarem."
 
 #: ../../documentation/repository-files/changelog-file.md:39
 msgid ""
@@ -1364,6 +1772,10 @@ msgid ""
 "latest version, including any breaking changes or migration steps they "
 "need to be aware of."
 msgstr ""
+"**Instruções de Atualização**: Orientações para os usuários sobre como "
+"atualizar para a versão mais recente, incluindo quaisquer mudanças "
+"incompatíveis (breaking changes) ou etapas de migração às quais precisam "
+"estar atentos."
 
 #: ../../documentation/repository-files/changelog-file.md:41
 msgid ""
@@ -1371,18 +1783,21 @@ msgid ""
 "significant contributions to the release, fostering a sense of community "
 "and appreciation for their efforts."
 msgstr ""
+"**Reconhecimento de Contribuidores**: Agradecimento aos contribuidores que "
+"fizeram contribuições significativas para a versão, promovendo senso de "
+"comunidade e reconhecimento pelos esforços."
 
 #: ../../documentation/repository-files/changelog-file.md:43
 msgid "How do maintainers use it?"
-msgstr ""
+msgstr "Como os mantenedores o utilizam?"
 
 #: ../../documentation/repository-files/changelog-file.md:45
 msgid "Often you will see a changelog that documents a few things:"
-msgstr ""
+msgstr "Muitas vezes você verá um changelog que documenta algumas coisas:"
 
 #: ../../documentation/repository-files/changelog-file.md:47
 msgid "Unreleased Section"
-msgstr ""
+msgstr "Seção Unreleased (Não Lançada)"
 
 #: ../../documentation/repository-files/changelog-file.md:49
 msgid ""
@@ -1390,26 +1805,33 @@ msgid ""
 "`Unreleased` section. This is where you can add new fixes, updates and "
 "features that have been added to the package since the last release."
 msgstr ""
+"Commits ainda não lançados ficam no topo do changelog, geralmente em uma "
+"seção `Unreleased`. É aí que você pode adicionar novas correções, "
+"atualizações e recursos que foram incluídos no pacote desde a última versão."
 
 #: ../../documentation/repository-files/changelog-file.md:51
 msgid "This section might look something like this:"
-msgstr ""
+msgstr "Essa seção pode ser parecida com esta:"
 
 #: ../../documentation/repository-files/changelog-file.md:59
 msgid "Release Sections"
-msgstr ""
+msgstr "Seções de Release"
 
 #: ../../documentation/repository-files/changelog-file.md:61
 msgid ""
 "When you are ready to make a new release, you can move the elements into "
 "a section that is specific to that new release number."
 msgstr ""
+"Quando você estiver pronto para fazer uma nova release, pode mover os itens "
+"para uma seção específica para aquele novo número de versão."
 
 #: ../../documentation/repository-files/changelog-file.md:63
 msgid ""
 "This specific release section will sit below the unreleased section and "
 "can include any updates, additions, deprecations and contributors."
 msgstr ""
+"Essa seção específica de release ficará abaixo da seção Unreleased e pode "
+"incluir atualizações, adições, descontinuações e contribuidores."
 
 #: ../../documentation/repository-files/changelog-file.md:65
 msgid ""
@@ -1417,36 +1839,47 @@ msgid ""
 "features continue to be added there. At the same time, after releasing a "
 "version like v1.0 all of its features remain in that specific section."
 msgstr ""
+"Assim, a seção Unreleased fica sempre no topo do arquivo e novos recursos "
+"continuam sendo adicionados ali. Ao mesmo tempo, depois de lançar uma versão "
+"como a v1.0, todos os recursos dela permanecem naquela seção específica."
 
 #: ../../documentation/repository-files/changelog-file.md:83
 msgid "What does it look like?"
-msgstr ""
+msgstr "Qual é a aparência?"
 
 #: ../../documentation/repository-files/changelog-file.md:85
 msgid ""
 "This example comes from [Devicely](https://github.com/hpi-"
 "dhc/devicely/blob/main/CHANGELOG.md), a pyOpenSci accepted package."
 msgstr ""
+"Este exemplo vem do "
+"[Devicely](https://github.com/hpi-dhc/devicely/blob/main/CHANGELOG.md), um "
+"pacote aceito pela pyOpenSci."
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:3
 msgid "The CODE_OF_CONDUCT file - Python Packaging"
-msgstr ""
+msgstr "O arquivo CODE_OF_CONDUCT - Packaging em Python"
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:5
 msgid "Example CODE_OF_CONDUCT files"
-msgstr ""
+msgstr "Exemplos de arquivos CODE_OF_CONDUCT"
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:8
 msgid ""
 "[SciPy Code of Conduct file - notice they included theirs in their "
 "documentation](https://docs.scipy.org/doc/scipy/dev/conduct/code_of_conduct.html)"
 msgstr ""
+"[Arquivo de Código de Conduta do SciPy - note que eles incluíram o deles na "
+"própria "
+"documentação](https://docs.scipy.org/doc/scipy/dev/conduct/code_of_conduct.html)"
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:9
 msgid ""
 "[fatiando CODE_OF_CONDUCT.md "
 "file](https://github.com/fatiando/community/blob/main/CODE_OF_CONDUCT.md)"
 msgstr ""
+"[Arquivo CODE_OF_CONDUCT.md do "
+"fatiando](https://github.com/fatiando/community/blob/main/CODE_OF_CONDUCT.md)"
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:12
 msgid ""
@@ -1456,16 +1889,24 @@ msgid ""
 "community uses your tool. These users may have questions or encounter "
 "challenges using your package."
 msgstr ""
+"Seu pacote deve ter um arquivo `CODE_OF_CONDUCT.md` localizado na raiz do "
+"repositório. Quando houver pessoas usando seu pacote, você já pode "
+"considerar que existe uma comunidade ao redor dele. Parte dessa comunidade "
+"usa a sua ferramenta. Esses usuários podem ter dúvidas ou encontrar desafios "
+"ao usar seu pacote."
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:18
 msgid ""
 "Others in the community might want to contribute to your tool. They might"
 " fix bugs, update documentation and engage with the maintainer team."
 msgstr ""
+"Outras pessoas na comunidade podem querer contribuir com a sua ferramenta. "
+"Elas podem corrigir bugs, atualizar a documentação e interagir com a equipe "
+"de mantenedores."
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:22
 msgid "Why you need a CODE_OF_CONDUCT"
-msgstr ""
+msgstr "Por que você precisa de um CODE_OF_CONDUCT"
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:24
 msgid ""
@@ -1473,6 +1914,10 @@ msgid ""
 "maintainer team and your users from unhealthy behavior, it is important "
 "to have a [`CODE_OF_CONDUCT`](https://opensource.guide/code-of-conduct/)."
 msgstr ""
+"Para manter essa comunidade saudável e proteger você, sua equipe de "
+"mantenedores e seus usuários contra comportamentos prejudiciais, é "
+"importante ter um "
+"[`CODE_OF_CONDUCT`](https://opensource.guide/code-of-conduct/)."
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:28
 msgid ""
@@ -1482,6 +1927,11 @@ msgid ""
 "enforced if need be to protect others from harmful and/or negative "
 "behaviors."
 msgstr ""
+"O `CODE_OF_CONDUCT` é importante porque estabelece o que você espera em "
+"termos de como usuários e contribuidores interagem com os mantenedores e "
+"entre si. Ele também define regras e expectativas que podem ser aplicadas, "
+"se necessário, para proteger outras pessoas de comportamentos nocivos e/ou "
+"negativos."
 
 #: ../../documentation/repository-files/code-of-conduct-file.md:34
 msgid ""
@@ -1494,10 +1944,17 @@ msgid ""
 "Geoscience Python community's example "
 "here.](https://github.com/fatiando/community/blob/main/CODE_OF_CONDUCT.md)"
 msgstr ""
+"Se você não se sentir confortável criando o seu próprio texto de "
+"`CODE_OF_CONDUCT`, recomendamos adotar o texto de `CODE_OF_CONDUCT` usado no [Contributor "
+"Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/). "
+"[Muitas outras comunidades](https://www.contributor-covenant.org/adopters/) "
+"adotaram esse `CODE_OF_CONDUCT` como delas. Veja o [exemplo da comunidade "
+"Python de Geociências Fatiando a Terra "
+"aqui.](https://github.com/fatiando/community/blob/main/CODE_OF_CONDUCT.md)"
 
 #: ../../documentation/repository-files/contributing-file.md:2
 msgid "Your Python Package CONTRIBUTING File"
-msgstr ""
+msgstr "O Arquivo CONTRIBUTING do Seu Pacote Python"
 
 #: ../../documentation/repository-files/contributing-file.md:4
 msgid ""
@@ -1510,6 +1967,13 @@ msgid ""
 "GitHub/GitLab, and anything else that contributors might need to get "
 "started."
 msgstr ""
+"O **CONTRIBUTING.md** é o guia inicial para os contribuidores do seu "
+"projeto. Ele descreve como os contribuidores podem participar, quais tipos "
+"de contribuição você aceita e como devem interagir ou se relacionar com você "
+"e sua equipe de mantenedores. O guia de contribuição também deve incluir "
+"links para recursos introdutórios que mostrem como configurar ambientes de "
+"desenvolvimento, que tipo de workflow você espera no GitHub/GitLab e "
+"qualquer outra coisa que os contribuidores precisem para começar."
 
 #: ../../documentation/repository-files/contributing-file.md:6
 msgid ""
@@ -1520,22 +1984,32 @@ msgid ""
 "wants to contribute. This document creates a more collaborative and "
 "efficient development process for everyone."
 msgstr ""
+"Esse arquivo beneficia mantenedores e contribuidores. Para contribuidores, "
+"ele oferece um roteiro que ajuda a começar e facilita a primeira "
+"contribuição. Para mantenedores, responde às dúvidas mais frequentes e reduz "
+"o trabalho de explicar seu processo para cada pessoa que deseja contribuir. "
+"Esse documento cria um processo de desenvolvimento mais colaborativo e "
+"eficiente para todos."
 
 #: ../../documentation/repository-files/contributing-file.md:8
 msgid "CONTRIBUTING files lower barriers to entry"
-msgstr ""
+msgstr "Arquivos CONTRIBUTING diminuem as barreiras de entrada"
 
 #: ../../documentation/repository-files/contributing-file.md:10
 msgid ""
 "The contributing file lowers barriers to entry for new and seasoned "
 "contributors as it provides a roadmap."
 msgstr ""
+"O arquivo de contribuição diminui as barreiras de entrada para "
+"contribuidores novos e experientes por oferecer um roteiro."
 
 #: ../../documentation/repository-files/contributing-file.md:12
 msgid ""
 "**For Contributors**: It provides clear instructions on contributing, "
 "from reporting issues to submitting pull requests."
 msgstr ""
+"**Para Contribuidores**: Oferece instruções claras sobre como contribuir, "
+"desde relatar issues até enviar pull requests."
 
 #: ../../documentation/repository-files/contributing-file.md:13
 msgid ""
@@ -1543,6 +2017,9 @@ msgid ""
 " and standardizing processes, reducing the time spent clarifying common "
 "questions or handling incomplete issues or pull requests."
 msgstr ""
+"**Para Mantenedores**: Agiliza as contribuições ao definir expectativas e "
+"padronizar processos, reduzindo o tempo gasto esclarecendo dúvidas comuns ou "
+"lidando com issues ou pull requests incompletos."
 
 #: ../../documentation/repository-files/contributing-file.md:15
 msgid ""
@@ -1550,52 +2027,67 @@ msgid ""
 "of making it more welcoming and open to new and seasoned contributors. It"
 " also helps create a smoother workflow for everyone involved."
 msgstr ""
+"Incluir um arquivo CONTRIBUTING.md bem escrito no seu projeto é uma forma de "
+"torná-lo mais acolhedor e aberto para contribuidores novos e experientes. "
+"Ele também ajuda a criar um workflow mais fluido para todos os envolvidos."
 
 #: ../../documentation/repository-files/contributing-file.md:17
 msgid "Make it welcoming"
-msgstr ""
+msgstr "Torne-o acolhedor"
 
 #: ../../documentation/repository-files/contributing-file.md:19
 msgid ""
 "Make the guide welcoming. Use accessible language to encourage "
 "participation from contributors of all experience levels. For example:"
 msgstr ""
+"Torne o guia acolhedor. Use uma linguagem acessível para incentivar a "
+"participação de contribuidores com todos os níveis de experiência. Por "
+"exemplo:"
 
 #: ../../documentation/repository-files/contributing-file.md:21
 msgid ""
 "Avoid technical jargon or explain terms when necessary (for example, "
 "\"fork the repository\")."
 msgstr ""
+"Evite jargão técnico ou explique os termos quando necessário (por exemplo, "
+"\"faça um fork do repositório\")."
 
 #: ../../documentation/repository-files/contributing-file.md:22
 msgid ""
 "Include a friendly introduction, such as \"Thank you for your interest in"
 " contributing! We're excited to collaborate with you.\""
 msgstr ""
+"Inclua uma introdução amigável, como \"Obrigado pelo seu interesse em "
+"contribuir! Estamos animados para colaborar com você.\""
 
 #: ../../documentation/repository-files/contributing-file.md:23
 msgid "Highlight that all contributions, no matter how small, are valued."
 msgstr ""
+"Destaque que todas as contribuições, por menores que sejam, são valorizadas."
 
 #: ../../documentation/repository-files/contributing-file.md:25
 msgid "What a CONTRIBUTING.md file should contain"
-msgstr ""
+msgstr "O que um arquivo CONTRIBUTING.md deve conter"
 
 #: ../../documentation/repository-files/contributing-file.md:27
 msgid "Example contributing files"
-msgstr ""
+msgstr "Exemplos de arquivos contributing"
 
 #: ../../documentation/repository-files/contributing-file.md:30
 msgid ""
 "[PyGMT contributing "
 "file](https://github.com/GenericMappingTools/pygmt/blob/main/CONTRIBUTING.md)"
 msgstr ""
+"[Arquivo contributing do "
+"PyGMT](https://github.com/GenericMappingTools/pygmt/blob/main/CONTRIBUTING.md)"
 
 #: ../../documentation/repository-files/contributing-file.md:31
 msgid ""
 "[Verde's contributing "
 "file](https://github.com/fatiando/verde/blob/main/CONTRIBUTING.md)"
 msgstr ""
+"[Arquivo contributing do "
+"Verde](https://github.com/fatiando/verde/blob/main/CONTRIBUTING.md)"
 
 #: ../../documentation/repository-files/contributing-file.md:34
 msgid ""
@@ -1603,14 +2095,17 @@ msgid ""
 "located in the root of your repository next to [your **README.md** file"
 "](readme-file)."
 msgstr ""
+"Seu pacote Python deve incluir um arquivo chamado **CONTRIBUTING.md** "
+"localizado na raiz do seu repositório, ao lado do [seu arquivo "
+"**README.md**](readme-file)."
 
 #: ../../documentation/repository-files/contributing-file.md:37
 msgid "The CONTRIBUTING.md file should include information about:"
-msgstr ""
+msgstr "O arquivo CONTRIBUTING.md deve incluir informações sobre:"
 
 #: ../../documentation/repository-files/contributing-file.md:39
 msgid "The types of contributions that you welcome"
-msgstr ""
+msgstr "Os tipos de contribuições que você aceita"
 
 #: ../../documentation/repository-files/contributing-file.md:41
 msgid ""
@@ -1619,38 +2114,50 @@ msgid ""
 "the one that you'd like to help with. Otherwise, you can open a new "
 "issue..."
 msgstr ""
+"Exemplo: Aceitamos contribuições de todos os tipos. Se você quiser trabalhar "
+"em uma issue existente, confira nossas issues neste repositório e comente "
+"naquela em que gostaria de ajudar. Caso contrário, você pode abrir uma nova "
+"issue..."
 
 #: ../../documentation/repository-files/contributing-file.md:43
 msgid ""
 "How you'd like contributions to happen. Clearly outline your contribution"
 " process. For example:"
 msgstr ""
+"Como você gostaria que as contribuições acontecessem. Descreva claramente o "
+"seu processo de contribuição. Por exemplo:"
 
 #: ../../documentation/repository-files/contributing-file.md:44
 msgid "Should contributors address open issues"
-msgstr ""
+msgstr "Os contribuidores devem trabalhar em issues abertas"
 
 #: ../../documentation/repository-files/contributing-file.md:45
 msgid "Are new issues welcome?"
-msgstr ""
+msgstr "Novas issues são bem-vindas?"
 
 #: ../../documentation/repository-files/contributing-file.md:46
 msgid ""
 "Should contributors open a pull request (PR) directly or discuss changes "
 "first?"
 msgstr ""
+"Os contribuidores devem abrir um pull request (PR) diretamente ou discutir "
+"as alterações primeiro?"
 
 #: ../../documentation/repository-files/contributing-file.md:48
 msgid ""
 "Include instructions for the fork and pull request workflow and link to "
 "resources or guides explaining these steps (if available)."
 msgstr ""
+"Inclua instruções para o workflow de fork e pull request e adicione links "
+"para recursos ou guias que expliquem essas etapas (se disponíveis)."
 
 #: ../../documentation/repository-files/contributing-file.md:49
 msgid ""
 "Guidelines that you have in place for users submitting issues, pull "
 "requests, or asking questions."
 msgstr ""
+"Diretrizes que você adota para usuários que enviam issues, pull requests ou "
+"fazem perguntas."
 
 #: ../../documentation/repository-files/contributing-file.md:51
 msgid ""
@@ -1664,6 +2171,15 @@ msgid ""
 "structure-code/code-style-linting-format.html#code-linting-formatting-"
 "and-styling-tools), and so on."
 msgstr ""
+"Se você tiver um [guia de desenvolvimento](development-guide), inclua um "
+"link para ele. Esse guia deve oferecer instruções claras sobre como "
+"configurar o ambiente de desenvolvimento localmente. Também deve apresentar "
+"as ferramentas de CI que você usa e que podem simplificar o processo de "
+"contribuição (por exemplo, [pre-commit.ci "
+"bot](https://www.pyopensci.org/python-package-guide/package-structure-code/code-style-linting-format.html#pre-commit-ci), "
+"e assim por diante), [linters, formatadores de "
+"código](https://www.pyopensci.org/python-package-guide/package-structure-code/code-style-linting-format.html#code-linting-formatting-and-styling-tools), "
+"e assim por diante."
 
 #: ../../documentation/repository-files/contributing-file.md:53
 msgid ""
@@ -1672,26 +2188,31 @@ msgid ""
 "issues. Others use GitHub Discussions, Discourse, or even a Discord "
 "server."
 msgstr ""
+"Esse guia também deve incluir informações para quem quiser fazer perguntas. "
+"Alguns projetos aceitam perguntas como issues no GitHub ou GitLab. Outros "
+"usam GitHub Discussions, Discourse ou até um servidor no Discord."
 
 #: ../../documentation/repository-files/contributing-file.md:56
 msgid "The contributing file should also include:"
-msgstr ""
+msgstr "O arquivo contributing também deve incluir:"
 
 #: ../../documentation/repository-files/contributing-file.md:58
 msgid "A link to your [code of conduct](coc-file)"
-msgstr ""
+msgstr "Um link para o seu [código de conduta](coc-file)"
 
 #: ../../documentation/repository-files/contributing-file.md:59
 msgid "A link to your project's [LICENSE](license-file)"
-msgstr ""
+msgstr "Um link para a [LICENSE](license-file) do seu projeto"
 
 #: ../../documentation/repository-files/contributing-file.md:60
 msgid "A link to a [development guide](development-guide) if you have one"
 msgstr ""
+"Um link para um [guia de desenvolvimento](development-guide), se você tiver "
+"um"
 
 #: ../../documentation/repository-files/contributing-file.md:62
 msgid "Summary"
-msgstr ""
+msgstr "Resumo"
 
 #: ../../documentation/repository-files/contributing-file.md:64
 msgid ""
@@ -1700,10 +2221,14 @@ msgid ""
 "you make it easier for contributors to get involved and build a stronger,"
 " more collaborative community around your project."
 msgstr ""
+"Um arquivo CONTRIBUTING.md bem elaborado é o tapete de boas-vindas do seu "
+"projeto! Ao oferecer instruções claras, recursos úteis e um tom acolhedor, "
+"você facilita o envolvimento dos contribuidores e constrói uma comunidade "
+"mais forte e colaborativa em torno do seu projeto."
 
 #: ../../documentation/repository-files/development-guide.md:2
 msgid "What the development guide for your Python package should contain"
-msgstr ""
+msgstr "O que o guia de desenvolvimento do seu pacote Python deve conter"
 
 #: ../../documentation/repository-files/development-guide.md:4
 msgid ""
@@ -1712,28 +2237,36 @@ msgid ""
 "CONTRIBUTING.md file (discussed above). A development guide should "
 "clearly show technically proficient users how to:"
 msgstr ""
+"Idealmente, seu pacote também deve ter um guia de desenvolvimento. Esse "
+"arquivo pode ficar na documentação do seu pacote e deve ter um link no seu "
+"arquivo CONTRIBUTING.md (discutido acima). Um guia de desenvolvimento deve "
+"mostrar claramente a usuários tecnicamente experientes como:"
 
 #: ../../documentation/repository-files/development-guide.md:8
 msgid "Set up a development environment locally to work on your package"
 msgstr ""
+"Configurar um ambiente de desenvolvimento localmente para trabalhar no seu "
+"pacote"
 
 #: ../../documentation/repository-files/development-guide.md:9
 msgid "Run the test suite"
-msgstr ""
+msgstr "Executar a suíte de testes"
 
 #: ../../documentation/repository-files/development-guide.md:10
 msgid "Build documentation locally"
-msgstr ""
+msgstr "Fazer o build da documentação localmente"
 
 #: ../../documentation/repository-files/development-guide.md:12
 msgid "The development guide should also have guidelines for:"
-msgstr ""
+msgstr "O guia de desenvolvimento também deve conter diretrizes para:"
 
 #: ../../documentation/repository-files/development-guide.md:14
 msgid ""
 "code standards including docstring style, code format and any specific "
 "code approaches that the package follows."
 msgstr ""
+"padrões de código, incluindo estilo de docstrings, formatação de código e "
+"quaisquer abordagens específicas de código que o pacote adote."
 
 #: ../../documentation/repository-files/development-guide.md:16
 msgid ""
@@ -1741,30 +2274,37 @@ msgid ""
 "contributor submits a new feature or a change to an existing feature that"
 " will not be covered by your existing test suite."
 msgstr ""
+"Também é útil especificar os tipos de testes que você solicita caso um "
+"contribuidor envie um novo recurso ou uma alteração em um recurso existente "
+"que não esteja coberto pela sua suíte de testes atual."
 
 #: ../../documentation/repository-files/development-guide.md:18
 msgid ""
 "If you have time to document it, it's also helpful to document your "
 "maintainer workflow and release processes."
 msgstr ""
+"Se você tiver tempo para documentar, também é útil descrever seu workflow de "
+"manutenção e seus processos de release."
 
 #: ../../documentation/repository-files/development-guide.md:20
 msgid "Why a development guide is important"
-msgstr ""
+msgstr "Por que um guia de desenvolvimento é importante"
 
 #: ../../documentation/repository-files/development-guide.md:22
 msgid "It's valuable to have a development guide, in the case that you wish to:"
-msgstr ""
+msgstr "Vale a pena ter um guia de desenvolvimento caso você queira:"
 
 #: ../../documentation/repository-files/development-guide.md:25
 msgid "Onboard new maintainers."
-msgstr ""
+msgstr "Integrar novos mantenedores."
 
 #: ../../documentation/repository-files/development-guide.md:26
 msgid ""
 "Allow technically inclined contributors to make thoughtful and useful "
 "code based pull requests to your repository."
 msgstr ""
+"Permitir que contribuidores com perfil técnico enviem pull requests de "
+"código bem pensados e úteis para o seu repositório."
 
 #: ../../documentation/repository-files/development-guide.md:28
 msgid ""
@@ -1772,6 +2312,9 @@ msgid ""
 "documented in the case that we need to help you onboard new maintainers "
 "in the future."
 msgstr ""
+"Também é importante para a pyOpenSci que o workflow de manutenção esteja "
+"documentado, caso precisemos ajudar você a integrar novos mantenedores no "
+"futuro."
 
 #: ../../documentation/repository-files/development-guide.md:33
 msgid ""
@@ -1779,6 +2322,9 @@ msgid ""
 "allow users to skip building the package locally (especially if they are "
 "just updating text)."
 msgstr ""
+"Uma configuração bem pensada de integração contínua no seu repositório pode "
+"permitir que usuários deixem de fazer o build do pacote localmente "
+"(especialmente se estiverem apenas atualizando texto)."
 
 #: ../../documentation/repository-files/development-guide.md:38
 msgid ""
@@ -1787,6 +2333,10 @@ msgid ""
 "Some maintainers may also opt to include the development information in "
 "their contributing guide."
 msgstr ""
+"Embora fortemente recomendado, um guia de desenvolvimento não é um arquivo "
+"que a pyOpenSci exige para que um pacote seja elegível para revisão. Alguns "
+"mantenedores também podem optar por incluir as informações de "
+"desenvolvimento no próprio guia de contribuição."
 
 #: ../../documentation/repository-files/development-guide.md:44
 msgid ""
@@ -1794,10 +2344,14 @@ msgid ""
 " when creating a contributing guide](https://mozillascience.github.io"
 "/working-open-workshop/contributing/)"
 msgstr ""
+"[O site do Mozilla Science Lab tem um bom roteiro do que considerar ao criar "
+"um guia de "
+"contribuição](https://mozillascience.github.io/working-open-workshop/contributing/)"
 
 #: ../../documentation/repository-files/intro.md:1
 msgid "Documentation Files That Should be in your Python Package Repository"
 msgstr ""
+"Arquivos de Documentação que Devem Estar no Repositório do Seu Pacote Python"
 
 #: ../../documentation/repository-files/intro.md:3
 msgid ""
@@ -1805,6 +2359,9 @@ msgid ""
 " that you should have in your Python package repository. Your Python "
 "package should, at a minimum have the following files:"
 msgstr ""
+"Nesta seção do guia de packaging em Python, revisamos todos os arquivos que "
+"você deve ter no repositório do seu pacote Python. Seu pacote Python deve "
+"ter, no mínimo, os seguintes arquivos:"
 
 #: ../../documentation/repository-files/intro.md:7
 msgid ""
@@ -1813,6 +2370,11 @@ msgid ""
 "Below, you can see an example how GitHub evaluates community health. This"
 " community health link is available for all GitHub repositories."
 msgstr ""
+"Os arquivos mencionados acima (README, Código de Conduta, arquivo de "
+"licença, etc.) são usados como medida de saúde comunitária do pacote em "
+"várias plataformas online. Abaixo, você pode ver um exemplo de como o GitHub "
+"avalia a saúde da comunidade. Esse link de saúde da comunidade está "
+"disponível para todos os repositórios no GitHub."
 
 #: ../../documentation/repository-files/intro.md:13
 msgid ""
@@ -1822,6 +2384,11 @@ msgid ""
 "Security policy has a yellow circle next to it as that is missing from "
 "the repo."
 msgstr ""
+"Imagem mostrando a página de saúde da comunidade do repositório GitHub do "
+"MovingPandas com marcas verdes ao lado de cada arquivo, incluindo descrição, "
+"README, código de conduta, contributing, licença e templates de issue. Note "
+"que Security policy tem um círculo amarelo ao lado, pois está faltando no "
+"repositório."
 
 #: ../../documentation/repository-files/intro.md:19
 msgid ""
@@ -1831,6 +2398,11 @@ msgid ""
 "repo](https://github.com/movingpandas/movingpandas/community) *(screen "
 "shot taken Nov 23 2022)*"
 msgstr ""
+"O recurso de saúde da comunidade do GitHub verifica se há um arquivo "
+"README, entre outros elementos, ao avaliar a saúde comunitária do "
+"seu repositório. Este exemplo é do [repositório GitHub do "
+"MovingPandas](https://github.com/movingpandas/movingpandas/community) "
+"*(captura de tela feita em 23 nov 2022)*"
 
 #: ../../documentation/repository-files/intro.md:22
 msgid ""
@@ -1838,6 +2410,9 @@ msgid ""
 " keeps tabs on package health. Below you can see a similar evaluation of "
 "files in the GitHub repo as a measure of community health."
 msgstr ""
+"A [Snyk](https://snyk.io/advisor/python) é outra empresa bem conhecida que "
+"acompanha a saúde de pacotes. Abaixo você pode ver uma avaliação parecida "
+"dos arquivos no repositório GitHub como medida de saúde da comunidade."
 
 #: ../../documentation/repository-files/intro.md:26
 msgid ""
@@ -1846,6 +2421,10 @@ msgid ""
 " shows that it has 30 contributors and no funding. The package health "
 "score is 78/100."
 msgstr ""
+"Captura de tela da página da Snyk para o movingpandas. Ela mostra que o "
+"repositório tem arquivo README, arquivo contributing e código de conduta. "
+"Também mostra que tem 30 contribuidores e nenhum financiamento. A pontuação "
+"de saúde do pacote é 78/100."
 
 #: ../../documentation/repository-files/intro.md:32
 msgid ""
@@ -1853,20 +2432,26 @@ msgid ""
 "package health for moving pandas. Notice both platforms look for a README"
 " file. *(screen shot taken Nov 23 2022)*"
 msgstr ""
+"Captura de tela mostrando a saúde do pacote moving pandas na "
+"[SNYK](https://snyk.io/advisor/python/movingpandas). Note que ambas as "
+"plataformas procuram por um arquivo README. *(captura de tela feita em 23 "
+"nov 2022)*"
 
 #: ../../documentation/repository-files/license-files.md:8
 msgid "License files for Python open source software"
-msgstr ""
+msgstr "Arquivos de licença para software Python open source"
 
 #: ../../documentation/repository-files/license-files.md:10
 msgid ""
 "Want to learn how to add a license file to your GitHub repository? Check "
 "out this lesson."
 msgstr ""
+"Quer aprender como adicionar um arquivo de licença ao seu repositório "
+"GitHub? Confira esta lição."
 
 #: ../../documentation/repository-files/license-files.md:17
 msgid "What is a Open Source License file?"
-msgstr ""
+msgstr "O que é um arquivo de Licença Open Source?"
 
 #: ../../documentation/repository-files/license-files.md:19
 msgid ""
@@ -1875,10 +2460,14 @@ msgid ""
 "describes to your users how they can legally use  (and not use) your "
 "package."
 msgstr ""
+"Quando falamos sobre arquivos LICENSE, estamos nos referindo a um arquivo no "
+"seu repositório GitHub ou GitLab que contém texto com validade jurídica "
+"descrevendo aos usuários como eles podem (e não podem) usar legalmente o seu "
+"pacote."
 
 #: ../../documentation/repository-files/license-files.md:23
 msgid "Why licenses are important"
-msgstr ""
+msgstr "Por que licenças são importantes"
 
 #: ../../documentation/repository-files/license-files.md:25
 msgid ""
@@ -1886,22 +2475,25 @@ msgid ""
 "protects both you as a maintainer and your users. The license file helps "
 "your users and the community understand:"
 msgstr ""
+"Um arquivo de licença é importante para todos os projetos open source porque "
+"protege tanto você como mantenedor quanto os seus usuários. O arquivo de "
+"licença ajuda os usuários e a comunidade a entender:"
 
 #: ../../documentation/repository-files/license-files.md:27
 msgid "How they can use your software"
-msgstr ""
+msgstr "Como eles podem usar o seu software"
 
 #: ../../documentation/repository-files/license-files.md:28
 msgid "Whether the software can be reused or adapted for other purposes"
-msgstr ""
+msgstr "Se o software pode ser reutilizado ou adaptado para outros fins"
 
 #: ../../documentation/repository-files/license-files.md:29
 msgid "How people can contribute to your project"
-msgstr ""
+msgstr "Como as pessoas podem contribuir com o seu projeto"
 
 #: ../../documentation/repository-files/license-files.md:31
 msgid "and more."
-msgstr ""
+msgstr "e mais."
 
 #: ../../documentation/repository-files/license-files.md:33
 msgid ""
@@ -1910,16 +2502,22 @@ msgid ""
 "package.](https://opensource.guide/legal/#just-give-me-the-tldr-on-what-i"
 "-need-to-protect-my-project)"
 msgstr ""
+"[Leia mais sobre por que arquivos de licença são essenciais para proteger "
+"tanto você como mantenedor quanto os usuários do seu pacote Python "
+"científico open "
+"source.](https://opensource.guide/legal/#just-give-me-the-tldr-on-what-i-need-to-protect-my-project)"
 
 #: ../../documentation/repository-files/license-files.md:35
 msgid "Where to store your license"
-msgstr ""
+msgstr "Onde armazenar sua licença"
 
 #: ../../documentation/repository-files/license-files.md:37
 msgid ""
 "Your `LICENSE` file should be stored at root of your GitHub / GitLab "
 "repository."
 msgstr ""
+"Seu arquivo `LICENSE` deve ser armazenado na raiz do seu repositório GitHub "
+"/ GitLab."
 
 #: ../../documentation/repository-files/license-files.md:39
 msgid ""
@@ -1929,16 +2527,23 @@ msgid ""
 "templates provided both by GitHub and/or the "
 "[choosealicense.com](https://choosealicense.com/) website."
 msgstr ""
+"Alguns mantenedores personalizam o texto de seus arquivos de licença por "
+"motivos específicos. No entanto, se você está apenas começando, sugerimos "
+"selecionar uma licença permissiva e usar os templates de texto jurídico "
+"fornecidos pelo GitHub e/ou pelo site "
+"[choosealicense.com](https://choosealicense.com/)."
 
 #: ../../documentation/repository-files/license-files.md:42
 msgid ""
 "Licenses are legally binding, as such you should avoid trying to create "
 "your own license unless you have the guidance of legal council."
 msgstr ""
+"Licenças têm validade jurídica, por isso você deve evitar tentar criar sua "
+"própria licença a menos que tenha orientação jurídica especializada."
 
 #: ../../documentation/repository-files/license-files.md:44
 msgid "Use open permissive licenses when possible"
-msgstr ""
+msgstr "Use licenças abertas permissivas sempre que possível"
 
 #: ../../documentation/repository-files/license-files.md:46
 msgid ""
@@ -1948,10 +2553,15 @@ msgid ""
 "review](https://www.pyopensci.org/about-peer-review/index.html), then we "
 "require an OSI approved license."
 msgstr ""
+"Geralmente sugerimos que você use uma licença permissiva aprovada pela [Open "
+"Source Initiative (OSI)](https://opensource.org/license). Se você estiver "
+"[submetendo seu pacote para revisão por pares na "
+"pyOpenSci](https://www.pyopensci.org/about-peer-review/index.html), exigimos "
+"uma licença aprovada pela OSI."
 
 #: ../../documentation/repository-files/license-files.md:50
 msgid "Copyleft licenses"
-msgstr ""
+msgstr "Licenças copyleft"
 
 #: ../../documentation/repository-files/license-files.md:51
 msgid ""
@@ -1964,6 +2574,15 @@ msgid ""
 "source code so others can do the same. Copyleft licenses are \"sticky\" "
 "in that they are designed to ensure that more free software is created."
 msgstr ""
+"A outra grande categoria de licenças são as [licenças "
+"\"copyleft\"](https://en.wikipedia.org/wiki/Copyleft). Licenças copyleft "
+"exigem que quem usar seu trabalho o redistribua com os mesmos (ou maiores) "
+"direitos de modificar, copiar, compartilhar e redistribuir. Em outras "
+"palavras, licenças copyleft proíbem que alguém pegue seu trabalho, crie uma "
+"versão proprietária e o redistribua sem fornecer o código-fonte para que "
+"outros façam o mesmo. Licenças copyleft são \"aderentes\" (sticky) no "
+"sentido de que são projetadas para garantir que mais software livre seja "
+"criado."
 
 #: ../../documentation/repository-files/license-files.md:56
 #, python-brace-format
@@ -1979,16 +2598,28 @@ msgid ""
 "aware of power dynamics in computing as well as the practical problems of"
 " license compatibility (discussed below)."
 msgstr ""
+"A diferença entre licenças copyleft e permissivas é uma divisão cultural "
+"importante no software livre e open source (por exemplo, veja "
+"{footcite}`hunterReclaimingComputingCommons2016`, "
+"{footcite}`gnuprojectWhatFreeSoftware2019`, "
+"{footcite}`gnuprojectWhatCopyleft2022`). É importante entender essa "
+"diferença ao escolher sua licença. As licenças copyleft representam a parte "
+"\"livre\" de \"software livre e open source\". O software livre e open source é "
+"intrinsecamente político, e é importante estar ciente das dinâmicas de poder "
+"na computação, bem como dos problemas práticos de compatibilidade de "
+"licenças (discutidos abaixo)."
 
 #: ../../documentation/repository-files/license-files.md:61
 msgid "How to choose a license"
-msgstr ""
+msgstr "Como escolher uma licença"
 
 #: ../../documentation/repository-files/license-files.md:63
 msgid ""
 "To select your license, we suggest that you use GitHub's [Choose a "
 "License tool](https://choosealicense.com/)."
 msgstr ""
+"Para selecionar sua licença, sugerimos usar a [ferramenta Choose a "
+"License](https://choosealicense.com/) do GitHub."
 
 #: ../../documentation/repository-files/license-files.md:66
 msgid ""
@@ -1997,10 +2628,14 @@ msgid ""
 "repository. However in some cases the license that you want is not "
 "available through that online process."
 msgstr ""
+"Se você escolher sua licença ao criar um novo repositório no GitHub, também "
+"poderá obter automaticamente uma cópia em texto do arquivo de licença para "
+"adicionar ao seu repositório. No entanto, em alguns casos, a licença "
+"desejada não está disponível nesse processo online."
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "License recommendations from the SciPy package"
-msgstr ""
+msgstr "Recomendações de licença do pacote SciPy"
 
 #: ../../documentation/repository-files/license-files.md:72
 msgid ""
@@ -2012,6 +2647,12 @@ msgid ""
 " a highlight of this text which outlines license that are compatible with"
 " the modified BSD license that SciPy uses."
 msgstr ""
+"[A documentação do SciPy tem uma excelente visão geral sobre "
+"licenças.](https://docs.scipy.org/doc/scipy/dev/core-dev/index.html#licensing) "
+"Um dos principais pontos que essa documentação recomenda é garantir que a "
+"licença escolhida seja compatível com as licenças usadas em grande parte do "
+"ecossistema Python científico. Abaixo está um destaque desse texto que lista "
+"as licenças compatíveis com a licença BSD modificada usada pelo SciPy."
 
 #: ../../documentation/repository-files/license-files.md:78
 msgid ""
@@ -2020,6 +2661,10 @@ msgid ""
 "Apache and custom licenses that require attribution/citation or prohibit "
 "use for commercial purposes."
 msgstr ""
+"Outras licenças compatíveis com a licença BSD modificada que o SciPy usa são "
+"BSD de 2 cláusulas, MIT e PSF. Licenças incompatíveis são GPL, Apache e "
+"licenças personalizadas que exigem atribuição/citação ou proíbem uso para "
+"fins comerciais."
 
 #: ../../documentation/repository-files/license-files.md:80
 msgid ""
@@ -2028,12 +2673,18 @@ msgid ""
 "either BSD or MIT as your license. If you are unsure, the MIT license "
 "tends to be a simpler easier-to-understand option."
 msgstr ""
+"Se o seu objetivo principal for que seu código seja usado por outros grandes "
+"pacotes do ecossistema científico, também recomendamos considerar BSD ou MIT "
+"como sua licença. Se você não tiver certeza, a licença MIT costuma ser uma "
+"opção mais simples e fácil de entender."
 
 #: ../../documentation/repository-files/license-files.md:85
 msgid ""
 "Important: make sure that you closely follow the guidelines outlines by "
 "the License that you chose"
 msgstr ""
+"Importante: certifique-se de seguir atentamente as diretrizes definidas "
+"pela licença que você escolheu"
 
 #: ../../documentation/repository-files/license-files.md:87
 msgid ""
@@ -2041,6 +2692,9 @@ msgid ""
 "in your package and also how others can (or can not) use the code in your"
 " package."
 msgstr ""
+"Cada licença tem diretrizes diferentes sobre qual código você pode usar no "
+"seu pacote e também sobre como outras pessoas podem (ou não) usar o código "
+"do seu pacote."
 
 #: ../../documentation/repository-files/license-files.md:90
 msgid ""
@@ -2048,6 +2702,9 @@ msgid ""
 " license for the code that you are using also complies with the license "
 "that you selected for your package."
 msgstr ""
+"Se você reaproveitar código de outras ferramentas ou fontes online, "
+"certifique-se de que a licença do código que está usando também seja "
+"compatível com a licença que você escolheu para o seu pacote."
 
 #: ../../documentation/repository-files/license-files.md:94
 msgid ""
@@ -2056,6 +2713,11 @@ msgid ""
 "licenses are those that cover the software you plan to include in your "
 "package. Your package is protected by an \"outbound\" license."
 msgstr ""
+"Uma maneira útil de pensar sobre compatibilidade de licenças é a distinção "
+"entre compatibilidade de **\"entrada\" (inbound)** e de **\"saída\" "
+"(outbound)**. Licenças de \"entrada\" são aquelas que cobrem o software que "
+"você planeja incluir no seu pacote. Seu pacote é protegido por uma licença "
+"de \"saída\"."
 
 #: ../../documentation/repository-files/license-files.md:98
 msgid ""
@@ -2068,6 +2730,14 @@ msgid ""
 "copyleft licenses. A package licensed under MIT needs to take special "
 "care when including or modifying a package licensed under the GPL-3."
 msgstr ""
+"**Licenças permissivas** como BSD e MIT têm poucas restrições de **saída** "
+"- podem ser usadas de qualquer maneira por projetos derivados (downstream), "
+"inclusive criando versões proprietárias. É por isso que são preferidas por "
+"muitas empresas e grandes pacotes que desejam adoção empresarial. Licenças "
+"permissivas têm mais restrições de **entrada** - não podem usar software "
+"que exija preservar mais liberdades do que elas, como licenças copyleft. Um "
+"pacote licenciado sob MIT precisa ter cuidado especial ao incluir ou "
+"modificar um pacote licenciado sob GPL-3."
 
 #: ../../documentation/repository-files/license-files.md:103
 msgid ""
@@ -2078,48 +2748,57 @@ msgid ""
 "restrictions - a GPL-3 licensed package can include any other "
 "permissively licensed and most copyleft licensed packages."
 msgstr ""
+"**Licenças copyleft** como GPL-3 têm mais restrições de **saída** - exigem "
+"mais de pacotes que as incluem, usam, modificam e reproduzem. Esse é o "
+"propósito das licenças copyleft, garantir que trabalhos derivados permaneçam "
+"livres e open source. Elas têm menos restrições de **entrada** - um pacote "
+"licenciado sob GPL-3 pode incluir qualquer outro pacote permissivo e a "
+"maioria dos pacotes com licença copyleft."
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "Compatible"
-msgstr ""
+msgstr "Compatível"
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "Dependency <br> (\"Inbound\")"
-msgstr ""
+msgstr "Dependência <br> (\"Entrada\")"
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "Your Package"
-msgstr ""
+msgstr "Seu Pacote"
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "Downstream Package <br> (\"Outbound\")"
-msgstr ""
+msgstr "Pacote Derivado <br> (\"Saída\")"
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "<i class=\"fa-solid fa-check\" style=\"color: MediumSeaGreen\"></i>"
-msgstr ""
+msgstr "<i class=\"fa-solid fa-check\" style=\"color: MediumSeaGreen\"></i>"
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "Permissive"
-msgstr ""
+msgstr "Permissiva"
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "<i class=\"fa-solid fa-x\" style=\"color: Crimson\"></i>"
-msgstr ""
+msgstr "<i class=\"fa-solid fa-x\" style=\"color: Crimson\"></i>"
 
 #: ../../documentation/repository-files/license-files.md:71
 msgid "Copyleft"
-msgstr ""
+msgstr "Copyleft"
 
 #: ../../documentation/repository-files/license-files.md:118
 msgid "An example of how a license determine how code can be reused"
 msgstr ""
+"Um exemplo de como uma licença determina como o código pode ser reutilizado"
 
 #: ../../documentation/repository-files/license-files.md:121
 msgid ""
 "Let's use StackOverflow as an example that highlights how a license "
 "determines how code can or can not be used."
 msgstr ""
+"Vamos usar o StackOverflow como um exemplo que mostra como uma licença "
+"determina como o código pode ou não ser usado."
 
 #: ../../documentation/repository-files/license-files.md:123
 msgid ""
@@ -2128,6 +2807,10 @@ msgid ""
 "license requires you to use the same sharealike license when you reuse "
 "any code from Stack Overflow."
 msgstr ""
+"[O Stack Overflow usa uma licença Creative Commons Share "
+"Alike.](https://stackoverflow.com/help/licensing). A licença sharealike "
+"exige que você use a mesma licença sharealike ao reutilizar qualquer código "
+"do Stack Overflow."
 
 #: ../../documentation/repository-files/license-files.md:125
 #, python-brace-format
@@ -2139,14 +2822,20 @@ msgid ""
 " `GPL-3` packages can include code licensed by `CC-BY-SA` "
 "{footcite}`creativecommonsShareAlikeCompatibilityGPLv32015`."
 msgstr ""
+"Isso significa que, do ponto de vista jurídico, se você copiar código do "
+"site Stack Overflow e usá-lo no seu pacote que tem uma licença diferente, "
+"digamos uma licença MIT, você estará violando os requisitos de licença do "
+"Stack Overflow! Isso não seria verdade com um pacote licenciado sob GPL. "
+"Pacotes `GPL-3` podem incluir código licenciado sob `CC-BY-SA` "
+"{footcite}`creativecommonsShareAlikeCompatibilityGPLv32015`."
 
 #: ../../documentation/repository-files/license-files.md:128
 msgid "🚨 Proceed with caution! 🚨"
-msgstr ""
+msgstr "🚨 Prossiga com cautela! 🚨"
 
 #: ../../documentation/repository-files/license-files.md:131
 msgid "What about software citation?"
-msgstr ""
+msgstr "E quanto à citação de software?"
 
 #: ../../documentation/repository-files/license-files.md:133
 msgid ""
@@ -2157,12 +2846,19 @@ msgid ""
 "your-repositorys-settings-and-features/customizing-your-repository/about-"
 "citation-files)."
 msgstr ""
+"Embora muitas licenças permissivas não exijam citação, recomendamos "
+"fortemente que você cite todo software que usar em artigos, blogs e outras "
+"publicações. Você indica aos usuários como citar seu pacote usando um "
+"[arquivo "
+"citation.cff](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files)."
 
 #: ../../documentation/repository-files/license-files.md:136
 msgid ""
 "Additional resources on software citation The Turing Way has excellent "
 "guides on this topic:"
 msgstr ""
+"Recursos adicionais sobre citação de software O Turing Way tem guias "
+"excelentes sobre esse tema:"
 
 #: ../../documentation/repository-files/license-files.md:139
 msgid ""
@@ -2170,6 +2866,9 @@ msgid ""
 "way.org/communication/citable/citable-cff) — detailed guide on creating "
 "and maintaining citation files"
 msgstr ""
+"[Arquivos "
+"CITATION.cff](https://book.the-turing-way.org/communication/citable/citable-cff) "
+"— guia detalhado sobre como criar e manter arquivos de citação"
 
 #: ../../documentation/repository-files/license-files.md:140
 msgid ""
@@ -2177,10 +2876,13 @@ msgid ""
 "/pathways-software-citation) — overview of how software citation works in"
 " practice"
 msgstr ""
+"[Caminhos para citação de "
+"software](https://book.the-turing-way.org/pathways/pathways-software-citation) "
+"— visão geral de como a citação de software funciona na prática"
 
 #: ../../documentation/repository-files/license-files.md:142
 msgid "Citation.cff files: Making your software citable"
-msgstr ""
+msgstr "Arquivos Citation.cff: Tornando seu software citável"
 
 #: ../../documentation/repository-files/license-files.md:144
 msgid ""
@@ -2189,10 +2891,14 @@ msgid ""
 "File Format,\" which is a standardized format for software citation "
 "metadata."
 msgstr ""
+"Um arquivo `CITATION.cff` é um arquivo legível por máquina que fornece "
+"informações de citação para o seu pacote de software. A sigla \"CFF\" "
+"significa \"Citation File Format\", que é um formato padronizado para "
+"metadados de citação de software."
 
 #: ../../documentation/repository-files/license-files.md:146
 msgid "What citation.cff files add to your repository"
-msgstr ""
+msgstr "O que arquivos citation.cff adicionam ao seu repositório"
 
 #: ../../documentation/repository-files/license-files.md:148
 msgid ""
@@ -2203,10 +2909,16 @@ msgid ""
 "automatically read and use. GitHub will generate both APA and BibTeX "
 "citation formats for users."
 msgstr ""
+"Quando você adiciona um arquivo `CITATION.cff` ao seu repositório, o GitHub "
+"o detecta automaticamente e exibe um botão \"Cite this repository\". Isso "
+"facilita a citação correta do seu software pelos usuários. O arquivo contém "
+"informações padronizadas de citação que ferramentas e serviços podem ler e "
+"usar automaticamente. O GitHub gera os formatos de citação APA e BibTeX "
+"para os usuários."
 
 #: ../../documentation/repository-files/license-files.md:150
 msgid "How dates are tracked in citation.cff files"
-msgstr ""
+msgstr "Como as datas são registradas em arquivos citation.cff"
 
 #: ../../documentation/repository-files/license-files.md:152
 msgid ""
@@ -2215,16 +2927,23 @@ msgid ""
 "published` field shows when the software was first made available. You "
 "also include a `version` field with the specific version number."
 msgstr ""
+"O arquivo de citação registra datas importantes do seu software. O campo "
+"`date-released` mostra quando a versão atual foi lançada. O campo "
+"`date-published` mostra quando o software foi disponibilizado pela primeira "
+"vez. Você também inclui um campo `version` com o número específico da "
+"versão."
 
 #: ../../documentation/repository-files/license-files.md:154
 msgid ""
 "You should update these dates with each new release so people cite the "
 "correct version of your software."
 msgstr ""
+"Você deve atualizar essas datas a cada nova release para que as pessoas "
+"citem a versão correta do seu software."
 
 #: ../../documentation/repository-files/license-files.md:156
 msgid "Integration with Zenodo"
-msgstr ""
+msgstr "Integração com o Zenodo"
 
 #: ../../documentation/repository-files/license-files.md:158
 msgid ""
@@ -2236,18 +2955,26 @@ msgid ""
 "new GitHub release, it can create a new Zenodo version with updated "
 "citation information."
 msgstr ""
+"Arquivos Citation.cff funcionam bem com o Zenodo, um local popular para "
+"armazenar software de pesquisa e obter DOIs. Quando você cria uma release "
+"no Zenodo, ele pode importar automaticamente as informações do seu arquivo "
+"de citação. Isso mantém suas informações de citação iguais entre GitHub e "
+"Zenodo. Você também pode incluir seu DOI do Zenodo no arquivo de citação. "
+"Cada vez que você faz uma nova release no GitHub, ele pode criar uma nova "
+"versão no Zenodo com as informações de citação atualizadas."
 
 #: ../../documentation/repository-files/license-files.md:161
 msgid "Here's a basic example of what a `CITATION.cff` file might look like:"
 msgstr ""
+"Aqui está um exemplo básico de como pode ser um arquivo `CITATION.cff`:"
 
 #: ../../documentation/repository-files/license-files.md:177
 msgid "References"
-msgstr ""
+msgstr "Referências"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:3
 msgid "README File Guidelines and Resources"
-msgstr ""
+msgstr "Diretrizes e Recursos para o Arquivo README"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:5
 msgid ""
@@ -2255,26 +2982,33 @@ msgid ""
 "repository. The **README.md** file is important as it is often the first "
 "thing that someone sees before they install your package."
 msgstr ""
+"Seu arquivo **README.md** deve ficar na raiz do seu repositório GitHub. O "
+"arquivo **README.md** é importante porque costuma ser a primeira coisa que "
+"alguém vê antes de instalar o seu pacote."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:9
 msgid "The README.md file is the landing page of:"
-msgstr ""
+msgstr "O arquivo README.md é a página inicial de:"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:11
 msgid ""
 "Your package as it appears on a repository site such as PyPI or "
 "Anaconda.org"
 msgstr ""
+"Seu pacote como ele aparece em um site de repositório como PyPI ou "
+"Anaconda.org"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:12
 msgid "Your package's GitHub repository"
-msgstr ""
+msgstr "O repositório GitHub do seu pacote"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:14
 msgid ""
 "Your README.md file is also used as a measure of package and community "
 "health on sites such as:"
 msgstr ""
+"Seu arquivo README.md também é usado como medida de saúde do pacote e da "
+"comunidade em sites como:"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:17
 msgid ""
@@ -2283,6 +3017,10 @@ msgid ""
 "and [Snyk - MovingPandas "
 "example](https://snyk.io/advisor/python/movingpandas)"
 msgstr ""
+"[Saúde da comunidade do GitHub para o MovingPandas (disponível para todos os "
+"repositórios)](https://github.com/movingpandas/movingpandas/community) e "
+"[Snyk - exemplo do "
+"MovingPandas](https://snyk.io/advisor/python/movingpandas)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:19
 msgid ""
@@ -2298,6 +3036,17 @@ msgid ""
 "validation on dataframe-like objects to make data processing pipelines "
 "more readable and robust."
 msgstr ""
+"Captura de tela da página inicial do README do pacote Pandera. Ela tem o "
+"logotipo do Pandera no topo - duas setas em padrão chevron apontando para "
+"baixo dentro de um círculo. O subtítulo é \"statistical data testing "
+"toolkit\". Uma biblioteca de validação de dados para cientistas, "
+"engenheiros e analistas em busca de exatidão. Abaixo disso há uma série de "
+"badges incluindo testes de CI passando, docs passando, versão do Pandera no "
+"PyPI (0.13.4), licença MIT e o selo de revisão por pares da pyOpenSci. Há "
+"diversos badges abaixo disso. Por fim, abaixo dos badges o texto diz: "
+"\"Pandera provides a flexible and expressive API for performing data "
+"validation on dataframe-like objects to make data processing pipelines more "
+"readable and robust.\""
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:25
 msgid ""
@@ -2306,48 +3055,63 @@ msgid ""
 "[Pandera](https://github.com/unionai-oss/pandera). *(screen shot taken "
 "Nov 23 2022)*"
 msgstr ""
+"A página inicial do seu repositório GitHub destaca o arquivo README.md. Aqui "
+"você pode ver o arquivo README.md do pacote da pyOpenSci "
+"[Pandera](https://github.com/unionai-oss/pandera). *(captura de tela feita "
+"em 23 nov 2022)*"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:28
 msgid ""
 "Thus, it is important that you spend some time up front creating a high "
 "quality **README.md** file for your Python package."
 msgstr ""
+"Portanto, é importante dedicar algum tempo desde o início para criar um "
+"arquivo **README.md** de alta qualidade para o seu pacote Python."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:32
 msgid ""
 "An editor or the editor in chief will ask you to revise your README file "
 "before a review begins if it does not meet the criteria specified below."
 msgstr ""
+"Um editor ou o editor-chefe pedirá que você revise seu arquivo README antes "
+"do início de uma revisão caso ele não atenda aos critérios especificados "
+"abaixo."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:35
 msgid "Please go through this list before submitting your package to pyOpenSci"
-msgstr ""
+msgstr "Por favor, revise esta lista antes de submeter seu pacote à pyOpenSci"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:52
 msgid "What your README.md file should contain"
-msgstr ""
+msgstr "O que seu arquivo README.md deve conter"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:54
 msgid ""
 "Your **README.md** file should contain the following things (listed from "
 "top to bottom):"
 msgstr ""
+"Seu arquivo **README.md** deve conter os seguintes itens (listados de cima "
+"para baixo):"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:56
 msgid "✔️ Your package's name"
-msgstr ""
+msgstr "✔️ O nome do seu pacote"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:58
 msgid ""
 "Ideally your GitHub repository's name is also the name of your package. "
 "The more self explanatory that name is, the better."
 msgstr ""
+"Idealmente, o nome do seu repositório GitHub também é o nome do seu pacote. "
+"Quanto mais autoexplicativo for esse nome, melhor."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:61
 msgid ""
 "✔️ Badges for current package version, continuous integration and test "
 "coverage"
 msgstr ""
+"✔️ Badges da versão atual do pacote, integração contínua e cobertura de "
+"testes"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:63
 msgid ""
@@ -2358,30 +3122,43 @@ msgid ""
 "Docs status badge](https://docs.readthedocs.io/en/stable/badges.html) to "
 "your README.md file to quickly see when the build on that site fails."
 msgstr ""
+"Badges são uma forma útil de chamar atenção para a qualidade do seu "
+"projeto. Eles garantem aos usuários que seu pacote é bem projetado, testado "
+"e mantido. Também são uma ferramenta útil de manutenção para avaliar se "
+"tudo está passando no build corretamente. Um ótimo exemplo é adicionar um "
+"[badge de status do Read the "
+"Docs](https://docs.readthedocs.io/en/stable/badges.html) ao seu README.md "
+"para ver rapidamente quando o build naquele site falha."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:69
 msgid ""
 "It is common to provide a collection of badges towards the top of your "
 "README file for others to quickly browse."
 msgstr ""
+"É comum colocar uma coleção de badges no topo do arquivo README para que "
+"outras pessoas possam conferir rapidamente."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:72
 msgid "Some badges that you might consider adding to your README file include:"
 msgstr ""
+"Alguns badges que você pode considerar adicionar ao seu arquivo README "
+"incluem:"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:74
 msgid "Current version of the package on PyPI / Anaconda.org"
-msgstr ""
+msgstr "Versão atual do pacote no PyPI / Anaconda.org"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:76
 msgid ""
 "Example: [![PyPI version "
 "shields.io](https://img.shields.io/pypi/v/pandera.svg)](https://pypi.org/project/pandera/)"
 msgstr ""
+"Exemplo: [![PyPI version "
+"shields.io](https://img.shields.io/pypi/v/pandera.svg)](https://pypi.org/project/pandera/)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:76
 msgid "PyPI version shields.io"
-msgstr ""
+msgstr "PyPI version shields.io"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:78
 msgid ""
@@ -2391,10 +3168,12 @@ msgid ""
 "/unionai-"
 "oss/pandera/actions?query=workflow%3A%22CI+Tests%22+branch%3Amain)"
 msgstr ""
+"Status dos testes (passou ou falhou) - Exemplo: [![CI "
+"Build](https://github.com/unionai-oss/pandera/workflows/CI%20Tests/badge.svg?branch=main)](https://github.com/unionai-oss/pandera/actions?query=workflow%3A%22CI+Tests%22+branch%3Amain)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:78
 msgid "CI Build"
-msgstr ""
+msgstr "CI Build"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:80
 msgid ""
@@ -2402,20 +3181,24 @@ msgid ""
 "Building](https://github.com/pyOpenSci/python-package-"
 "guide/actions/workflows/build-book.yml/badge.svg)"
 msgstr ""
+"Build da documentação - Exemplo: ![Docs "
+"Building](https://github.com/pyOpenSci/python-package-guide/actions/workflows/build-book.yml/badge.svg)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:80
 msgid "Docs Building"
-msgstr ""
+msgstr "Docs Building"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:82
 msgid ""
 "DOI (for citation) Example: "
 "[![DOI](https://zenodo.org/badge/556814582.svg)](https://zenodo.org/badge/latestdoi/556814582)"
 msgstr ""
+"DOI (para citação) Exemplo: "
+"[![DOI](https://zenodo.org/badge/556814582.svg)](https://zenodo.org/badge/latestdoi/556814582)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:82
 msgid "DOI"
-msgstr ""
+msgstr "DOI"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:85
 msgid ""
@@ -2425,20 +3208,25 @@ msgid ""
 "reviewed.svg)](https://github.com/pyOpenSci/software-"
 "submission/issues/12)"
 msgstr ""
+"Assim que seu pacote for aceito pela pyOpenSci, forneceremos um badge para "
+"adicionar ao seu repositório mostrando que ele foi revisado. "
+"[![pyOpenSci](https://www.pyopensci.org/badges/peer-reviewed.svg)](https://github.com/pyOpenSci/software-submission/issues/12)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:85
 msgid "pyOpenSci"
-msgstr ""
+msgstr "pyOpenSci"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:92
 msgid ""
 "Beware of the overuse of badges! There is such a thing as too much of a "
 "good thing (which can overload a potential user!)."
 msgstr ""
+"Cuidado com o uso excessivo de badges! Existe sim coisa boa demais (o que "
+"pode sobrecarregar um possível usuário!)."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:95
 msgid "✔️ A short, easy-to-understand description of what your package does"
-msgstr ""
+msgstr "✔️ Uma descrição curta e fácil de entender sobre o que seu pacote faz"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:97
 msgid ""
@@ -2449,6 +3237,11 @@ msgid ""
 "users with varying scientific (and development) backgrounds can "
 "understand it."
 msgstr ""
+"No topo do arquivo README você deve ter uma descrição curta e fácil de "
+"entender, de 1 a 3 frases, explicando o que seu pacote faz. Essa seção deve "
+"deixar claros os objetivos do pacote. A linguagem nessa descrição deve usar "
+"menos termos técnicos para que diversos usuários com diferentes formações "
+"científicas (e de desenvolvimento) possam entendê-la."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:103
 msgid ""
@@ -2457,6 +3250,9 @@ msgid ""
 "other similar packages or complementary package mentions them here in 1-2"
 " sentences."
 msgstr ""
+"Nessa descrição, é útil informar aos usuários como seu pacote se encaixa no "
+"ecossistema científico mais amplo de pacotes Python. Se houver outros "
+"pacotes semelhantes ou complementares, mencione-os aqui em 1 a 2 frases."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:108
 msgid ""
@@ -2464,16 +3260,21 @@ msgid ""
 "level of writing is often considered an appropriate level for scientific "
 "content that serves a variety of users with varying backgrounds."
 msgstr ""
+"Considere escrever em um nível de ensino médio (ou equivalente). Esse nível "
+"de escrita costuma ser considerado adequado para conteúdo científico voltado "
+"a uma variedade de usuários com diferentes formações."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:112
 msgid ""
 "The goal of this description is to maximize accessibility of your "
 "**README** file."
 msgstr ""
+"O objetivo dessa descrição é maximizar a acessibilidade do seu arquivo "
+"**README**."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:116
 msgid "✔️ Installation instructions"
-msgstr ""
+msgstr "✔️ Instruções de instalação"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:118
 msgid ""
@@ -2481,10 +3282,13 @@ msgid ""
 "the package on both PyPI and Anaconda.org, be sure to include "
 "instructions for both."
 msgstr ""
+"Inclua instruções para instalar seu pacote. Se você publicou o pacote tanto "
+"no PyPI quanto no Anaconda.org, certifique-se de incluir instruções para "
+"ambos."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:121
 msgid "✔️ Document any additional setup required"
-msgstr ""
+msgstr "✔️ Documente qualquer configuração adicional necessária"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:123
 msgid ""
@@ -2493,42 +3297,50 @@ msgid ""
 "installation page in your online documentation here rather than over "
 "complicating your README file."
 msgstr ""
+"Adicione qualquer configuração adicional necessária, como tokens de "
+"autenticação, para começar a usar seu pacote. Se a configuração for "
+"complexa, considere colocar um link para uma página de instalação na sua "
+"documentação online aqui em vez de complicar demais seu arquivo README."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:128
 msgid "✔️ Brief demonstration of how to use the package"
-msgstr ""
+msgstr "✔️ Breve demonstração de como usar o pacote"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:130
 msgid ""
 "This description ideally includes a brief, quick start code example that "
 "shows a user how to get started using your package."
 msgstr ""
+"Essa descrição inclui, idealmente, um breve exemplo de código de início "
+"rápido que mostra ao usuário como começar a usar seu pacote."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:133
 msgid "✔️ Descriptive links to package documentation, short tutorials"
-msgstr ""
+msgstr "✔️ Links descritivos para a documentação do pacote e tutoriais curtos"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:135
 msgid "Include descriptive links to:"
-msgstr ""
+msgstr "Inclua links descritivos para:"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:137
 msgid "The package's documentation page."
-msgstr ""
+msgstr "A página de documentação do pacote."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:138
 msgid "Short tutorials that demonstrate application of your package."
-msgstr ""
+msgstr "Tutoriais curtos que demonstram a aplicação do seu pacote."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:140
 msgid "Too Much Of A Good Thing"
-msgstr ""
+msgstr "Coisa Boa Demais"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:143
 msgid ""
 "Try to avoid including several tutorials in the README.md file itself. "
 "This too will overwhelm the user with information."
 msgstr ""
+"Evite incluir vários tutoriais no próprio arquivo README.md. Isso também "
+"sobrecarregará o usuário com informações."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:145
 msgid ""
@@ -2536,22 +3348,30 @@ msgid ""
 "package is plenty of content for the README file. All other tutorials and"
 " documentation should be presented as descriptive links."
 msgstr ""
+"Um exemplo curto de código de início rápido que mostra como usar seu pacote "
+"já é conteúdo suficiente para o arquivo README. Todos os outros tutoriais e "
+"documentações devem ser apresentados como links descritivos."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:151
 msgid "✔️ A Community Section with Links to Contributing Guide, Code of Conduct"
 msgstr ""
+"✔️ Uma Seção de Comunidade com Links para Guia de Contribuição e Código de "
+"Conduta"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:153
 msgid "Use your README.md file to direct users to more information on:"
 msgstr ""
+"Use seu arquivo README.md para direcionar os usuários a mais informações "
+"sobre:"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:155
 msgid "Contributing to your package"
-msgstr ""
+msgstr "Como contribuir com o seu pacote"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:156
 msgid "Development setup for more advanced technical contributors"
 msgstr ""
+"Configuração de desenvolvimento para contribuidores técnicos mais avançados"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:157
 msgid "Your code of conduct"
@@ -2559,17 +3379,19 @@ msgstr "Seu código de conduta"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:158
 msgid "Licensing information"
-msgstr ""
+msgstr "Informações de licenciamento"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:160
 msgid ""
 "All of the above files are important for building community around your "
 "project."
 msgstr ""
+"Todos os arquivos acima são importantes para construir uma comunidade ao "
+"redor do seu projeto."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:163
 msgid "✔️ Citation information"
-msgstr ""
+msgstr "✔️ Informações de citação"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:165
 msgid ""
@@ -2578,28 +3400,37 @@ msgid ""
 "package, and any language that you'd like to see associated with the "
 "citation."
 msgstr ""
+"Por fim, certifique-se de incluir instruções sobre como citar seu pacote. A "
+"citação deve incluir o DOI que você quer que seja usado ao citar seu pacote "
+"e qualquer texto que gostaria de ver associado à citação."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:169
 msgid "README Resources"
-msgstr ""
+msgstr "Recursos para README"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:173
 msgid ""
 "Below are some resources on creating great README.md files that you might"
 " find helpful."
 msgstr ""
+"Abaixo estão alguns recursos sobre como criar ótimos arquivos README.md que "
+"você pode achar úteis."
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:176
 msgid ""
 "[How to Write a Great README - Bane "
 "Sullivan](https://github.com/banesullivan/README)"
 msgstr ""
+"[How to Write a Great README - Bane "
+"Sullivan](https://github.com/banesullivan/README)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:177
 msgid ""
 "[Art of README - Kira (@hackergrrl)](https://github.com/hackergrrl/art-"
 "of-readme)"
 msgstr ""
+"[Art of README - Kira "
+"(@hackergrrl)](https://github.com/hackergrrl/art-of-readme)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:178
 #, python-format
@@ -2609,20 +3440,25 @@ msgid ""
 "compliant](https://img.shields.io/badge/readme%20style-standard-"
 "brightgreen.svg)](https://github.com/RichardLitt/standard-readme)"
 msgstr ""
+"[Standard Readme - Richard "
+"Littauer](https://github.com/RichardLitt/standard-readme) [![standard-readme "
+"compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg)](https://github.com/RichardLitt/standard-readme)"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:178
 msgid "standard-readme compliant"
-msgstr ""
+msgstr "standard-readme compliant"
 
 #: ../../documentation/repository-files/readme-file-best-practices.md:179
 msgid ""
 "[Standard Readme pre-commit hooks](https://github.com/tkoyama010"
 "/standard-readme-pre-commit)"
 msgstr ""
+"[Standard Readme pre-commit "
+"hooks](https://github.com/tkoyama010/standard-readme-pre-commit)"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:1
 msgid "Create tutorials in your Python package documentation"
-msgstr ""
+msgstr "Crie tutoriais na documentação do seu pacote Python"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:6
 msgid ""
@@ -2631,6 +3467,10 @@ msgid ""
 " start to finish providing a second set of checks (on top of your test "
 "suite) to your package's code base."
 msgstr ""
+"Seu pacote deve ter tutoriais que facilitem para um usuário começar a "
+"usá-lo. Idealmente, esses tutoriais também podem ser executados do início ao "
+"fim, oferecendo uma segunda camada de verificações (além da sua suíte de "
+"testes) para a base de código do seu pacote."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:11
 msgid ""
@@ -2638,54 +3478,67 @@ msgid ""
 "`nbsphinx`) that  allow you to create reproducible tutorials that are run"
 " when your Sphinx documentation builds."
 msgstr ""
+"Nesta página, revisamos duas extensões do Sphinx (`sphinx-gallery` e "
+"`nbsphinx`) que permitem criar tutoriais reprodutíveis que são executados "
+"quando o build da sua documentação no Sphinx acontece."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:15
 msgid "Create Python package tutorials that run when you build your docs"
 msgstr ""
+"Crie tutoriais de pacotes Python que executam durante o build da "
+"documentação"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:17
 msgid ""
 "Adding well constructed tutorials to your package will make it easier for"
 " someone new to begin using your package."
 msgstr ""
+"Adicionar tutoriais bem construídos ao seu pacote tornará mais fácil para "
+"alguém novo começar a usá-lo."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:20
 msgid ""
 "There are two Sphinx tools that make it easy to add tutorials to your "
 "package:"
 msgstr ""
+"Existem duas ferramentas do Sphinx que facilitam adicionar tutoriais ao seu "
+"pacote:"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:22
 msgid "[Sphinx Gallery](https://sphinx-gallery.github.io/stable/index.html) and"
-msgstr ""
+msgstr "[Sphinx Gallery](https://sphinx-gallery.github.io/stable/index.html) e"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:23
 msgid "[NbSphinx](https://nbsphinx.readthedocs.io/en/latest/)"
-msgstr ""
+msgstr "[NbSphinx](https://nbsphinx.readthedocs.io/en/latest/)"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:25
 msgid "Both of these tools act as Sphinx extensions and:"
-msgstr ""
+msgstr "Ambas as ferramentas atuam como extensões do Sphinx e:"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:27
 msgid ""
 "Support creating a gallery type page in your Sphinx documentation where "
 "users can explore tutorials via thumbnails."
 msgstr ""
+"Suportam a criação de uma página em formato de galeria na sua documentação "
+"Sphinx onde usuários podem explorar tutoriais por miniaturas."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:28
 msgid ""
 "Run the code in your tutorials adding another level of \"testing\" for "
 "your package as used."
 msgstr ""
+"Executam o código nos seus tutoriais adicionando outro nível de \"teste\" para "
+"o seu pacote em uso real."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:29
 msgid "Render your tutorials with Python code and plot outputs"
-msgstr ""
+msgstr "Renderizam seus tutoriais com código Python e saídas de gráficos"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:31
 msgid "[sphinx gallery:](https://sphinx-gallery.github.io/stable/index.html)"
-msgstr ""
+msgstr "[Sphinx Gallery:](https://sphinx-gallery.github.io/stable/index.html)"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:33
 msgid ""
@@ -2694,6 +3547,10 @@ msgid ""
 "text and code sections that mimic the Jupyter Notebook format. When you "
 "build your documentation, the gallery extension:"
 msgstr ""
+"Se você prefere escrever seus tutoriais usando scripts Python **.py**, pode "
+"gostar de usar o Sphinx Gallery. O Sphinx Gallery usa arquivos **.py** com "
+"seções de texto e código que imitam o formato Jupyter Notebook. Quando você "
+"faz o build da sua documentação, a extensão de galeria:"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:38
 msgid ""
@@ -2701,24 +3558,34 @@ msgid ""
 " check to ensure your package's functions, classes, methods, and "
 "attributes (ie the API) are working as they should."
 msgstr ""
+"Executa o código em cada tutorial. Executar seu tutorial assim atua como uma "
+"verificação para garantir que as funções, classes, métodos e atributos do "
+"seu pacote (ou seja, a API) estejam funcionando como deveriam."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:39
 msgid ""
 "Creates a downloadable Jupyter Notebook **.ipynb** file and a  **.py** "
 "script for your tutorial that a user can quickly download and run."
 msgstr ""
+"Cria um arquivo Jupyter Notebook **.ipynb** para download e um script "
+"**.py** para o seu tutorial que o usuário pode baixar e executar "
+"rapidamente."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:40
 msgid ""
 "Creates a rendered  **.html** page with the code elements and code "
 "outputs in a user-friendly tutorial gallery."
 msgstr ""
+"Cria uma página **.html** renderizada com os elementos de código e as saídas "
+"do código em uma galeria de tutoriais amigável ao usuário."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:41
 msgid ""
 "Creates a gallery landing page with visual thumbnails for each tutorial "
 "that you create."
 msgstr ""
+"Cria uma página inicial de galeria com miniaturas visuais para cada tutorial "
+"que você criar."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:44
 msgid ""
@@ -2726,6 +3593,9 @@ msgid ""
 "tutorial is in a grid and the tutorial thumbnails are created from a "
 "graphic in the tutorial."
 msgstr ""
+"Imagem mostrando a saída de galeria fornecida pelo sphinx-gallery onde cada "
+"tutorial fica em uma grade e as miniaturas dos tutoriais são criadas a "
+"partir de um gráfico do próprio tutorial."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:50
 msgid ""
@@ -2734,16 +3604,22 @@ msgid ""
 "**.py** file or a Jupyter Notebook. And it renders the tutorials in a "
 "user-friendly grid."
 msgstr ""
+"O `sphinx-gallery` facilita a criação de uma galeria de tutoriais amigável. "
+"Cada tutorial tem um link de download onde o usuário pode baixar um arquivo "
+"**.py** ou um Jupyter Notebook. E ele renderiza os tutoriais em uma grade "
+"amigável."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:54
 msgid "Below you can see what a tutorial looks like created with sphinx-gallery."
-msgstr ""
+msgstr "Abaixo você pode ver como fica um tutorial criado com Sphinx Gallery."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:56
 msgid ""
 "Image showing ta single tutorial from Sphinx gallery. The tutorial shows "
 "a simple matplotlib created plot and associated code."
 msgstr ""
+"Imagem mostrando um único tutorial do Sphinx Gallery. O tutorial mostra um "
+"gráfico simples criado com matplotlib e o código associado."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:62
 msgid ""
@@ -2751,84 +3627,102 @@ msgid ""
 " python script (**.py** file) and a Jupyter notebook (**.ipynb** file) at"
 " the bottom."
 msgstr ""
+"Por padrão, tutoriais do `sphinx-gallery` incluem links de download tanto "
+"para o script Python (arquivo **.py**) quanto para um Jupyter Notebook "
+"(arquivo **.ipynb**) na parte inferior."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:66
 msgid "Sphinx Gallery benefits"
-msgstr ""
+msgstr "Benefícios do Sphinx Gallery"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:67
 msgid "easy-to-download notebook and .py outputs for each tutorials."
-msgstr ""
+msgstr "saídas em notebook e .py fáceis de baixar para cada tutorial."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:68
 msgid ".py files are easy to work with in the GitHub pull request environment."
 msgstr ""
+"arquivos .py são fáceis de trabalhar no ambiente de pull request do GitHub."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:69
 msgid "Nice gridded gallery output."
-msgstr ""
+msgstr "Saída de galeria em grade bem organizada."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:70
 msgid ""
 "Build execution time data per tutorial. [Example](https://sphinx-"
 "gallery.github.io/stable/auto_examples/sg_execution_times.html)"
 msgstr ""
+"Dados de tempo de execução do build por tutorial. "
+"[Exemplo](https://sphinx-gallery.github.io/stable/auto_examples/sg_execution_times.html)"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:72
 msgid "Sphinx gallery challenges"
-msgstr ""
+msgstr "Desafios do Sphinx Gallery"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:74
 msgid "The downsides of using Sphinx gallery include:"
-msgstr ""
+msgstr "As desvantagens de usar o Sphinx Gallery incluem:"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:76
 msgid ""
 "the **.py** files can be finicky to configure, particularly if you have "
 "matplotlib plot outputs."
 msgstr ""
+"os arquivos **.py** podem ser delicados de configurar, especialmente se "
+"você tiver saídas de gráficos do matplotlib."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:78
 msgid ""
 "For example: To allow for plots to render, you need to name each file "
 "with `plot_` at the beginning."
 msgstr ""
+"Por exemplo: para permitir que gráficos sejam renderizados, você precisa "
+"nomear cada arquivo com `plot_` no início."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:81
 msgid ""
 "Many users these days are used to working in Jupyter Notebooks. .py may "
 "be slightly less user friendly to work with"
 msgstr ""
+"Muitos usuários hoje em dia estão acostumados a trabalhar em Jupyter "
+"Notebooks. Arquivos .py podem ser um pouco menos amigáveis de usar"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:83
 msgid ""
 "These nuances can make it challenging for potential contributors to add "
 "tutorials to your package. This can also present maintenance challenge."
 msgstr ""
+"Essas nuances podem dificultar que potenciais contribuidores adicionem "
+"tutoriais ao seu pacote. Isso também pode trazer um desafio de manutenção."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:86
 msgid "Add about the gallery setup:"
-msgstr ""
+msgstr "Adicione sobre a configuração da galeria:"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:93
 msgid "File directory structure:"
-msgstr ""
+msgstr "Estrutura de diretórios de arquivos:"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:114
 msgid ""
 "[nbsphinx - tutorials using Jupyter "
 "Notebooks](https://nbsphinx.readthedocs.io/en/latest/)"
 msgstr ""
+"[nbsphinx - tutoriais usando Jupyter "
+"Notebooks](https://nbsphinx.readthedocs.io/en/latest/)"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:116
 msgid ""
 "If you prefer to use Jupyter Notebooks to create tutorials you can use "
 "nbsphinx. nbsphinx operates similarly to Sphinx gallery in that:"
 msgstr ""
+"Se você preferir usar Jupyter Notebooks para criar tutoriais, pode usar o "
+"nbsphinx. O nbsphinx funciona de forma parecida com o Sphinx Gallery em que:"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:119
 msgid "It runs your notebooks and produces outputs in the rendered tutorials"
-msgstr ""
+msgstr "Ele executa seus notebooks e gera as saídas nos tutoriais renderizados"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:121
 msgid ""
@@ -2838,12 +3732,19 @@ msgid ""
 "settings)](https://nbsphinx.readthedocs.io/en/0.8.10/prolog-and-"
 "epilog.html)"
 msgstr ""
+"Pró/contra Por padrão, ele não oferece suporte ao download de arquivos "
+"**.py** e **.ipynb**. No entanto, você pode adicionar um [link para o "
+"notebook no topo da página com algumas configurações adicionais no conf.py "
+"(veja: configurações de "
+"epilog)](https://nbsphinx.readthedocs.io/en/0.8.10/prolog-and-epilog.html)"
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:125
 msgid ""
 "Image showing the gallery output provided by nbsphinx using the sphinx-"
 "gallery front end interface."
 msgstr ""
+"Imagem mostrando a saída de galeria fornecida pelo nbsphinx usando a "
+"interface front-end do sphinx-gallery."
 
 #: ../../documentation/write-user-documentation/create-package-tutorials.md:131
 msgid ""
@@ -2851,14 +3752,17 @@ msgid ""
 "tutorials. However, rather than rendering the gallery as a grid, it lists"
 " all of the gallery elements in a single column."
 msgstr ""
+"O `nbsphinx` pode ser combinado com o Sphinx Gallery para criar uma galeria "
+"de tutoriais. No entanto, em vez de renderizar a galeria em grade, ele "
+"lista todos os elementos da galeria em uma única coluna."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:2
 msgid "Document the code in your package's API using docstrings"
-msgstr ""
+msgstr "Documente o código da API do seu pacote usando docstrings"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:4
 msgid "What is an API?"
-msgstr ""
+msgstr "O que é uma API?"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:6
 msgid ""
@@ -2867,6 +3771,9 @@ msgid ""
 "classes, methods, and attributes that a package maintainer creates for "
 "users."
 msgstr ""
+"API significa **A**pplication **P**rogramming **I**nterface. Quando discutida no "
+"contexto de um pacote (Python), a API se refere às funções, classes, métodos "
+"e atributos que um mantenedor de pacotes cria para os usuários."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:10
 msgid ""
@@ -2876,16 +3783,23 @@ msgid ""
 "the package function calculates the value and returns `6`. By calling the"
 " `add_numbers` function, you are using the package's API."
 msgstr ""
+"Um exemplo simples de elemento da API de um pacote: por exemplo, um pacote "
+"pode ter uma função chamada `add_numbers()` que soma vários números. Para "
+"somar números, você como usuário simplesmente chama `add_numbers(1,2,3)` e a "
+"função do pacote calcula o valor e retorna `6`. Ao chamar a função "
+"`add_numbers`, você está usando a API do pacote."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:16
 msgid ""
 "Package APIs consist of functions, classes, methods and attributes that "
 "create a user interface."
 msgstr ""
+"APIs de pacotes consistem em funções, classes, métodos e atributos que criam "
+"uma interface de usuário."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:18
 msgid "What is a docstring and how does it relate to documentation?"
-msgstr ""
+msgstr "O que é uma docstring e como ela se relaciona com a documentação?"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:20
 msgid ""
@@ -2897,10 +3811,16 @@ msgid ""
 "argument-vs-parameter), and the outputs are often called \"return "
 "values\""
 msgstr ""
+"Em Python, uma docstring se refere ao texto em uma função, método ou classe "
+"que descreve o que a função faz e suas entradas e saídas. Programadores "
+"Python costumam chamar as entradas de funções de "
+"[\"parâmetros\"](https://docs.python.org/3/glossary.html#term-parameter) ou "
+"[\"argumentos\"](https://docs.python.org/3/faq/programming.html#faq-argument-vs-parameter), "
+"e as saídas costumam ser chamadas de \"valores de retorno\""
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:23
 msgid "The docstring is thus important for:"
-msgstr ""
+msgstr "A docstring é, portanto, importante para:"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:25
 msgid ""
@@ -2909,6 +3829,9 @@ msgid ""
 "user better understand how to apply the function more effectively to "
 "their workflow."
 msgstr ""
+"Quando você chama `help()` em Python, por exemplo, `help(add_numbers)` "
+"mostra o texto da docstring da função. Assim, a docstring ajuda o usuário a "
+"entender melhor como aplicar a função de forma mais eficaz no seu workflow."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:26
 msgid ""
@@ -2916,12 +3839,17 @@ msgid ""
 "used to automatically create full API documentation that provides a clean"
 " view of all its functions, classes, methods, and attributes."
 msgstr ""
+"Quando você faz o build da documentação do seu pacote, as docstrings também "
+"podem ser usadas para criar automaticamente uma documentação completa da API "
+"com uma visão clara de todas as suas funções, classes, métodos e atributos."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:29
 msgid ""
 "Example API Documentation for all functions, classes, methods, and "
 "attributes in a package."
 msgstr ""
+"Exemplo de Documentação de API para todas as funções, classes, métodos e "
+"atributos de um pacote."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:30
 msgid ""
@@ -2930,6 +3858,10 @@ msgid ""
 "explanation of what it "
 "does](https://www.fatiando.org/verde/latest/api/index.html)"
 msgstr ""
+"[Veja um exemplo de documentação de API de alto nível para o pacote Verde. "
+"Essa página lista cada função e classe do pacote junto com uma breve "
+"explicação do que ela "
+"faz](https://www.fatiando.org/verde/latest/api/index.html)"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:31
 msgid ""
@@ -2937,10 +3869,13 @@ msgid ""
 " package by clicking on an API "
 "element](https://www.fatiando.org/verde/latest/api/generated/verde.grid_coordinates.html#verde.grid_coordinates)"
 msgstr ""
+"[Você pode ir mais fundo para ver o que uma função específica faz dentro do "
+"pacote clicando em um elemento da "
+"API](https://www.fatiando.org/verde/latest/api/generated/verde.grid_coordinates.html#verde.grid_coordinates)"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:34
 msgid "Python package API documentation"
-msgstr ""
+msgstr "Documentação de API de pacotes Python"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:36
 msgid ""
@@ -2948,6 +3883,9 @@ msgid ""
 "attribute and/or function in your package (_within reason_), then your "
 "package's API is considered well-documented."
 msgstr ""
+"Se você tiver uma docstring descritiva para cada classe, método, atributo "
+"e/ou função voltada ao usuário no seu pacote (_dentro do razoável_), então a "
+"API do seu pacote é considerada bem documentada."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:39
 msgid ""
@@ -2955,46 +3893,59 @@ msgid ""
 "facing class, method, attribute and/or function in your package (_within "
 "reason_) that:"
 msgstr ""
+"Em Python, isso significa que você precisa adicionar uma docstring para cada "
+"classe, método, atributo e/ou função voltada ao usuário no seu pacote "
+"(_dentro do razoável_) que:"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:43
 msgid "Explains what the function, method, attribute, or class does"
-msgstr ""
+msgstr "Explique o que a função, método, atributo ou classe faz"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:44
 msgid "Defines the `type` inputs and outputs (ie. `string`, `int`, `np.array`)"
 msgstr ""
+"Defina o `type` das entradas e saídas (isto é, `string`, `int`, `np.array`)"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:45
 msgid "Explains the expected output `return` of the object, method or function."
-msgstr ""
+msgstr "Explique o valor de retorno (`return`) esperado do objeto, método ou função."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:48
 msgid "Three Python docstring formats and why we like NumPy style"
 msgstr ""
+"Três formatos de docstring em Python e por que gostamos do estilo NumPy"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:50
 msgid ""
 "There are several Python docstring formats that you can choose to use "
 "when documenting your package including:"
 msgstr ""
+"Existem vários formatos de docstring em Python que você pode escolher ao "
+"documentar seu pacote, incluindo:"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:53
 msgid ""
 "[NumPy-style](https://numpydoc.readthedocs.io/en/latest/format.html"
 "#docstring-standard)"
 msgstr ""
+"[estilo "
+"NumPy](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard)"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:54
 msgid ""
 "[google style](https://sphinxcontrib-"
 "napoleon.readthedocs.io/en/latest/example_google.html)"
 msgstr ""
+"[estilo "
+"Google](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:55
 msgid ""
 "[reST style](https://sphinx-rtd-"
 "tutorial.readthedocs.io/en/latest/docstrings.html)"
 msgstr ""
+"[estilo "
+"reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:59
 msgid ""
@@ -3002,6 +3953,9 @@ msgid ""
 "docstrings](https://numpydoc.readthedocs.io/en/latest/format.html"
 "#docstring-standard) for your Python documentation because:"
 msgstr ""
+"Sugerimos usar [docstrings no estilo "
+"NumPy](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) "
+"para a sua documentação Python porque:"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:62
 msgid ""
@@ -3010,6 +3964,10 @@ msgid ""
 "guide](https://numpydoc.readthedocs.io/en/latest/format.html). Thus you "
 "will find them widely used there."
 msgstr ""
+"Docstrings no estilo NumPy são essenciais no ecossistema Python científico e "
+"definidas no [guia de estilo "
+"NumPy](https://numpydoc.readthedocs.io/en/latest/format.html). Por isso você "
+"as encontrará amplamente usadas lá."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:63
 msgid ""
@@ -3018,6 +3976,10 @@ msgid ""
 " reST style docstrings are harder to quickly scan, and can take up more "
 "lines of code in modules."
 msgstr ""
+"A docstring no estilo NumPy é simplificada e, portanto, mais fácil de ler "
+"tanto no código quanto ao chamar `help()` em Python. Em contraste, algumas "
+"pessoas acham que docstrings no estilo reST são mais difíceis de ler "
+"rapidamente e podem ocupar mais linhas de código nos módulos."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:66
 msgid ""
@@ -3027,10 +3989,15 @@ msgid ""
 "`conf.py` file. This extension allows Sphinx to properly read and format "
 "NumPy format docstrings."
 msgstr ""
+"Se você estiver usando docstrings no estilo NumPy, certifique-se de incluir "
+"a [extensão Sphinx "
+"napoleon](https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html) "
+"no arquivo `conf.py` da sua documentação. Essa extensão permite que o Sphinx "
+"leia e formate corretamente docstrings no formato NumPy."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:71
 msgid "Docstring examples Better and Best"
-msgstr ""
+msgstr "Exemplos de docstring Melhor e Ótimo"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:73
 msgid ""
@@ -3041,10 +4008,15 @@ msgid ""
 "slightly longer description of what the function does (2 to 3 sentences)."
 " The return of the function is also specified."
 msgstr ""
+"Abaixo está um bom exemplo de função bem documentada. Note que a docstring "
+"dessa função descreve as entradas e a saída (ou valor de retorno) da função. "
+"A descrição inicial da função é curta (uma linha). Após essa descrição de "
+"uma linha, há uma descrição um pouco mais longa do que a função faz (2 a 3 "
+"frases). O retorno da função também é especificado."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:107
 msgid "Best: a docstring with example use of the function"
-msgstr ""
+msgstr "Ótimo: uma docstring com exemplo de uso da função"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:109
 msgid ""
@@ -3052,6 +4024,8 @@ msgid ""
 "tested in sphinx using "
 "[doctest](https://docs.python.org/3/library/doctest.html)."
 msgstr ""
+"Este exemplo contém um exemplo de uso da função que também é testado no "
+"Sphinx usando [doctest](https://docs.python.org/3/library/doctest.html)."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:160
 msgid ""
@@ -3060,12 +4034,18 @@ msgid ""
 "function. The output of the `es.extent_to_json(rmnp)` command can even be"
 " tested using doctest adding another quality check to your package."
 msgstr ""
+"Usando a docstring acima no formato NumPy no Sphinx, a extensão autodoc "
+"criará a seção de documentação acima para a função `extent_to_json`. A saída "
+"do comando `es.extent_to_json(rmnp)` pode até ser testada usando doctest, "
+"adicionando mais uma verificação de qualidade ao seu pacote."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:166
 msgid ""
 "Using doctest to run docstring examples in your package's methods and "
 "functions"
 msgstr ""
+"Usando doctest para executar exemplos de docstrings nos métodos e funções do "
+"seu pacote"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:171
 msgid ""
@@ -3079,6 +4059,16 @@ msgid ""
 "tutorials in your documentation, `doctest` can be a useful step that "
 "assures that your package's code (API) runs as you expect it to."
 msgstr ""
+"Acima, fornecemos alguns exemplos de formatos de docstring bom, melhor e "
+"ótimo. Se você estiver usando o Sphinx para criar sua documentação, pode "
+"adicionar a extensão "
+"[doctest](https://www.sphinx-doc.org/en/master/usage/extensions/doctest.html) "
+"ao build do Sphinx. O doctest fornece uma verificação adicional para "
+"docstrings com código de exemplo. O doctest executa o código de exemplo na "
+"seção `Examples` da docstring verificando se a saída esperada está correta. "
+"Assim como executar tutoriais na sua documentação, o `doctest` pode ser uma "
+"etapa útil que garante que o código (API) do seu pacote funciona como você "
+"espera."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:178
 msgid ""
@@ -3090,6 +4080,13 @@ msgid ""
 " package's core functionality across operating systems and Python "
 "versions."
 msgstr ""
+"É importante lembrar que exemplos nas suas docstrings ajudam os usuários do "
+"seu pacote. Executar `doctest` nesses exemplos oferece uma verificação da "
+"API do seu pacote. O doctest garante que as funções e métodos do seu pacote "
+"funcionam como você espera. Nenhum desses itens substitui uma suíte de "
+"testes separada e independente, projetada para testar a funcionalidade "
+"principal do seu pacote em diferentes sistemas operacionais e versões do "
+"Python."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:186
 msgid ""
@@ -3097,10 +4094,13 @@ msgid ""
 "example below and test that if you provide `add_me` with the values 1 and"
 " 3 it will return 4."
 msgstr ""
+"Abaixo está um exemplo de docstring com um exemplo. O doctest executará o "
+"exemplo abaixo e testará se, ao passar os valores 1 e 3 para `add_me`, ela "
+"retorna 4."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:219
 msgid "Adding type hints to your docstrings"
-msgstr ""
+msgstr "Adicionando type hints às suas docstrings"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:221
 msgid ""
@@ -3111,12 +4111,20 @@ msgid ""
 "parameter `num1` and `num2` should both be a Python `int` (integer) "
 "value."
 msgstr ""
+"No exemplo acima, você viu o uso de docstrings no estilo NumPy para "
+"descrever os tipos de dados passados para funções como parâmetros ou para "
+"classes como atributos. Em uma docstring no estilo NumPy, você adiciona "
+"esses tipos na seção Parameters da docstring. Abaixo você pode ver que os "
+"parâmetros `num1` e `num2` ambos devem ser valores `int` (inteiros) do "
+"Python."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:236
 msgid ""
 "Describing the expected data type that a function or method requires "
 "helps users better understand how to call a function or method."
 msgstr ""
+"Descrever o tipo de dado esperado que uma função ou método exige ajuda os "
+"usuários a entender melhor como chamar uma função ou método."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:239
 msgid ""
@@ -3124,6 +4132,9 @@ msgid ""
 "hints make it easier for new developers, your future self or contributors"
 " to get to know your code base quickly."
 msgstr ""
+"Type hints adicionam mais uma camada de documentação de tipos ao seu "
+"código. Type hints facilitam para novos desenvolvedores, seu eu do futuro "
+"ou contribuidores conhecerem sua base de código rapidamente."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:243
 msgid ""
@@ -3131,62 +4142,73 @@ msgid ""
 "below, the parameters aNum and aNum2 are defined as being type = int "
 "(integer)."
 msgstr ""
+"Type hints são adicionados na definição da sua função. No exemplo abaixo, os "
+"parâmetros aNum e aNum2 são definidos como type = int (inteiro)."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:250
 msgid ""
 "You can further describe the expected function output using `->`. Below "
 "the output of the function is also an int."
 msgstr ""
+"Você pode descrever ainda mais a saída esperada da função usando `->`. "
+"Abaixo, a saída da função também é um int."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:258
 msgid "Why use type hints"
-msgstr ""
+msgstr "Por que usar type hints"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:260
 msgid "Type hints:"
-msgstr ""
+msgstr "Type hints:"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:262
 msgid "Make development and debugging faster,"
-msgstr ""
+msgstr "Tornam o desenvolvimento e a depuração mais rápidos,"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:263
 msgid ""
 "Make it easier for a user to see the data format inputs and outputs of "
 "methods and functions,"
 msgstr ""
+"Facilitam para o usuário ver o formato de dados das entradas e saídas de "
+"métodos e funções,"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:264
 msgid ""
 "Support using static type checking tools such as [`mypy`](https://mypy-"
 "lang.org/) which will check your code to ensure types are correct."
 msgstr ""
+"Dão suporte ao uso de ferramentas de verificação estática de tipos como "
+"[`mypy`](https://mypy-lang.org/), que verificam seu código para garantir que "
+"os tipos estejam corretos."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:266
 msgid "You should consider adding type hinting to your code if:"
-msgstr ""
+msgstr "Você deve considerar adicionar type hinting ao seu código se:"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:268
 msgid "Your package performs data processing,"
-msgstr ""
+msgstr "Seu pacote realiza processamento de dados,"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:269
 msgid "You use functions that require complex inputs"
-msgstr ""
+msgstr "Você usa funções que exigem entradas complexas"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:270
 msgid ""
 "You want to lower the entrance barrier for new contributors to help you "
 "with your code."
 msgstr ""
+"Você quer diminuir a barreira de entrada para novos contribuidores ajudarem "
+"com o seu código."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:272
 msgid "Beware of too much type hinting"
-msgstr ""
+msgstr "Cuidado com type hinting em excesso"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:275
 msgid "As you add type hints to your code consider that in some cases:"
-msgstr ""
+msgstr "Ao adicionar type hints ao seu código, considere que em alguns casos:"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:277
 msgid ""
@@ -3194,22 +4216,29 @@ msgid ""
 "to read. This is especially true when a parameter’s input takes multiple "
 "data types and you list each one."
 msgstr ""
+"Se você tiver uma base de código complexa, type hints podem deixar o código "
+"mais difícil de ler. Isso é especialmente verdade quando a entrada de um "
+"parâmetro aceita vários tipos de dados e você lista cada um."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:278
 msgid ""
 "Writing type hints for simple scripts and functions that perform obvious "
 "operations don't make sense."
 msgstr ""
+"Escrever type hints para scripts simples e funções que realizam operações "
+"óbvias não faz sentido."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:281
 msgid "Gradually adding type hints"
-msgstr ""
+msgstr "Adicionando type hints gradualmente"
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:283
 msgid ""
 "Adding type hints can take a lot of time. However, you can add type hints"
 " incrementally as you work on your code."
 msgstr ""
+"Adicionar type hints pode levar bastante tempo. No entanto, você pode "
+"adicioná-los incrementalmente conforme trabalha no seu código."
 
 #: ../../documentation/write-user-documentation/document-your-code-api-docstrings.md:287
 msgid ""
@@ -3217,18 +4246,23 @@ msgid ""
 " them get to know your package's code and structure better before digging"
 " into more complex contributions."
 msgstr ""
+"Adicionar type hints também é uma ótima tarefa para novos contribuidores. "
+"Isso vai ajudá-los a conhecer melhor o código e a estrutura do seu pacote "
+"antes de mergulhar em contribuições mais complexas."
 
 #: ../../documentation/write-user-documentation/get-started.md:1
 msgid "Create User Facing Documentation for your Python Package"
-msgstr ""
+msgstr "Crie Documentação Voltada ao Usuário para o Seu Pacote Python"
 
 #: ../../documentation/write-user-documentation/get-started.md:14
 msgid "Core components of user-facing Python package documentation"
 msgstr ""
+"Componentes principais da documentação voltada ao usuário de um pacote "
+"Python"
 
 #: ../../documentation/write-user-documentation/get-started.md:15
 msgid "Below we break documentation into two broad types."
-msgstr ""
+msgstr "Abaixo dividimos a documentação em dois grandes tipos."
 
 #: ../../documentation/write-user-documentation/get-started.md:17
 msgid ""
@@ -3238,12 +4272,19 @@ msgid ""
 "and attributes in your code and is written at a more granular level. This"
 " documentation is what a user sees when they type `help(function-name)`."
 msgstr ""
+"**Documentação voltada ao usuário** refere-se à documentação que descreve de "
+"forma ampla como as ferramentas de um pacote são usadas em workflows. "
+"**Documentação da API** refere-se à documentação de funções, classes, "
+"métodos e atributos do seu código e é escrita em um nível mais detalhado. "
+"Essa documentação é o que o usuário vê quando digita `help(function-name)`."
 
 #: ../../documentation/write-user-documentation/get-started.md:23
 msgid ""
 "Your user-facing documentation for your Python package should include "
 "several core components."
 msgstr ""
+"A documentação voltada ao usuário do seu pacote Python deve incluir vários "
+"componentes principais."
 
 #: ../../documentation/write-user-documentation/get-started.md:26
 msgid ""
@@ -3251,6 +4292,9 @@ msgid ""
 " helps someone use your package. This documentation should help users "
 "both install and use your package."
 msgstr ""
+"**Site de Documentação:** Refere-se a uma documentação fácil de ler que "
+"ajuda alguém a usar seu pacote. Essa documentação deve ajudar os usuários "
+"tanto a instalar quanto a usar seu pacote."
 
 #: ../../documentation/write-user-documentation/get-started.md:27
 msgid ""
@@ -3258,6 +4302,9 @@ msgid ""
 "[**short tutorials** that showcase core features of your package](create-"
 "package-tutorials)."
 msgstr ""
+"**Tutoriais Curtos:** Sua documentação voltada ao usuário também deve "
+"incluir [**tutoriais curtos** que mostram os recursos principais do seu "
+"pacote](create-package-tutorials)."
 
 #: ../../documentation/write-user-documentation/get-started.md:28
 msgid ""
@@ -3270,10 +4317,18 @@ msgid ""
 "documentation and docstrings in greater detail here.](document-your-code-"
 "api-docstrings)"
 msgstr ""
+"**Documentação de Código / API do Pacote:** As funções, classes, métodos e "
+"atributos do seu pacote (a API) também devem ser documentados. A "
+"documentação da API pode ser gerada a partir das "
+"[docstrings](https://pandas.pydata.org/docs/development/contributing_docstring.html) "
+"presentes no seu código. Idealmente, você tem docstrings para todas as "
+"funções, classes e métodos voltados ao usuário no seu pacote Python. "
+"[Discutimos documentação de código e docstrings com mais detalhes "
+"aqui.](document-your-code-api-docstrings)"
 
 #: ../../documentation/write-user-documentation/get-started.md:32
 msgid "Write usable documentation"
-msgstr ""
+msgstr "Escreva documentação utilizável"
 
 #: ../../documentation/write-user-documentation/get-started.md:34
 msgid ""
@@ -3282,36 +4337,49 @@ msgid ""
 "may not be developers or expert-level programmers. Rather, the language "
 "that you use in your documentation should not be highly technical."
 msgstr ""
+"A documentação voltada ao usuário deve ser publicada em um site fácil de "
+"navegar. A documentação deve ser escrita tendo em mente que os usuários "
+"podem não ser desenvolvedores nem programadores especialistas. Em vez disso, "
+"a linguagem que você usa na sua documentação não deve ser excessivamente "
+"técnica."
 
 #: ../../documentation/write-user-documentation/get-started.md:39
 msgid ""
 "To make the language of your documentation more accessible to a broader "
 "audience:"
 msgstr ""
+"Para tornar a linguagem da sua documentação mais acessível a um público mais "
+"amplo:"
 
 #: ../../documentation/write-user-documentation/get-started.md:42
 msgid "Whenever possible, define technical terms and jargon."
-msgstr ""
+msgstr "Sempre que possível, defina termos técnicos e jargões."
 
 #: ../../documentation/write-user-documentation/get-started.md:43
 msgid "Consider writing instructions for a high-school level reader."
 msgstr ""
+"Considere escrever instruções para um leitor com nível de ensino médio."
 
 #: ../../documentation/write-user-documentation/get-started.md:44
 msgid ""
 "Include step-by-step code examples, tutorials or vignettes that support "
 "getting started using your package."
 msgstr ""
+"Inclua exemplos de código passo a passo, tutoriais ou guias curtos que "
+"ajudem a começar a usar seu pacote."
 
 #: ../../documentation/write-user-documentation/get-started.md:46
 msgid "Four elements of a good open source documentation landing page"
-msgstr ""
+msgstr "Quatro elementos de uma boa página inicial de documentação open source"
 
 #: ../../documentation/write-user-documentation/get-started.md:48
 msgid ""
 "To make it easy for users to find what they need quickly, consider adding"
 " quick links on your package's landing page to the following elements:"
 msgstr ""
+"Para que os usuários encontrem o que precisam rapidamente, "
+"considere adicionar links rápidos na página inicial do seu pacote para os "
+"seguintes elementos:"
 
 #: ../../documentation/write-user-documentation/get-started.md:52
 msgid ""
@@ -3320,12 +4388,18 @@ msgid ""
 "package is good to have here as well. Or you can link to useful tutorials"
 " in the get started section."
 msgstr ""
+"**Primeiros passos:** Essa seção deve oferecer ao usuário um início rápido "
+"para instalar seu pacote. Também é bom ter um pequeno exemplo de como usar o "
+"pacote aqui. Ou você pode colocar links para tutoriais úteis na seção de "
+"primeiros passos."
 
 #: ../../documentation/write-user-documentation/get-started.md:53
 msgid ""
 "**About:** Describe your project,  stating its goals and its "
 "functionality."
 msgstr ""
+"**Sobre:** Descreva seu projeto, informando seus objetivos e sua "
+"funcionalidade."
 
 #: ../../documentation/write-user-documentation/get-started.md:54
 msgid ""
@@ -3335,6 +4409,11 @@ msgid ""
 " include a development guide for those who might contribute to your "
 "package."
 msgstr ""
+"**Comunidade:** Instruções sobre como ajudar e/ou participar. Isso pode "
+"incluir links para suas issues (se for onde você permite que usuários façam "
+"perguntas) ou a área de discussões do seu repositório GitHub. Essa seção "
+"pode incluir um guia de desenvolvimento para quem quiser contribuir com o "
+"seu pacote."
 
 #: ../../documentation/write-user-documentation/get-started.md:55
 msgid ""
@@ -3343,6 +4422,10 @@ msgid ""
 "functions, classes, methods, and attributes as well as any additional "
 "high level discussion that will help people use your package."
 msgstr ""
+"**Documentação da API:** Essa é a documentação detalhada do projeto. Aqui "
+"você armazena a documentação da API do seu pacote, incluindo todas as "
+"funções, classes, métodos e atributos voltados ao usuário, além de qualquer "
+"discussão adicional de alto nível que ajude as pessoas a usarem seu pacote."
 
 #: ../../documentation/write-user-documentation/get-started.md:58
 msgid ""
@@ -3350,6 +4433,9 @@ msgid ""
 "sections including Getting started, Documentation, About GeoPandas, "
 "Community."
 msgstr ""
+"Imagem mostrando a página inicial da documentação do GeoPandas, que tem 4 "
+"seções incluindo Getting started, Documentation, About GeoPandas e "
+"Community."
 
 #: ../../documentation/write-user-documentation/get-started.md:64
 msgid ""
@@ -3357,6 +4443,10 @@ msgid ""
 "has the 4 element specified above. Notice that the landing page is simple"
 " and directs users to each element using a Sphinx card."
 msgstr ""
+"A página inicial da documentação do GeoPandas, uma biblioteca Python "
+"espacial, tem os 4 elementos especificados acima. Note que a página inicial "
+"é simples e direciona os usuários para cada elemento usando um card do "
+"Sphinx."
 
 #: ../../documentation/write-user-documentation/get-started.md:67
 msgid ""
@@ -3364,22 +4454,29 @@ msgid ""
 "**CONTRIBUTING** files in your documentation given those files may have "
 "some of the components listed above."
 msgstr ""
+"NOTA: em muitos casos você pode incluir seu arquivo **README** e seus "
+"arquivos **CONTRIBUTING** na sua documentação, já que esses arquivos podem "
+"conter alguns dos componentes listados acima."
 
 #: ../../documentation/write-user-documentation/get-started.md:71
 msgid ""
 "You can include files in Sphinx using the include directive. Below is an "
 "example of doing this using `myst` syntax."
 msgstr ""
+"Você pode incluir arquivos no Sphinx usando a diretiva include. Abaixo está "
+"um exemplo de como fazer isso usando a sintaxe `myst`."
 
 #: ../../documentation/write-user-documentation/intro.md:1
 msgid "Writing user-facing documentation for your Python package"
-msgstr ""
+msgstr "Escrevendo documentação voltada ao usuário para o seu pacote Python"
 
 #: ../../documentation/write-user-documentation/intro.md:3
 msgid ""
 "This section walks you through best practices for with writing "
 "documentation for your Python package."
 msgstr ""
+"Esta seção mostra as melhores práticas para escrever a documentação do seu "
+"pacote Python."
 
 #: ../../documentation/write-user-documentation/intro.md:6
 msgid ""
@@ -3387,19 +4484,26 @@ msgid ""
 "documentation, the different types of users who might read your "
 "documentation and how to create tutorials for your package."
 msgstr ""
+"Falamos sobre os elementos que você deve considerar adicionar à sua "
+"documentação, os diferentes tipos de usuários que podem lê-la e como criar "
+"tutoriais para o seu pacote."
 
 #: ../../documentation/write-user-documentation/intro.md:10
 msgid ""
 "Here we also cover sphinx extensions that you can user to make "
 "documentation easier such as:"
 msgstr ""
+"Aqui também abordamos extensões do Sphinx que você pode usar para facilitar "
+"a documentação, como:"
 
 #: ../../documentation/write-user-documentation/intro.md:13
 msgid ""
 "autodoc to automagically populate documentation for your code's "
 "functions, classes, methods and attributes (API documentation) and"
 msgstr ""
+"autodoc para preencher automaticamente a documentação das funções, classes, "
+"métodos e atributos do seu código (documentação da API) e"
 
 #: ../../documentation/write-user-documentation/intro.md:15
 msgid "sphinx gallery for tutorials."
-msgstr ""
+msgstr "Sphinx Gallery para tutoriais."
