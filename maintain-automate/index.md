@@ -21,8 +21,8 @@ code to GitHub.
 
 ## What you'll learn
 
-This section will walk you through two key automation strategies for
-Python packages:
+This section covers key automation, environment, and security workflows for
+maintaining Python packages:
 
 [**Task runners**](task-runners-intro) help you automate common development tasks locally—
 things like running tests, building documentation, formatting code, and
@@ -48,6 +48,10 @@ you connect conda-based scientific development environments with local
 Python package development. This is especially useful when your package
 depends on compiled or system-level dependencies that conda manages well.
 
+[**Package security**](package-security) introduces practical steps for
+preventing common vulnerabilities, auditing dependencies, hardening CI/CD and
+release workflows, and handling vulnerability reports privately.
+
 :::{toctree}
 :caption: Maintain & Automate
 :hidden: true
@@ -56,4 +60,5 @@ What is CI?  <ci.md>
 Task runners  <task-runners.md>
 Environment Managers <environment-managers.md>
 Development installs with conda <dev-installs.md>
+Package security <security.md>
 :::
